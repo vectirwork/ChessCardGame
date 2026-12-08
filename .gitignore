@@ -12,3 +12,6 @@ concepts/*/critique/
 data/
 # Captures brutes des agents : converties en JPG avant commit
 concepts/**/*.png
+
+# Rushes bruts des vidéos (recapturables : marketing/outils/capture-rushes.mjs)
+marketing/rushes/

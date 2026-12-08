@@ -14,4 +14,9 @@ data/
 concepts/**/*.png
 
 # Rushes bruts des vidéos (recapturables : marketing/outils/capture-rushes.mjs)
-marketing/rushes/
+marketing/rushes/*
+!marketing/rushes/INDEX.md
+!marketing/rushes/D_cartes.json
+# Fichiers de travail du montage (images intermédiaires, essais)
+marketing/montage/.cache/
+marketing/montage/sortie/

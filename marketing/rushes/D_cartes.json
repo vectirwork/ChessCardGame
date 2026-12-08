@@ -1,0 +1,339 @@
+{
+  "source": "http://localhost:34179/cartes (page « Règles et cartes » du site construit), textes relevés dans la page",
+  "densite": 8,
+  "note": "Cartes et emblèmes isolés du reste de la page (tout le reste masqué, fond transparent). Emblème SVG : blanc, sans la lueur (filtre CSS drop-shadow de couleur couleurLueur dans le jeu).",
+  "cartes": [
+    {
+      "id": "hourglass",
+      "nom": "Sablier fou",
+      "accroche": "Le temps s’emballe pour tout le monde.",
+      "regle": "Annoncé, il arrive au début de votre prochain tour. Pendant 6 coups, les deux pendules s’écoulent deux fois plus vite et les coups ne rapportent plus d’incrément.",
+      "legendesScene": [
+        "+2 s par coup",
+        "×2 · +0 s",
+        "Pendule normale",
+        "Deux fois plus vite, sans incrément"
+      ],
+      "arrivee": "Au prochain tour (annoncée)",
+      "votreCoup": "Joué en plus",
+      "duree": "6 coups (3 chacun)",
+      "rarete": "Rare",
+      "restriction": "Entre humains, avec pendule",
+      "famille": {
+        "nom": "Climats",
+        "quand": "Présage",
+        "texte": "Une règle change sur tout le plateau. Un seul Climat à la fois : le nouveau remplace l’ancien à son arrivée, et on ne peut pas en annoncer un tant qu’un autre est annoncé."
+      },
+      "carte": {
+        "nom": "Sablier fou",
+        "etiquetteHaut": "Au prochain tour",
+        "etiquetteBas": "+ En plus du coup",
+        "descriptionAccessible": "Sablier fou, au prochain tour, en plus de votre coup : Annoncé, il arrive au début de votre prochain tour. Pendant 6 coups, les deux pendules s’écoulent deux fois plus vite et les coups ne rapportent plus d’incrément.",
+        "teinte": "192",
+        "couleurLueur": "hsl(192 100% 60%)",
+        "couleurEmbleme": "rgb(255, 255, 255)"
+      },
+      "images": {
+        "carte": {
+          "fichier": "D1/hourglass_carte.png",
+          "largeur": 1312,
+          "hauteur": 1763
+        },
+        "embleme": {
+          "fichier": "D1/hourglass_embleme.png",
+          "largeur": 758,
+          "hauteur": 758
+        },
+        "emblemeSvg": "D1/hourglass_embleme.svg"
+      }
+    },
+    {
+      "id": "truce",
+      "nom": "Trêve",
+      "accroche": "Les armes se taisent.",
+      "regle": "Annoncée, elle arrive au début de votre prochain tour. Pendant 3 coups, aucune capture n’est permise (prise en passant comprise), sauf pour sortir d’un échec. L’adversaire reprend les captures le premier.",
+      "legendesScene": [],
+      "arrivee": "Au prochain tour (annoncée)",
+      "votreCoup": "Joué en plus",
+      "duree": "3 coups (vous, lui, vous)",
+      "rarete": "Commune",
+      "restriction": null,
+      "famille": {
+        "nom": "Climats",
+        "quand": "Présage",
+        "texte": "Une règle change sur tout le plateau. Un seul Climat à la fois : le nouveau remplace l’ancien à son arrivée, et on ne peut pas en annoncer un tant qu’un autre est annoncé."
+      },
+      "carte": {
+        "nom": "Trêve",
+        "etiquetteHaut": "Au prochain tour",
+        "etiquetteBas": "+ En plus du coup",
+        "descriptionAccessible": "Trêve, au prochain tour, en plus de votre coup : Annoncée, elle arrive au début de votre prochain tour. Pendant 3 coups, aucune capture n’est permise (prise en passant comprise), sauf pour sortir d’un échec. L’adversaire reprend les captures le premier.",
+        "teinte": "85",
+        "couleurLueur": "hsl(85 100% 60%)",
+        "couleurEmbleme": "rgb(255, 255, 255)"
+      },
+      "images": {
+        "carte": {
+          "fichier": "D1/truce_carte.png",
+          "largeur": 1312,
+          "hauteur": 1763
+        },
+        "embleme": {
+          "fichier": "D1/truce_embleme.png",
+          "largeur": 758,
+          "hauteur": 758
+        },
+        "emblemeSvg": "D1/truce_embleme.svg"
+      }
+    },
+    {
+      "id": "blood_moon",
+      "nom": "Lune de sang",
+      "accroche": "Qui peut prendre, doit prendre.",
+      "regle": "Annoncée, elle arrive au début de votre prochain tour. Pendant 3 coups, un joueur qui peut capturer doit capturer ; il choisit la capture (prise en passant comprise). L’adversaire retrouve le premier sa liberté.",
+      "legendesScene": [],
+      "arrivee": "Au prochain tour (annoncée)",
+      "votreCoup": "Joué en plus",
+      "duree": "3 coups (vous, lui, vous)",
+      "rarete": "Épique",
+      "restriction": null,
+      "famille": {
+        "nom": "Climats",
+        "quand": "Présage",
+        "texte": "Une règle change sur tout le plateau. Un seul Climat à la fois : le nouveau remplace l’ancien à son arrivée, et on ne peut pas en annoncer un tant qu’un autre est annoncé."
+      },
+      "carte": {
+        "nom": "Lune de sang",
+        "etiquetteHaut": "Au prochain tour",
+        "etiquetteBas": "+ En plus du coup",
+        "descriptionAccessible": "Lune de sang, au prochain tour, en plus de votre coup : Annoncée, elle arrive au début de votre prochain tour. Pendant 3 coups, un joueur qui peut capturer doit capturer ; il choisit la capture (prise en passant comprise). L’adversaire retrouve le premier sa liberté.",
+        "teinte": "0",
+        "couleurLueur": "hsl(0 100% 60%)",
+        "couleurEmbleme": "rgb(255, 255, 255)"
+      },
+      "images": {
+        "carte": {
+          "fichier": "D1/blood_moon_carte.png",
+          "largeur": 1312,
+          "hauteur": 1763
+        },
+        "embleme": {
+          "fichier": "D1/blood_moon_embleme.png",
+          "largeur": 758,
+          "hauteur": 758
+        },
+        "emblemeSvg": "D1/blood_moon_embleme.svg"
+      }
+    },
+    {
+      "id": "ice_age",
+      "nom": "Ère glaciaire",
+      "accroche": "Le front se fige.",
+      "regle": "Annoncée, elle arrive au début de votre prochain tour. Pendant 4 coups, tous les pions des deux camps sont gelés : ils ne bougent ni ne capturent. Un roi ne peut toujours pas se placer sur une case qu’attaque un pion adverse.",
+      "legendesScene": [
+        "Avant",
+        "Pions gelés : ils ne bougent plus"
+      ],
+      "arrivee": "Au prochain tour (annoncée)",
+      "votreCoup": "Joué en plus",
+      "duree": "4 coups (2 chacun)",
+      "rarete": "Rare",
+      "restriction": null,
+      "famille": {
+        "nom": "Climats",
+        "quand": "Présage",
+        "texte": "Une règle change sur tout le plateau. Un seul Climat à la fois : le nouveau remplace l’ancien à son arrivée, et on ne peut pas en annoncer un tant qu’un autre est annoncé."
+      },
+      "carte": {
+        "nom": "Ère glaciaire",
+        "etiquetteHaut": "Au prochain tour",
+        "etiquetteBas": "+ En plus du coup",
+        "descriptionAccessible": "Ère glaciaire, au prochain tour, en plus de votre coup : Annoncée, elle arrive au début de votre prochain tour. Pendant 4 coups, tous les pions des deux camps sont gelés : ils ne bougent ni ne capturent. Un roi ne peut toujours pas se placer sur une case qu’attaque un pion adverse.",
+        "teinte": "222",
+        "couleurLueur": "hsl(222 100% 60%)",
+        "couleurEmbleme": "rgb(255, 255, 255)"
+      },
+      "images": {
+        "carte": {
+          "fichier": "D1/ice_age_carte.png",
+          "largeur": 1312,
+          "hauteur": 1763
+        },
+        "embleme": {
+          "fichier": "D1/ice_age_embleme.png",
+          "largeur": 758,
+          "hauteur": 758
+        },
+        "emblemeSvg": "D1/ice_age_embleme.svg"
+      }
+    },
+    {
+      "id": "blast",
+      "nom": "Déflagration",
+      "accroche": "Chaque prise est un sacrifice.",
+      "regle": "Annoncée, elle arrive au début de votre prochain tour. Pendant 4 coups, toute prise fait exploser la pièce qui prend avec sa victime : les deux disparaissent. Les pièces voisines ne craignent rien. Un roi prend normalement.",
+      "legendesScene": [
+        "La dame prend le cavalier",
+        "Les deux disparaissent"
+      ],
+      "arrivee": "Au prochain tour (annoncée)",
+      "votreCoup": "Joué en plus",
+      "duree": "4 coups (2 chacun)",
+      "rarete": "Épique",
+      "restriction": null,
+      "famille": {
+        "nom": "Climats",
+        "quand": "Présage",
+        "texte": "Une règle change sur tout le plateau. Un seul Climat à la fois : le nouveau remplace l’ancien à son arrivée, et on ne peut pas en annoncer un tant qu’un autre est annoncé."
+      },
+      "carte": {
+        "nom": "Déflagration",
+        "etiquetteHaut": "Au prochain tour",
+        "etiquetteBas": "+ En plus du coup",
+        "descriptionAccessible": "Déflagration, au prochain tour, en plus de votre coup : Annoncée, elle arrive au début de votre prochain tour. Pendant 4 coups, toute prise fait exploser la pièce qui prend avec sa victime : les deux disparaissent. Les pièces voisines ne craignent rien. Un roi prend normalement.",
+        "teinte": "25",
+        "couleurLueur": "hsl(25 100% 60%)",
+        "couleurEmbleme": "rgb(255, 255, 255)"
+      },
+      "images": {
+        "carte": {
+          "fichier": "D1/blast_carte.png",
+          "largeur": 1312,
+          "hauteur": 1763
+        },
+        "embleme": {
+          "fichier": "D1/blast_embleme.png",
+          "largeur": 758,
+          "hauteur": 758
+        },
+        "emblemeSvg": "D1/blast_embleme.svg"
+      }
+    },
+    {
+      "id": "ice_wall",
+      "nom": "Mur de glace",
+      "accroche": "Ici, plus personne ne passe.",
+      "regle": "Une case vide entre la 3e et la 6e rangée devient infranchissable pour les deux camps, jusqu’à la fin de la partie : aucune pièce ne peut s’y arrêter ni la traverser. Un cavalier peut sauter par-dessus.",
+      "legendesScene": [
+        "Sans le mur",
+        "Le mur arrête la tour"
+      ],
+      "arrivee": "Immédiate",
+      "votreCoup": "Joué en plus",
+      "duree": "Jusqu’à la fin de la partie",
+      "rarete": "Commune",
+      "restriction": null,
+      "famille": {
+        "nom": "Terrains",
+        "quand": "Tout de suite",
+        "texte": "Des cases changent pour les deux camps. Les Terrains se cumulent, jamais sur la même case ; une seule Faille à la fois."
+      },
+      "carte": {
+        "nom": "Mur de glace",
+        "etiquetteHaut": "Immédiat",
+        "etiquetteBas": "+ En plus du coup",
+        "descriptionAccessible": "Mur de glace, immédiat, en plus de votre coup : Une case vide entre la 3e et la 6e rangée devient infranchissable pour les deux camps, jusqu’à la fin de la partie : aucune pièce ne peut s’y arrêter ni la traverser. Un cavalier peut sauter par-dessus.",
+        "teinte": "200",
+        "couleurLueur": "hsl(200 100% 60%)",
+        "couleurEmbleme": "rgb(255, 255, 255)"
+      },
+      "images": {
+        "carte": {
+          "fichier": "D1/ice_wall_carte.png",
+          "largeur": 1312,
+          "hauteur": 1763
+        },
+        "embleme": {
+          "fichier": "D1/ice_wall_embleme.png",
+          "largeur": 758,
+          "hauteur": 758
+        },
+        "emblemeSvg": "D1/ice_wall_embleme.svg"
+      }
+    },
+    {
+      "id": "rift",
+      "nom": "Faille",
+      "accroche": "Le plateau se fend en deux.",
+      "regle": "Choisissez la 4e ou la 5e rangée. Pendant 4 coups, toutes ses cases vides deviennent un gouffre : aucune pièce ne peut s’y arrêter ni le traverser. Les cavaliers passent par-dessus.",
+      "legendesScene": [
+        "Avant",
+        "La faille coupe le plateau"
+      ],
+      "arrivee": "Immédiate",
+      "votreCoup": "Joué en plus",
+      "duree": "4 coups (2 chacun)",
+      "rarete": "Commune",
+      "restriction": null,
+      "famille": {
+        "nom": "Terrains",
+        "quand": "Tout de suite",
+        "texte": "Des cases changent pour les deux camps. Les Terrains se cumulent, jamais sur la même case ; une seule Faille à la fois."
+      },
+      "carte": {
+        "nom": "Faille",
+        "etiquetteHaut": "Immédiat",
+        "etiquetteBas": "+ En plus du coup",
+        "descriptionAccessible": "Faille, immédiat, en plus de votre coup : Choisissez la 4e ou la 5e rangée. Pendant 4 coups, toutes ses cases vides deviennent un gouffre : aucune pièce ne peut s’y arrêter ni le traverser. Les cavaliers passent par-dessus.",
+        "teinte": "285",
+        "couleurLueur": "hsl(285 100% 60%)",
+        "couleurEmbleme": "rgb(255, 255, 255)"
+      },
+      "images": {
+        "carte": {
+          "fichier": "D1/rift_carte.png",
+          "largeur": 1312,
+          "hauteur": 1763
+        },
+        "embleme": {
+          "fichier": "D1/rift_embleme.png",
+          "largeur": 758,
+          "hauteur": 758
+        },
+        "emblemeSvg": "D1/rift_embleme.svg"
+      }
+    },
+    {
+      "id": "tide",
+      "nom": "Grande Marée",
+      "accroche": "La mer avance pour tout le monde.",
+      "regle": "Rituel : la carte remplace votre coup. Tous les pions des deux camps qui sont sur leurs 2e à 5e rangées avancent d’une case, si elle est libre. C’est ensuite à l’adversaire de jouer.",
+      "legendesScene": [
+        "Avant",
+        "Tous les pions avancent"
+      ],
+      "arrivee": "Immédiate",
+      "votreCoup": "Remplacé par la carte",
+      "duree": "Instantané",
+      "rarete": "Rare",
+      "restriction": null,
+      "famille": {
+        "nom": "Événement",
+        "quand": "Rituel",
+        "texte": "Il agit une fois, à la place de votre coup, et ne laisse aucun effet derrière lui."
+      },
+      "carte": {
+        "nom": "Grande Marée",
+        "etiquetteHaut": "Immédiat",
+        "etiquetteBas": "Remplace le coup",
+        "descriptionAccessible": "Grande Marée, immédiat, remplace votre coup : Rituel : la carte remplace votre coup. Tous les pions des deux camps qui sont sur leurs 2e à 5e rangées avancent d’une case, si elle est libre. C’est ensuite à l’adversaire de jouer.",
+        "teinte": "172",
+        "couleurLueur": "hsl(172 100% 60%)",
+        "couleurEmbleme": "rgb(255, 255, 255)"
+      },
+      "images": {
+        "carte": {
+          "fichier": "D1/tide_carte.png",
+          "largeur": 1312,
+          "hauteur": 1763
+        },
+        "embleme": {
+          "fichier": "D1/tide_embleme.png",
+          "largeur": 758,
+          "hauteur": 758
+        },
+        "emblemeSvg": "D1/tide_embleme.svg"
+      }
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 // scripts du site. Rien n'est changé dans src/ : on remplace seulement, dans la page, les sources de temps du navigateur.
 //
 // - Hasard semé (mulberry32, `graine`) : Math.random du fil principal (main de l'accueil, particules, secousse,
-//   identifiants de three.js). Le Worker de l'IA garde son propre hasard (le script n'y est pas injecté).
+//   identifiants de three.js). Le Worker de l'IA n'est pas touché ici : jeu.mjs (nouvelleVue) sème son hasard à part.
 // - Temps piloté : performance.now, Date.now (gsap lit Date.now ; pendules et compte à rebours du choix aussi),
 //   requestAnimationFrame, setTimeout/setInterval (et leurs clear*) suivent `__t`, qui n'avance que par `__step(ms)` :
 //   minuteries échues dans l'ordre, puis les images demandées, puis 8 allers-retours de messages (rendus de React),
@@ -12,8 +12,10 @@
 // - Sons : le site synthétise tous ses sons (src/client/sound.ts : oscillateurs et bruit filtré). Chaque appel de
 //   OscillatorNode.start est relevé avec sa forme d'onde et sa fréquence de départ ; les oscillateurs lancés dans la
 //   même tâche forment un son, reconnu par sa signature (voir classerSon dans rush.mjs). `__sons` : [{ t, osc }].
-// - Réseau et IA : `__wsIn` compte les messages reçus par les WebSocket (socket.io), `__workerOut` et `__workerIn` les
-//   messages envoyés au Worker de l'IA et reçus de lui (l'IA réfléchit tant que out > in).
+// - Réseau et IA : `__wsIn` compte les messages reçus par les WebSocket (socket.io), `__wsMaj` les mises à jour de
+//   partie (game:update) parmi eux, `__workerOut` et `__workerIn` les messages envoyés au Worker de l'IA et reçus de
+//   lui (l'IA réfléchit tant que out > in).
+// - L'horloge pilotée ne dépasse jamais le temps réel écoulé depuis le chargement (voir __step).
 export function horlogeRush({ graine, t0 }) {
   let a = graine >>> 0;
   Math.random = () => {
@@ -41,6 +43,7 @@ export function horlogeRush({ graine, t0 }) {
   const base = t0 ?? realDateNow();
   Date.now = () => Math.floor(base + window.__t);
 
+  const realSetTimeout = window.setTimeout.bind(window);
   const timers = new Map();
   let nextId = 1;
   const add = (fn, ms, args, every) => {
@@ -61,8 +64,15 @@ export function horlogeRush({ graine, t0 }) {
       c.port1.onmessage = () => resolve();
       c.port2.postMessage(0);
     });
+  // L'horloge pilotée ne dépasse jamais le temps réel écoulé depuis le chargement : le délai de ping d'engine.io
+  // (socket.io, minuterie pilotée de pingInterval + pingTimeout) ne peut donc pas échoir avant le ping suivant du
+  // serveur, qui arrive en temps réel. Pendant les captures, l'horloge pilotée est de toute façon bien plus lente.
+  const realStart = realDateNow();
   window.__step = async ms => {
     const target = window.__t + ms;
+    for (let wait = target - (realDateNow() - realStart); wait > 0; wait = target - (realDateNow() - realStart)) {
+      await new Promise(r => realSetTimeout(r, Math.min(wait, 250)));
+    }
     for (let guard = 0; guard < 10000; guard++) {
       let id = 0;
       let due = Infinity;
@@ -128,11 +138,15 @@ export function horlogeRush({ graine, t0 }) {
 
   // --- Réseau (socket.io) et Worker de l'IA ------------------------------------------------------------------------
   window.__wsIn = 0;
+  window.__wsMaj = 0;
   const WS = window.WebSocket;
   window.WebSocket = class extends WS {
     constructor(...args) {
       super(...args);
-      this.addEventListener('message', () => window.__wsIn++);
+      this.addEventListener('message', e => {
+        window.__wsIn++;
+        if (typeof e.data === 'string' && e.data.startsWith('42["game:update"')) window.__wsMaj++;
+      });
     }
   };
   window.__workerOut = 0;

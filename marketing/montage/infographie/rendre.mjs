@@ -8,7 +8,7 @@ import { mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
-import { CARTES, CHRONO, DUREES_EN, FAMILLES, ORDRE, SON_CARTE, TEXTES } from './contenu.mjs';
+import { CARTES, CHRONO, DUREES_EN, DUREES_FR, FAMILLES, ORDRE, SON_CARTE, TEXTES } from './contenu.mjs';
 
 const require = createRequire(import.meta.url);
 let playwright;
@@ -31,7 +31,7 @@ function cartes(langue) {
     const famille = FAMILLES[s.famille.nom];
     if (!famille) throw new Error(`Famille inconnue : ${s.famille.nom}`);
     const t = CARTES[id][langue];
-    let duree = s.duree;
+    let duree = DUREES_FR[s.duree] ?? s.duree;
     if (langue === 'en') {
       duree = DUREES_EN[s.duree];
       if (!duree) throw new Error(`Durée sans traduction : ${s.duree}`);

@@ -16,8 +16,7 @@
    "entree": 0.05,
    "sortie": 2.2,
    "transition": {
-    "type": "fondu",
-    "duree": 0.2
+    "type": "coupe"
    }
   },
   {
@@ -69,8 +68,10 @@
    "texte": "Une rangée devient un *gouffre*.",
    "plan": "effet",
    "debutRush": 3.45,
-   "position": "haut",
-   "taille": 56
+   "position": {
+    "y": 250
+   },
+   "taille": 52
   },
   {
    "texte": "Le coup du berger marche encore.",

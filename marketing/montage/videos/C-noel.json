@@ -91,7 +91,7 @@
   {
    "id": "lien",
    "rush": "C7b_defi_ami_formulaire",
-   "entree": 2.833,
+   "entree": 2.867,
    "sortie": 5.0,
    "touches": false
   }
@@ -143,27 +143,35 @@
    "texte": "Une rangée devient un *gouffre*.",
    "plan": "effet",
    "debutRush": 3.45,
-   "position": "haut",
-   "taille": 56
+   "position": {
+    "y": 250
+   },
+   "taille": 52
   },
   {
    "texte": "Case murée. Pour toujours.",
    "plan": "mur",
-   "position": "haut",
-   "taille": 60
+   "position": {
+    "y": 250
+   },
+   "taille": 52
   },
   {
    "texte": "Les pions avancent d'une case.",
    "plan": "maree",
-   "position": "haut",
-   "taille": 62
+   "position": {
+    "y": 250
+   },
+   "taille": 52
   },
   {
    "texte": "Pions gelés. Des deux côtés.",
    "plan": "glace",
    "debutRush": 0.5,
-   "position": "haut",
-   "taille": 56
+   "position": {
+    "y": 250
+   },
+   "taille": 52
   },
   {
    "texte": "Le coup du berger marche encore.",

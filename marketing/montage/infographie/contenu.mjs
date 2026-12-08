@@ -13,6 +13,12 @@ export const FAMILLES = {
   Événement: { fr: 'Événement', en: 'Event', cle: 'evenement', quand: { fr: 'remplace le coup', en: 'replaces your move' }, etiquette: 'etiquetteBas' },
 };
 
+// Durées françaises : le site vouvoie (« vous, lui, vous »), l'infographie tutoie (« Choisis », « ton coup »).
+// Seul le pronom change ; le reste du champ « duree » est repris mot pour mot.
+export const DUREES_FR = {
+  '3 coups (vous, lui, vous)': '3 coups (toi, lui, toi)',
+};
+
 // Durées anglaises : traduction mot pour mot du champ « duree ».
 export const DUREES_EN = {
   '6 coups (3 chacun)': '6 moves (3 each)',

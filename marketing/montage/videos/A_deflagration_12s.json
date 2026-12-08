@@ -21,7 +21,7 @@
     { "texte": "Échecs : chaque prise fait *exploser* ta pièce.", "style": "accroche", "position": { "y": 268 }, "debut": 0, "fin": 1.5 },
     { "texte": "Je lance *Déflagration*.", "plan": "carte", "debut": 0, "fin": 1.3, "position": "haut", "taille": 62 },
     { "texte": "Toute prise devient un *sacrifice*.", "plan": "carte", "debut": 1.3, "fin": 3.06, "position": "haut", "taille": 58 },
-    { "texte": "Il prend avec sa dame…", "plan": "reponse", "debutRush": 3.37, "fin": 3.1, "position": "haut", "taille": 62 },
+    { "texte": "Il prend avec sa dame…", "plan": "reponse", "debutRush": 3.25, "fin": 3.1, "position": "haut", "taille": 62 },
     { "texte": "…adieu la dame.", "plan": "prise", "debutRush": 4.45, "position": "haut" }
   ],
   "sons": [

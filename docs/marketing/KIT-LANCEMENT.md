@@ -93,7 +93,7 @@ Le post contient l'infographie anglaise. Le lien va en commentaire, et les règl
 > - Blood Moon: whoever can capture must capture.
 > - Detonation: every capture also destroys the capturing piece; kings capture normally.
 > - Ice Wall: one empty square becomes impassable for the rest of the game; knights jump over it.
-> - Great Tide: every pawn still in its own half steps forward, and it replaces your move.
+> - Great Tide: every pawn on its 2nd to 5th rank, on both sides, steps forward one square if it is free, and it replaces your move.
 >
 > Weather cards are announced one turn in advance. The full card sheet is in the image. I'm mostly after balance feedback: which card feels broken, and why? (The site is French-only for now; link in the comments.)
 

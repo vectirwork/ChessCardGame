@@ -119,7 +119,7 @@
 | 17,0 → 21,0 s | /jouer → « Défier un ami » → « Créer le lien » → lien créé | « Ou défie ton pote avec un simple lien. » | Clic |
 | 21,0 → 25,0 s | Carton final | « chess-powers.com » en très gros, et dessous « Gratuit · mobile et ordinateur » (≥ 3 s). La dernière image reprend l'accueil du plan 1. | Son de la carte |
 
-« Tous les pions avancent » est un raccourci. La Grande Marée fait avancer les pions encore dans leur moitié de l'échiquier ; sur le plan filmé, ce sont tous les pions.
+« Tous les pions avancent » est un raccourci. La Grande Marée fait avancer d'une case, si elle est libre, les pions des deux camps qui sont sur leurs 2e à 5e rangées (texte de /cartes) ; sur le plan filmé, ce sont tous les pions.
 
 **Légende.** Pas de compte, pas d'appli : l'accueil est déjà une partie. Tu lances quel pouvoir en premier ? Lien en bio. #echecs #chess #chesstok #jeuxvideo
 
@@ -160,7 +160,7 @@ Règles courtes proposées. Elles sont à vérifier contre les textes du site : 
 | Déflagration | Climat | « Toute prise détruit aussi le preneur », avec la mention « un roi prend normalement » |
 | Mur de glace | Terrain | « Une case bloquée jusqu'à la fin » |
 | Faille | Terrain | « Une rangée devient un gouffre » |
-| Grande Marée | Événement | « Les pions encore chez eux avancent », avec la mention « remplace ton coup » |
+| Grande Marée | Événement | « Les pions des deux camps avancent d'une case », avec la mention « de la 2e à la 5e rangée · remplace ton coup » |
 
 **Déclinaisons :**
 - 1080 × 1920 pour les stories ;
@@ -173,6 +173,27 @@ Règles courtes proposées. Elles sont à vérifier contre les textes du site : 
 - aucune carte Duel n'apparaît.
 
 **Légende.** Tu choisis 3 pouvoirs sur 8, ton adversaire les voit, et chacun change la règle pour les deux camps. Lequel tu bannirais ? Gratuit, sans compte : chess-powers.com #echecs #chess #jeudesociete #variantes
+
+## Ajustements après la capture (8 décembre)
+
+Les rushes existent (`marketing/rushes/INDEX.md`). Ils diffèrent du plan sur quelques points ; ces ajustements priment sur les tableaux ci-dessus.
+
+- **Son d'explosion.** Le jeu n'a pas de son d'explosion propre : à la prise sous Déflagration, il joue `capture`. Pour le plan d'ouverture de A, ce son est « renforcé » : doublé, plus grave, plus fort. Il reste le son du jeu.
+- **Sons des cartes.** Sept Pouvoirs sur huit partagent la même signature dans le jeu. Seul le Mur de glace a un son propre. « Son de la carte » veut dire `sons/carte_<id>.wav`.
+- **A, plan « Prenez petit ».**
+  - Le rush n'existe qu'en 412 × 915 (`A4_prenez_petit_412x915`, 1080 × 2400). On le recadre en 9:16 sur l'échiquier.
+  - En 432 × 768, le site fait sauter la page au moment de la résolution : le bouton « Problème suivant » prend le focus.
+- **B.** On prend les trois rushes en 412 × 915 (`B1_position_412x915`, `B2_refus_txa7_412x915`, `B3_solution_412x915`). Ils ont le même cadrage, recadré en 9:16.
+- **C, plan des trois effets.**
+  - Ère glaciaire : `C3b_glace_arrivee`, où les pions gèlent (`C3_glace` ne montre que l'annonce).
+  - Grande Marée : `C4_maree`, de 2,1 à 5,3 s.
+  - Mur de glace : `C5_mur`, de 2,8 à 3,7 s.
+- **C, plan du mat.**
+  - `C6_mat` est un mat du berger dans une partie entre amis. L'en-tête affiche l'adversaire « Hugo · Invité », et non l'Oracle.
+  - Le carton devient donc « Le coup du berger marche encore. » au lieu de « L'Oracle a 3 niveaux. Bon courage. ».
+  - On coupe avant le panneau de fin de partie, qui parle de « débloquer des skins ».
+- **C, plan « Défier un ami ».** On prend `C7b_defi_ami_formulaire`. `C7_defi_ami` montre deux secondes la porte « Partie amicale · Ouverte à tous » (partie contre un inconnu).
+- **Grande Marée (D).** Le texte exact de /cartes parle des pions « sur leurs 2e à 5e rangées » ; la règle courte du tableau D est corrigée en conséquence.
 
 ## Gabarit de montage (pour les vidéos suivantes)
 

@@ -1,0 +1,1192 @@
+[
+ {
+  "angle": "precedents",
+  "constats": [
+   {
+    "titre": "Balatro : le déclic vient de créateurs moyens recommandés par leur propre communauté, pas de la pub ni de Reddit",
+    "detail": "Selon le récit de LocalThunk lui-même, Balatro avait 48 souhaits Steam fin mai 2023 et 183 le 10 juin. À la mi-juin, Dan Gheesling joue au jeu en stream ; il l'avait découvert dans le salon « suggestions de jeux » de son Discord, et il dit jouer rarement aux jeux reçus par e-mail à froid (un GIF animé et un message personnel aident). Northernlion suit à la mi-juillet : 28 661 souhaits fin juillet, 208 401 le jour du lancement (20 février 2024). La démo limitée à 50 manches a été « une erreur » ; une démo limitée en contenu a mieux marché. Playstack cite 100 000 téléchargements de démo en trois mois, un tournoi de 6 streamers (19 janvier 2024, pic de 5 600 spectateurs) et trois piliers : démo jouable, créateurs, communauté. L'éditeur préfère « montrer des gens qui jouent » aux bandes-annonces. LocalThunk dit que ses posts Reddit et Twitter n'ont jamais pris. Résultat : 119 000 ventes Steam le premier jour, 1 million en moins d'un mois, 5 millions annoncés en janvier 2025. Ce qui ne se reproduit pas : un éditeur, le Steam Next Fest, un jeu payant sur PC.",
+    "application": "Spellmate a déjà la meilleure « démo » possible : le jeu complet, en un clic, sans compte. Ce qui manque, c'est d'être recommandé à un créateur par sa propre communauté. Concrètement : repérer 20 à 30 créateurs francophones de taille moyenne (échecs, variantes, jeux de société, jeux web) qui ont un salon de suggestions, et y faire poster le jeu par de vrais joueurs. Préparer un GIF de 3 à 5 s par pouvoir. Vers trois mois, organiser un « tournoi des créateurs » de 4 à 6 streamers par lien d'invitation.",
+    "sources": [
+     "https://localthunk.com/blog/balatro-timeline-3aarh",
+     "https://www.pushtotalk.gg/p/the-word-of-mouth-magic-behind-balatro",
+     "https://newsletter.gamediscover.co/p/how-balatro-hit-1-million-sales-in",
+     "https://www.gematsu.com/2025/01/balatro-sales-top-five-million"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Gambonanza (2026) : le cas le plus proche, un Français seul avec des échecs « qui cassent les règles »",
+    "detail": "Gambonanza est un roguelike d'échecs du développeur solo français Blukulélé, co-édité par Sidekick Publishing et Stray Fawn Publishing. Il est sorti le 1er mai 2026 sur PC, iOS et Android. Chiffres de presse : environ 60 000 souhaits en janvier 2026 ; au Steam Next Fest de février 2026, de 100 000 à 138 000 environ ; plus de 170 000 téléchargements de la démo avant la sortie. Ventes : plus de 200 000 en deux semaines environ (à peu près 135 000 sur Steam et 75 000 sur mobile), puis 300 000 en trois mois environ. Le développeur dit avoir touché à peu près 220 000 $ après frais. Ses deux jeux précédents s'étaient vendus à moins de 700 exemplaires en tout. Il juge les événements et tests publics Steam « incroyablement » efficaces, et dit : « It still feels a bit random honestly. » La critique est mitigée (Metacritic 64) : le bouche-à-oreille des joueurs a pesé plus que la presse.",
+    "application": "Ce cas prouve qu'en 2026 un large public paie pour « des échecs + une règle folle ». Mais il est passé par Steam et le mobile (achat unique, démo, festivals Steam), alors que Spellmate est un site gratuit : ce levier ne se transpose pas tel quel au test de 50 €. Deux enseignements à garder. D'abord le message : « des échecs qui cassent les règles » se vend. Ensuite une option à moyen terme : une version Steam ou mobile avec démo, ou une prise de contact avec un éditeur qui publie déjà ce genre, mais seulement une fois l'accroche prouvée.",
+    "sources": [
+     "https://automaton-media.com/en/news/it-still-feels-a-bit-random-honestly-solo-indie-dev-whose-breakout-hit-sold-200000-units-in-two-weeks-shares-detailed-breakdown-of-sales-and-what-boosted-wishli/",
+     "https://nichegamer.com/gambonanza-sells-300000-copies-across-steam-and-mobile/",
+     "https://en.wikipedia.org/wiki/Gambonanza"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Shotgun King : un prototype gratuit que les vidéastes reprennent parce qu'il leur fait des vues",
+    "detail": "PUNKCAKE Délicieux est un studio français fondé en 2021 par deux personnes. Shotgun King est né à la Ludum Dare 50 (avril 2022, thème « Delay the inevitable »), qu'ils ont gagnée. Selon le studio, la version gratuite de la jam devenait virale sur YouTube avant même les résultats : les créateurs qui en parlaient faisaient plus de vues que d'habitude, ce qui en attirait d'autres. La version Steam est sortie le 12 mai 2022. C'était leur 9e jeu (18 en trois ans), et ils attribuent une grande part du succès à la chance. Je n'ai trouvé aucun chiffre de ventes public.",
+    "application": "Le moteur, c'est la performance pour le créateur : il revient vers un jeu qui lui fait des vues. Pour Spellmate, les moments forts et compréhensibles sans le son (Déflagration, Faille, Grande Marée, roi qui bascule) sont la matière première des miniatures et des clips. Ils doivent être faciles à capturer. Autre leçon : multiplier les essais bon marché plutôt que de tout miser sur une seule vidéo.",
+    "sources": [
+     "https://zatu.com/en-us/blogs/interviews/shotgun-king-interview-with-remy-devaux",
+     "https://en.wikipedia.org/wiki/Shotgun_King:_The_Final_Checkmate"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "5D Chess With Multiverse Time Travel : un titre qui est déjà le pitch, et une confusion qui devient du contenu",
+    "detail": "Le jeu de Conor Petersen (Thunkspace) est sorti le 22 juillet 2020 à 11,99 $. Il compte 6 644 évaluations Steam en anglais, à 96 % positives (relevé de décembre 2026). La bande-annonce a surtout suscité des réactions du type « je ne sais pas ce que je viens de voir, mais c'est génial ». La communauté a produit des vidéos d'explication (Oliver Lugg, Jim Dahl). Hikaru Nakamura y a joué en août 2020 sans lire les règles et a déclaré que le jeu n'avait aucun sens, ce qui a fait polémique. Je n'ai trouvé aucune donnée de ventes publique. Le titre fait écho au mème « 4D chess » ; c'est mon rapprochement, le développeur ne l'a pas confirmé.",
+    "application": "Le nom « Spellmate » ne dit pas ce qu'est le jeu (le domaine chess-powers.com, si). Dans chaque vidéo ou publicité, la première seconde doit annoncer la promesse en texte à l'écran : « Les échecs… mais avec des pouvoirs », ou « Les échecs, mais chaque prise explose ». Il faut aussi fournir aux créateurs une règle expliquée en 10 secondes, pour éviter l'effet Hikaru (il ne lit pas les règles et conclut que « ça n'a aucun sens »).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/5D_Chess_with_Multiverse_Time_Travel",
+     "https://store.steampowered.com/app/1349230/",
+     "https://scratch.mit.edu/discuss/post/7307972"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Duck Chess : six ans de sommeil, puis une seule vidéo d'un créateur amateur de variantes",
+    "detail": "Tim Paulden, du club d'Exeter, invente la variante début 2016 ; ChessBase en parle en 2017, puis presque rien. Après son ajout à la plateforme de variantes de chess.com, elle « devient virale » la semaine du 8 octobre 2022, à la suite d'une vidéo d'Eric Rosen (130 000 vues à cette date). Hikaru Nakamura, Anna Cramling et Levy Rozman suivent, et les premiers t-shirts sortent dès le 12 octobre. chess.com organise depuis des championnats (2 500 $ de prix en 2025). L'élément visuel absurde, un canard en caoutchouc, fait mème immédiatement. Une page chess.com plus récente date la viralité de 2023 ; le site de l'inventeur et la page de lexique de chess.com disent 2022.",
+    "application": "Un bon concept peut dormir des années ; le déclencheur est un créateur qui aime déjà les variantes, pas une campagne. Il faut donc cibler d'abord les créateurs qui jouent des variantes, en français en priorité puisque le site est en français. Et faire d'un pouvoir la « mascotte » visuelle du jeu, comme le canard : Déflagration ou Mur de glace.",
+    "sources": [
+     "https://duckchess.com",
+     "https://www.chess.com/news/view/chesscom-launches-duck-seirawan-setup-chess",
+     "https://www.chess.com/terms/duck-chess",
+     "https://www.chess.com/news/view/announcing-chesscom-duck-chess-championship-2025"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Spell Chess (chess.com) : le concept « échecs + sorts » existe déjà, gratuit, chez le leader",
+    "detail": "Spell Chess a été lancé le 1er septembre 2023, pendant un partenariat d'un mois entre chess.com et Supercell (Clash Royale, Clash of Clans). Il ajoute deux sorts : Gel (une zone de 3×3 immobilisée) et Saut, en réserve limitée (5 gels et 2 sauts selon un guide de joueur), avec une recharge de 3 coups. Des championnats communautaires ont eu lieu en 2024 et 2025, gagnés les deux fois par Luca Moroni.",
+    "application": "Joueurs et créateurs d'échecs vont comparer. Le message doit montrer tout de suite les différences : 3 cartes choisies parmi 8, visibles des deux camps ; des effets qui frappent les DEUX camps (Trêve, Lune de sang, Grande Marée, Déflagration) ; le spectacle 3D ; une partie dès le premier toucher. Une infographie « 8 pouvoirs, 3 choisis, tout le monde est touché » y répond directement. Attention aussi à la proximité des noms « Spellmate » et « Spell Chess » dans les recherches.",
+    "sources": [
+     "https://www.chess.com/terms/spell-chess",
+     "https://www.pocketgamer.biz/supercell-launches-month-long-partnership-with-chesscom",
+     "https://www.chess.com/blog/JarlCarlander/quick-guide-to-spell-chess",
+     "https://www.chess.com/news/view/2025-community-championships-spell-chess-luca-moroni-wins"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Really Bad Chess : vendre les échecs à ceux qui « aiment l'idée mais pas d'y jouer »",
+    "detail": "Le jeu de Zach Gage est sorti sur iOS le 13 octobre 2016, puis sur Android en 2017 ; chaque camp reçoit une armée tirée au hasard. Gage explique (NPR, 16 octobre 2016) qu'il aimait l'idée des échecs sans aimer y jouer, surtout contre un ami bien plus fort. Il a donc emprunté au poker la « chance du débutant », et son jeu lui a finalement appris à jouer. Le jeu est gratuit avec un achat intégré à 2,99 $. Il est devenu en 2023 un casse-tête quotidien sur Puzzmo. Je n'ai trouvé aucun chiffre de téléchargements.",
+    "application": "Une cible nette et peu exploitée : les gens qui perdent toujours contre leur ami plus fort aux échecs. Les pouvoirs (Trêve, Grande Marée, Sablier fou) rebattent les cartes. Accroche à tester : « Tu perds toujours contre ton pote aux échecs ? Essaie avec des pouvoirs. », avec le lien d'invitation sans compte en appel à l'action.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Really_Bad_Chess",
+     "https://www.nhpr.org/national/2016-10-16/really-bad-chess-a-game-that-introduces-an-element-of-luck",
+     "https://www.pocketgamer.com/really-bad-chess/update-zach-gages-really-bad-chess-is-out-now-on-ios/",
+     "https://www.gamedeveloper.com/design/puzzmo-co-creator-zach-gage-on-building-newspaper-games-that-can-last-forever"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Pawnbarian : un prototype web sur itch.io comme vitrine",
+    "detail": "Pawnbarian est un puzzle-roguelike où l'on joue des cartes pour déplacer un héros comme une pièce d'échecs. Il a commencé en 2020 comme courte version web sur itch.io, puis est sorti sur Steam et sur mobile avec une démo gratuite. La page itch.io affiche 4,7/5 sur 51 notes. Je n'ai trouvé aucun chiffre de ventes public.",
+    "application": "Créer une page itch.io pour Spellmate en tant que jeu web gratuit, qui renvoie vers chess-powers.com (étiquettes échecs, cartes, stratégie). Le coût est nul ; l'effet sera probablement faible, mais durable. C'est une vitrine, pas un levier de croissance.",
+    "sources": [
+     "https://j4nw.itch.io/pawnbarian",
+     "https://gamingonlinux.com/2020/05/pawnbarian-turns-chess-into-a-card-based-roguelike"
+    ],
+    "confiance": "faible"
+   },
+   {
+    "titre": "Chess960 / Freestyle : des décennies d'attente, puis Carlsen et des centaines de milliers de dollars",
+    "detail": "Fischer présente Chess960 en 1996. L'élan réel arrive avec le Freestyle Chess G.O.A.T. Challenge (février 2024), puis le Freestyle Chess Grand Slam Tour 2025, cofondé par Magnus Carlsen et l'investisseur Jan Henric Buettner : 750 000 $ par étape, 200 000 $ au vainqueur. Vient ensuite un accord avec la FIDE et un championnat du monde Freestyle FIDE (13 au 15 février 2026, Weissenhaus). L'organisateur ne fait pas payer la diffusion et vit des sponsors, qui exigent de l'audience.",
+    "application": "Non reproductible. Deux usages tout de même. D'abord, les variantes sont devenues « respectables » en 2026, ce qui répond à l'objection « ce ne sont pas de vrais échecs ». Ensuite, caler des publications sur ces événements, quand l'attention du public échecs est au plus haut. Ne jamais laisser entendre un quelconque soutien de Carlsen ou de la FIDE.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Freestyle_Chess_Grand_Slam_Tour",
+     "https://en.wikipedia.org/wiki/Weissenhaus_Freestyle_Chess_Grand_Slam",
+     "https://en.chessbase.com/post/chess960-or-freestyle-chess-how-it-all-began",
+     "https://en.chessbase.com/newsroom/post/freestyle-fide-etc-an-interview-with-jan-henric-buettner?page=0"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Les « Chess but… » et r/AnarchyChess : la culture mème est le terrain naturel, mais l'auto-promotion est surveillée",
+    "detail": "r/AnarchyChess a produit des mèmes durables (« Google en passant », « Holy hell »), une pièce inventée devenue mascotte (le knook) et même « Chess 2 », un jeu jouable dont les règles ont été écrites et votées par les membres. Le format court « Chess but… » existe sur YouTube Shorts. Sur r/chess, la règle 6 interdit l'auto-promotion aux comptes sans historique de participation ; la refonte d'avril 2024 tolère un peu d'auto-promotion pour les membres actifs, mais la promotion de produits payants y est en général interdite. Je l'ai lue sur un miroir tiers : à vérifier sur reddit.com. LocalThunk dit n'avoir rien tiré de Reddit pour Balatro.",
+    "application": "Participer avant de promouvoir. Sur r/AnarchyChess, poster des GIF de pouvoirs dans le registre mème (par exemple une Déflagration légendée « holy hell »). Proposer à la communauté de voter un 9e pouvoir, sur le modèle de Chess 2 : c'est du contenu et de l'implication. Écrire aux modérateurs avant tout post promotionnel sur r/chess. Ne pas compter sur Reddit pour le décollage.",
+    "sources": [
+     "https://knowyourmeme.com/memes/en-passant-google-en-passant",
+     "https://tvtropes.org/pmwiki/pmwiki.php/Memes/Chess",
+     "https://lr.in.psf.lt/r/chess/wiki/rules",
+     "https://localthunk.com/blog/balatro-timeline-3aarh"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Le boom de chess.com : pandémie, streamers coachés (PogChamps), Le Jeu de la dame et production en volume (GothamChess)",
+    "detail": "PogChamps (5 au 19 juin 2020) réunit 16 personnalités d'Internet, surtout des streamers Twitch, coachées et commentées par des maîtres (Hikaru Nakamura, Alexandra Botez), pour 50 000 $ de prix ; chess.com dit que l'audience a dépassé ses estimations. Le Jeu de la dame sort sur Netflix le 23 octobre 2020. Les nouveaux membres américains de chess.com passent d'environ 6 000 par jour (1er au 22 octobre) à plus de 30 000 certains jours ; Business Insider parle de plus de 100 000 inscriptions par jour à la mi-novembre. Selon NPD, aux États-Unis, les ventes de jeux d'échecs progressent de 87 % et celles de livres de 603 % en trois semaines. GothamChess publiait deux vidéos par jour, tous les jours, pendant un an ; c'est la première chaîne d'échecs à dépasser le milliard de vues. chess.com comptait plus de 200 millions de membres en avril 2025, dont 1,5 million de payants, et 250 millions début 2026. Côté français, Blitzstream (Kevin Bordi) est présenté par chess.com comme le streamer d'échecs le plus populaire de France ; il aurait coaché Sardoche, vainqueur de PogChamps 3 en 2021 (ce dernier point vient d'une source faible).",
+    "application": "Netflix, la pandémie et les budgets ne se reproduisent pas. Le format PogChamps, lui, se reproduit en petit et convient encore mieux à Spellmate : des streamers qui jouent peu aux échecs, avec un coach, car les pouvoirs réduisent l'écart de niveau. La leçon GothamChess est le volume et la régularité de publication.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/PogChamps",
+     "https://www.prweb.com/releases/sales_spikes_for_chess_books_and_sets_follow_debut_of_queens_gambit_the_npd_group_says/prweb17572067.htm",
+     "https://sports.yahoo.com/electrifying-chess-world-hails-queens-100024197.html",
+     "https://www.businessinsider.nl/chess-com-is-seeing-100000-sign-ups-a-day-following-the-success-of-netflix-series-the-queens-gambit-and-the-site-is-now-pitting-users-against-beth-harmon-bots/",
+     "https://en.wikipedia.org/wiki/Levy_Rozman",
+     "https://www.tubefilter.com/2023/06/08/youtube-millionaires-gothamchess/",
+     "https://techcrunch.com/?p=2998565",
+     "https://www.chess.com/news/view/chesscom-reaches-250-million-members",
+     "https://www.chess.com/article/view/streamer-of-the-month-blitzstream",
+     "https://everybodywiki.com/Kevin_Bordi"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Mittens : un bot doté d'une personnalité a dépassé le pic du Jeu de la dame",
+    "detail": "Mittens est un chaton lancé le 1er janvier 2023, affiché à 1 Elo mais très fort. Il use l'adversaire lentement et le chambre avec des répliques (citations d'Oppenheimer, de Van Gogh, de Nietzsche). Il a été retiré le 1er février (bots mensuels, donc rareté), puis est revenu en décembre 2023. En janvier 2023, environ 120 millions de parties ont été jouées contre les bots chats, dont environ 40 millions contre Mittens. La vidéo d'Hikaru « Mittens the chess bot will make you quit chess » dépasse 3,5 millions de vues. Janvier 2023 a compté 40 % de parties de plus que tout autre mois de l'histoire du site, avec un record de 31,7 millions de parties le 20 janvier et des serveurs saturés ; selon le WSJ, ce pic a dépassé celui du Jeu de la dame. Carlsen a refusé de l'affronter, parlant de « transparent marketing trick ».",
+    "application": "Spellmate a déjà un bot en page d'accueil, l'Oracle (3 niveaux). Une recherche rapide dans le code (/home/user/ChessCardGame/src/shared/config/home.ts) ne montre aucune réplique. Lui donner une voix en français coûte quelques heures et fabrique des captures partageables : une réplique par pouvoir lancé, une au mat, une quand il perd. Prévoir aussi des bots-événements à durée limitée (un bot de Noël en décembre). C'est le levier Mittens à la portée d'un fondateur seul.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mittens_(chess)",
+     "https://www.chess.com/blog/CHESScom/chess-is-booming-and-our-servers-are-struggling",
+     "https://slate.com/technology/2023/01/chess-dot-com-mittens-bot.html"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Lichess : un Français seul, gratuit et sans publicité, et des années de patience",
+    "detail": "Thibault Duplessis lance Lichess le 20 juin 2010 comme projet personnel. Le site est porté par une association à but non lucratif, financé par les dons, sans publicité, avec toutes les fonctions gratuites et un code open source (AGPL). Duplessis a payé presque tous les coûts de 2010 à 2016. Le site comptait 5,6 milliards de parties enregistrées en mai 2024 et se classait 277e sur Similarweb le 27 juin 2026. Aucune source ne mesure la part du bouche-à-oreille dans sa croissance.",
+    "application": "La promesse « gratuit, zéro pay-to-win » a déjà fait ses preuves dans les échecs en ligne, portée par un Français : il faut la mettre en avant dans tous les messages. Mais l'horizon se compte en mois, voire en années, pas en semaines.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lichess",
+     "https://lichess.org/blog/YF-ZORQAACAA89PI/why-lichess-will-always-be-free"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Wordle : une grille partageable qui ne divulgue rien",
+    "detail": "Wordle comptait 90 joueurs le 1er novembre 2021, plus de 300 000 le 2 janvier 2022, puis plus de 2 millions par semaine une semaine plus tard. Le partage par grille d'émojis a été ajouté en décembre 2021, après que Josh Wardle a vu des joueurs néo-zélandais taper les carrés de couleur à la main. Selon lui, la grille permet de « montrer comment on s'en est sorti sans gâcher le jeu ». Un seul mot par jour crée la rareté (environ 3 minutes de jeu). 1,2 million de résultats ont été partagés sur Twitter du 1er au 13 janvier 2022. Le New York Times a racheté le jeu le 31 janvier 2022 pour un montant « à sept chiffres bas ».",
+    "application": "C'est le levier le plus reproductible, et il est gratuit. Spellmate a déjà un problème du jour et une série (/home/user/ChessCardGame/src/client/pages/Puzzles.tsx), mais aucun partage du résultat : le seul partage existant est celui du lien d'invitation (/home/user/ChessCardGame/src/client/game/overlays.tsx). Il suffit d'ajouter un bouton qui copie par exemple : « Spellmate · Problème du jour n°… · résolu en 3 coups 🟩🟩🟩 · série 5 🔥 · chess-powers.com ». Même chose en fin de partie : « Maté par Déflagration au 23e coup ». Idée dérivée : une « partie du jour » avec les mêmes 3 cartes pour tout le monde.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wordle",
+     "https://thespinoff.co.nz/media/13-01-2022/those-coloured-boxes-on-twitter-are-new-zealands-fault",
+     "https://tech.slashdot.org/story/22/01/04/1412258/wordle-is-a-love-story"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "GeoGuessr : le format « défi impossible en 15 secondes »",
+    "detail": "GeoGuessr sort le 9 mai 2013 via Chrome Experiments et devient viral presque aussitôt ; le modèle est gratuit avec limites, plus des abonnements. Ludwig, les Sidemen et GeoWizard y jouent. Rainbolt publie sur TikTok à partir d'octobre 2021 des clips de défis qu'il s'impose : image vue un dixième de seconde, à moitié floutée, ou yeux bandés ; il compte 3,2 millions d'abonnés TikTok. Le jeu passe de 40 millions de comptes en juillet 2022 à plus de 60 millions en 2024. La Coupe du monde 2024 culmine à 254 918 spectateurs simultanés, et le Français Blinky la remporte.",
+    "application": "Un format de clip que le fondateur peut produire seul : « Je bats l'Oracle niveau 3 en ne jouant que la Trêve », « Mat en 1 grâce à la Faille », « Trouverez-vous le coup en 10 secondes ? » (problème du jour). En vertical, 15 à 30 s, avec le résultat visible à l'écran.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/GeoGuessr",
+     "https://www.tubefilter.com/2024/09/16/location-obsessed-creators-put-geoguessr-on-the-map/",
+     "https://en.wikipedia.org/wiki/Trevor_Rainbolt"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "agar.io : un seul post sur 4chan, puis les vidéastes, mais grâce à un écran plein de joueurs",
+    "detail": "Matheus Valadares, 19 ans, partage une adresse IP sur le forum /v/ de 4chan pour un test ; le jeu sort le 28 avril 2015, sans aucune autre promotion. Une semaine plus tard, Vinesauce publie une vidéo. Le 30 mai 2015, PewDiePie (42 millions d'abonnés) publie la première de ses neuf vidéos. Les vidéos du jeu cumulent 2 milliards de vues sur YouTube en mars 2016, et agar.io est la 7e recherche Google de 2015. Miniclip devient éditeur et les applications mobiles sortent en juillet 2015. Les joueurs formaient des « cartels » pour dominer le classement : un comportement social qui nourrit les vidéos.",
+    "application": "Le jeu web instantané fait de très bonnes vidéos, à condition qu'il y ait du monde. Spellmate n'a presque personne en ligne et l'appariement retombe sur l'IA. Il ne faut donc pas promettre « joue en ligne contre des humains » dans la vidéo ni dans la publicité. Pour les streamers, il faut miser sur le lien d'invitation : le streamer affronte les gens de son chat, un par un.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Agar.io",
+     "https://www.vice.com/en/article/a-browser-game-called-agario-got-googled-more-in-2015-than-fallout-4"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Point commun : aucun décollage étudié n'est attribué à la publicité payante",
+    "detail": "Dans toutes les sources consultées, le déclic vient d'ailleurs : d'un créateur (Balatro, Duck Chess, Shotgun King, agar.io, GeoGuessr, Mittens) ; d'un objet partageable (Wordle) ; d'événements de plateforme (Next Fest pour Balatro et Gambonanza) ; ou d'un événement culturel (Le Jeu de la dame). Aucune ne cite la publicité payante comme déclencheur. C'est une absence de preuve, pas la preuve d'une absence : les éditeurs ont pu acheter de la publicité sans le dire.",
+    "application": "Les 50 € ne vont pas « lancer » Spellmate. Ils servent à mesurer quel message accroche (coût par visite, part des visiteurs qui finissent une partie), pour savoir quoi produire ensuite en contenu gratuit.",
+    "sources": [
+     "https://localthunk.com/blog/balatro-timeline-3aarh",
+     "https://www.pushtotalk.gg/p/the-word-of-mouth-magic-behind-balatro",
+     "https://en.wikipedia.org/wiki/Wordle",
+     "https://en.wikipedia.org/wiki/Agar.io",
+     "https://automaton-media.com/en/news/it-still-feels-a-bit-random-honestly-solo-indie-dev-whose-breakout-hit-sold-200000-units-in-two-weeks-shares-detailed-breakdown-of-sales-and-what-boosted-wishli/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Point commun : la chance pèse lourd, et les gagnants ont multiplié les essais",
+    "detail": "Gambonanza : les deux jeux précédents du développeur ont fait moins de 700 ventes. Shotgun King : 9e jeu d'un studio qui en a sorti 18 en trois ans et qui parle de beaucoup de chance. Balatro : 48 souhaits fin mai 2023. Duck Chess : 6 ans d'oubli. Chess960 : près de 30 ans avant un vrai circuit. Lichess : 6 ans de coûts payés par son fondateur. Les deux développeurs récents (Gambonanza, Shotgun King) parlent eux-mêmes de hasard.",
+    "application": "Le plan doit reposer sur beaucoup de tirs bon marché, mesurés, puis renforcer ce qui marche. Par exemple : une série de 8 clips (un par pouvoir) plus des formats défis, publiés 3 à 5 fois par semaine pendant 6 semaines, plutôt qu'une seule vidéo chère.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gambonanza",
+     "https://zatu.com/en-us/blogs/interviews/shotgun-king-interview-with-remy-devaux",
+     "https://localthunk.com/blog/balatro-timeline-3aarh",
+     "https://duckchess.com",
+     "https://en.wikipedia.org/wiki/Freestyle_Chess_Grand_Slam_Tour"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Monétisation : ce que rapportent les modèles comparables",
+    "detail": "chess.com compte 1,5 million de payants pour plus de 200 millions de membres (avril 2025), soit environ 0,75 % (mon calcul), avec une offre payante fonctionnelle et non purement cosmétique. Lichess vit des dons. Wordle n'a jamais été monétisé par son auteur, qui l'a vendu. Balatro est payant (15 $). GeoGuessr vit d'abonnements. agar.io a été repris par un éditeur (Miniclip).",
+    "application": "Tant que les paiements sont coupés, chaque joueur gagné rapporte 0 €. Et même avec un taux de conversion de l'ordre de celui de chess.com, 1 000 joueurs actifs feraient moins de 10 payeurs : c'est un ordre de grandeur, pas une prévision, et une boutique purement cosmétique convertira sans doute moins. Rentabiliser suppose d'abord de rouvrir les paiements et de mettre le site en règle, puis de viser le volume. Pour l'instant, le test de 50 € achète de l'apprentissage, pas du revenu.",
+    "sources": [
+     "https://techcrunch.com/?p=2998565",
+     "https://en.wikipedia.org/wiki/Lichess",
+     "https://en.wikipedia.org/wiki/Wordle",
+     "https://newsletter.gamediscover.co/p/how-balatro-hit-1-million-sales-in",
+     "https://en.wikipedia.org/wiki/GeoGuessr"
+    ],
+    "confiance": "moyenne"
+   }
+  ],
+  "recommandations": [
+   "1. Prérequis avant de dépenser le moindre euro. D'abord de vraies mentions légales : la loi LCEN les impose quelle que soit la taille du site, et service-public.fr indique une amende pouvant atteindre 75 000 € pour un entrepreneur individuel (https://entreprendre.service-public.gouv.fr/vosdroits/F37351, https://www.economie.gouv.fr/entreprises/site-internet-mentions-obligatoires). Ensuite une mesure d'audience configurée pour l'exemption de consentement de la CNIL, par exemple Matomo réglé selon le guide (https://www.cnil.fr/fr/cookies-solutions-pour-la-mesure-daudience) ; les règles 2026 sont à vérifier sur cnil.fr. Enfin des liens marqués par source (par exemple ?src=tiktok-deflagration). Sans tout cela, le test de 50 € ne mesure rien et expose le fondateur.",
+   "2. Semaine 1, à 0 € (levier Wordle) : un bouton « Partager mon résultat » sur le problème du jour, avec un texte d'émojis sans solution, la série et le lien. Même chose en fin de partie, avec le pouvoir décisif et le nombre de coups. Envisager une « partie du jour » où tout le monde a les mêmes 3 cartes.",
+   "3. Semaine 1, à 0 € (levier Mittens) : donner une personnalité à l'Oracle, avec des répliques en français à chaque pouvoir lancé, au mat et à la défaite. Puis prévoir des bots-événements à durée limitée (un bot de Noël en décembre 2026).",
+   "4. Brief pour l'agent vidéo (Fable). Une série « Les échecs, mais… » : 8 épisodes verticaux de 15 à 30 s, un pouvoir chacun, tournés sur une vraie partie (Playstack préfère « montrer des gens qui jouent » aux bandes-annonces). La promesse s'affiche en texte dès la première seconde (lisible sans le son), le moment « waouh » arrive avant 5 s, et la fin dit « Gratuit, sans compte, en un clic : chess-powers.com ». Commencer par Déflagration (la plus visuelle et la plus « mème »), puis Grande Marée et Trêve. Livrer aussi un GIF de 3 à 5 s par pouvoir pour le kit créateurs. Ne jamais montrer ni promettre un salon en ligne plein.",
+   "5. Infographie (Fable) : « 8 pouvoirs, 3 choisis, visibles, et ils touchent les deux camps ». Elle répond d'avance à « c'est juste le Spell Chess de chess.com » et sert de carte de règles en 10 s pour les créateurs.",
+   "6. Semaines 2 à 6, créateurs (levier Balatro, Duck Chess, Shotgun King). Dresser une liste de 20 à 30 créateurs francophones de taille moyenne : échecs et variantes, jeux de société, jeux web, et streamers qui ne jouent pas aux échecs. Envoyer des messages personnels avec le GIF plutôt que des e-mails génériques, et passer surtout par leur communauté (salons de suggestions). Proposer le format « je joue contre mon chat » par lien d'invitation. Vers deux ou trois mois, organiser un mini-tournoi de 4 à 6 créateurs, idéalement des non-joueurs coachés par un joueur (format PogChamps), avec des lots cosmétiques. Ces lots ne seront utilisables qu'une fois les paiements et la boutique en ordre.",
+   "7. Contenu gratuit et régulier (levier GeoGuessr, GothamChess) : 3 à 5 clips par semaine pendant 6 semaines, dans les formats « défi » (« je bats l'Oracle niveau 3 avec la seule Trêve ») et « trouvez le coup en 10 s » (problème du jour). Garder et décliner les 20 % de clips qui retiennent le mieux, abandonner les autres.",
+   "8. Budget de 50 € = un test de message, pas un moteur de croissance. Deux options. Soit opposer 2 ou 3 accroches (« chaque prise explose », « bats enfin ton pote », « personne ne peut prendre ») sur une seule plateforme, à montants égaux, pendant 5 à 7 jours, en mesurant le coût par visite et la part de visiteurs qui finissent une partie. Soit booster le clip organique qui a déjà le meilleur taux de visionnage complet. Les minimums et formats publicitaires sont à vérifier par l'agent chargé de la publicité.",
+   "9. Communautés : participer avant de promouvoir. r/AnarchyChess dans le registre mème ; r/chess seulement avec un historique de participation et l'accord des modérateurs (règle 6). Proposer un vote pour un « 9e pouvoir », comme Chess 2 sur r/AnarchyChess.",
+   "10. Positionnement : (a) la différence avec Spell Chess (3 cartes parmi 8, effets sur les deux camps, 3D) ; (b) la cible « ceux qui perdent toujours contre leur pote », comme Really Bad Chess ; (c) la promesse « gratuit, zéro pay-to-win », comme Lichess ; (d) mettre en avant le domaine chess-powers.com, qui dit le concept, plus que le nom Spellmate.",
+   "11. Calendrier : publier quand l'actualité des échecs est forte (étapes Freestyle, championnats de variantes sur chess.com, vidéo virale du moment), parce que le public est déjà là.",
+   "12. Vitrines gratuites : une page itch.io qui renvoie vers le site (chemin Pawnbarian). Les portails seulement après étude : CrazyGames impose son SDK pour les publicités et interdit les promotions croisées vers d'autres plateformes (https://docs.crazygames.com/requirements/gameplay/). Poki demande l'exclusivité web, 5 ans par défaut (https://sdk.poki.com/deals), ce qui est incompatible avec chess-powers.com.",
+   "13. Moyen terme, seulement si une accroche est prouvée : une version Steam ou mobile avec démo et passage au Next Fest, sur le chemin de Gambonanza (un développeur solo français, 200 000 ventes en deux semaines environ en 2026), ou une prise de contact avec un éditeur qui publie déjà des jeux d'échecs modifiés.",
+   "14. Indicateurs à suivre chaque semaine : vues et taux de visionnage complet par clip, clics vers le site, part des visiteurs qui finissent une partie, résultats partagés, invitations envoyées, retours à J+1 et J+7. Rien de tout cela n'a encore été testé sur Spellmate : ces recommandations sont des analogies tirées des cas étudiés."
+  ],
+  "pieges": [
+   "Prendre « on fait la même » au pied de la lettre : on reprend le levier, pas la marque ni les visuels. Le New York Times a déposé la marque Wordle, fait retirer des clones par DMCA en 2022 et attaqué Worldle en 2024 (https://en.wikipedia.org/wiki/Wordle).",
+   "Croire que 50 € de publicité vont déclencher un effet viral : aucun des décollages étudiés n'est attribué à la publicité payante dans les sources consultées.",
+   "Envoyer des e-mails génériques à froid à de gros streamers : Dan Gheesling dit en jouer rarement ; c'est la recommandation par sa communauté qui a lancé Balatro.",
+   "Produire une bande-annonce cinématique sans vraie partie : Playstack (Balatro) privilégie « montrer des gens qui jouent ».",
+   "Promettre des parties en ligne contre des humains : le salon est presque vide et retombe sur l'IA. Un streamer qui envoie son public vers un mode classé désert donne une mauvaise première impression ; il faut s'appuyer sur le lien d'invitation.",
+   "Mettre une barrière (compte, tutoriel long) avant le premier « waouh » : la démo de Balatro limitée à 50 manches a été « une erreur », et Wordle comme agar.io se jouent sans compte.",
+   "Faire de l'auto-promotion sur Reddit sans historique : risque de retrait ou de bannissement (règle 6 de r/chess), et LocalThunk n'a rien tiré de ses posts Reddit.",
+   "Laisser croire que Spellmate est une copie de Spell Chess (chess.com, 2023) : il faut montrer les différences dès la première image. Le nom Spellmate en est proche.",
+   "Lancer une publicité ou une campagne de créateurs avec des mentions légales encore à l'état de modèle et sans aucune mesure d'audience : c'est un risque juridique en France, et le test devient inexploitable.",
+   "Confondre audience et revenu : les paiements sont coupés, et même chess.com ne convertit qu'environ 0,75 % de ses membres (1,5 million sur 200 millions en avril 2025).",
+   "Le biais du survivant : les cas étudiés sont des exceptions. Les deux jeux précédents du développeur de Gambonanza ont fait moins de 700 ventes, et Shotgun King était le 9e jeu de son studio, qui en a sorti 18 en trois ans.",
+   "Sous-estimer les puristes : Carlsen a qualifié Mittens de « transparent marketing trick », Nepomniachtchi a critiqué PogChamps, et Hikaru a dit que 5D Chess « n'a aucun sens » sans avoir lu les règles. Il faut une règle expliquée en 10 secondes et assumer le côté fun plutôt que de prétendre « remplacer les échecs ».",
+   "Attendre un résultat en deux semaines : Duck Chess a dormi 6 ans, Balatro a mis 9 mois entre sa page Steam et son lancement, et Lichess a grandi pendant des années.",
+   "Présenter des chiffres de presse comme certains : plusieurs données citées (Gambonanza, date de viralité de Duck Chess, règles de Reddit lues sur un miroir, coaching de Sardoche par Blitzstream) varient selon les sources ou viennent de sources faibles."
+  ]
+ },
+ {
+  "angle": "creatifs",
+  "constats": [
+   {
+    "titre": "L'accroche se joue dans les 1 à 3 premières secondes, et les plateformes le disent elles-mêmes",
+    "detail": "TikTok, dans son aide officielle (mise à jour juin 2025), demande de présenter la proposition dans les 3 premières secondes et d'installer l'accroche avant 6 s, par le suspense ou la surprise. Il recommande une structure en trois temps : accroche, arguments propres au produit, appel à l'action clair. Son guide créatif pour PME qualifie les 3 à 6 premières secondes de « critiques ». Un développeur indépendant à succès sur TikTok parle de « 1 seconde pour accrocher » et ajoute qu'« aucune vidéo TikTok ne devrait demander de contexte » (témoignage de 2022). Google fait la même demande pour les Shorts : capter l'attention vite (« Be loud and clear »), montrer la marque tôt, puis donner un appel à l'action précis. Sur les Shorts Demand Gen, le bouton d'appel à l'action apparaît dès 3 s.",
+    "application": "Sur chaque vidéo, la première image montre déjà un pouvoir en plein effet (explosion de Déflagration, glace, gouffre de la Faille), avec le texte d'accroche affiché dès l'image 0. Aucun logo, menu ou chargement en ouverture. La règle du pouvoir tient en moins de 8 mots, sans contexte préalable.",
+    "sources": [
+     "https://ads.tiktok.com/help/article/creative-best-practices?lang=en",
+     "https://ads.tiktok.com/business/library/SMB_Creative_Playbook.pdf",
+     "https://howtomarketagame.com/seven-great-tips-for-marketing-your-indie-game-on-tiktok/",
+     "https://support.google.com/google-ads/answer/14783551?hl=en",
+     "https://support.google.com/google-ads/answer/16041697?hl=en"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Pubs de jeux : au moins 5 plans, du texte tout de suite, du 9:16 net et un appel à l'action écrit",
+    "detail": "Étude interne TikTok (décembre 2021, modèle d'apprentissage automatique sur des milliers de publicités, résultats corrélationnels). Pour la catégorie jeux : +171 % de conversion avec 5 plans distincts ou plus, +43 % quand le texte apparaît dans les 7 premières secondes. Pour toutes les catégories : +91 % en 9:16 plutôt qu'avec des bandes noires, +312 % en 720p ou plus, +152 % avec un appel à l'action écrit, +280 % entre 21 et 34 s. Ces chiffres datent et sont mesurés par la plateforme elle-même. L'aide de juin 2025 et la fiche de spécifications de juin 2026 confirment le 9:16 recommandé (minimum 540×960) et le 720p.",
+    "application": "Monter au moins 5 plans de 1,5 à 3 s (un pouvoir par plan), avec du texte dès la première image. Exporter en 1080×1920 sans bandes noires, à haut débit. Terminer par un carton écrit : « Joue gratuitement : chess-powers.com ».",
+    "sources": [
+     "https://ads.tiktok.com/business/en-US/blog/creative-that-drives-conversions",
+     "https://ads.tiktok.com/help/article/creative-best-practices?lang=en",
+     "https://ads.tiktok.com/help/article/video-ads-specifications?lang=en"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Durée : 15 à 30 s, et les Shorts d'échecs qui marchent font environ 25 s",
+    "detail": "Les repères divergent. TikTok donnait 21 à 34 s en 2021. Google recommande 10 à 30 s pour les publicités Shorts orientées action, rester sous 60 s, et seules les 60 premières secondes passent dans le fil. Pour les publicités Reels, les sources secondaires citent 6 à 15 s ; Meta n'a pas de page officielle sur le sujet. Dans la niche échecs, d'après vidIQ (estimation tierce au 08/12/2026), les Shorts de GothamChess durent en médiane 25 s. « 2800 elo vs 400 elo » dure 18 s et dépasse 5 millions de vues. Les titres qui marchent sont des réactions courtes avec emoji : « WHAT IS THIS 😭 », « HE GOT BANNED 😂 ».",
+    "application": "Pour chaque concept, prévoir deux montages : un court de 15 à 20 s (organique, Reels, Shorts) et un long de 25 à 30 s (publicité TikTok). Faire boucler la fin sur le début : la dernière image renvoie à la première.",
+    "sources": [
+     "https://ads.tiktok.com/business/en-US/blog/creative-that-drives-conversions",
+     "https://support.google.com/google-ads/answer/16041697?hl=en",
+     "https://www.jonloomer.com/meta-video-ad-length-requirements/",
+     "https://vidiq.com/youtube-stats/channel/@gothamchess/videos/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Le son compte, mais les sons tendance sont interdits aux comptes professionnels",
+    "detail": "Meta : « plus de 75 % des vues de Reels sur Instagram se font avec le son », et les campagnes en 9:16 avec audio dans la zone sûre obtiennent 2 fois plus de diffusion sur Reels (blog développeurs, novembre 2024). Google : le son augmente les conversions des publicités Shorts de plus de 20 %. TikTok : 93 % des utilisateurs ont le son activé (chiffre publié par la plateforme). Contrainte importante : un compte TikTok professionnel ne voit que la Commercial Music Library, environ 1 million de titres (aide de juillet 2026). Les titres de la bibliothèque générale ne sont pas autorisés pour un usage commercial. La Promotion TikTok n'accepte que le son original ou la CML (Sprout Social, septembre 2025).",
+    "application": "Les sons synthétisés de Spellmate (explosion, gel, bascule du roi) forment la colonne sonore : c'est du « son original », réutilisable et identifiable. On y ajoute une musique de la CML sur TikTok, de la Sound Collection sur Meta, ou libre de droits. On ne cale jamais le montage sur un son tendance de la bibliothèque générale.",
+    "sources": [
+     "https://developers.facebook.com/blog/post/2024/11/07/unlock-the-power-of-reel-ads/",
+     "https://support.google.com/google-ads/answer/16041697?hl=en",
+     "https://ads.tiktok.com/business/en-US/blog/kantar-report-how-brands-are-making-noise-and-driving-impact-with-sound-on-tiktok",
+     "https://ads.tiktok.com/resources/help/article/how-to-use-the-commercial-music-library?lang=en",
+     "https://sproutsocial.com/insights/tiktok-promotion/"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Texte à l'écran : court, tôt et dans la zone sûre",
+    "detail": "TikTok recommande des sous-titres et du texte incrusté pour donner le contexte, à raison de 5 à 10 mots par seconde. Son Creative Center attribue aux sous-titres +58 % de mémorisation (étude commandée par TikTok). Google demande des incrustations qui renforcent l'audio et une image très contrastée. Zones sûres : TikTok fournit des gabarits officiels qui varient selon la longueur de la légende. Sur du 1080×1920, une mesure tierce de ces gabarits donne 120 px de marge sur les côtés, 240 px en haut et 660 px en bas ; une autre source donne 80, 160 et 440 px, donc pas de consensus. Meta demande de laisser libres le haut, le bas et les côtés, et propose un garde-fou de zone sûre dans le Gestionnaire de publicités.",
+    "application": "Toujours incruster les sous-titres. Le texte reste dans la bande la plus prudente : x de 120 à 960 px, y de 250 à 1250 px sur 1080×1920, à vérifier avec le gabarit officiel TikTok et le garde-fou Meta. Au plus 8 mots par carton, affiché au moins 1 s. L'appel à l'action final, en gros caractères, reste au moins 3 s.",
+    "sources": [
+     "https://ads.tiktok.com/help/article/creative-best-practices?lang=en",
+     "https://ads.tiktok.com/business/creativecenter/quicktok/online/Power_Creative_Elements/pc/en",
+     "https://www.manypixels.co/blog/social-media-design/tiktok-ad-specs",
+     "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads?lang=en-GB",
+     "https://developers.facebook.com/blog/post/2024/11/07/unlock-the-power-of-reel-ads/",
+     "https://howtomarketagame.com/seven-great-tips-for-marketing-your-indie-game-on-tiktok/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Le ton natif et la narration à la première personne battent la bande-annonce léchée",
+    "detail": "TikTok conseille un style « DIY », pas trop poli, des personnes à l'écran, des tendances et des mèmes. Google conseille aux annonceurs Shorts des contenus qui ressemblent à ceux des créateurs, avec des personnes qui s'adressent directement au spectateur (avril 2024). Le rapport AppsFlyer × TikTok (environ 220 000 créations analysées, mai 2024) conclut que l'UGC est « chez lui » sur les réseaux sociaux, et la séquence de jeu brute sur les plateformes de jeu. Udonis, une agence (juillet 2025, chiffres non audités), annonce jusqu'à 2 fois plus de CTR pour les scripts « POV/je » que pour les montages de gameplay génériques, et juge que les bandes-annonces cinématiques se font sauter. Un développeur indépendant observe : plus il soignait la production, moins la vidéo marchait.",
+    "application": "Pas d'acteurs, mais un ton natif : captures réelles, idéalement filmées sur téléphone avec les touchers visibles. Légendes à la première personne (« J'ai lancé… », « POV : tu… »), rythme de mème, pas d'intro cinématique. Si le fondateur accepte, sa vraie voix en voix off (ou son visage en incrustation) remplace le visage humain que recommandent TikTok et Google.",
+    "sources": [
+     "https://ads.tiktok.com/help/article/creative-best-practices?lang=en",
+     "https://blog.google/products/ads-commerce/youtube-shorts-ads-select-lineups-abcds/",
+     "https://ads.tiktok.com/business/tr/blog/creative-performance-appsflyer-report",
+     "https://www.blog.udonis.co/mobile-marketing/mobile-games/top-performing-game-ads",
+     "https://howtomarketagame.com/seven-great-tips-for-marketing-your-indie-game-on-tiktok/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "La niche échecs carbure aux mèmes, aux réactions, aux contrastes de niveau et aux bots à personnalité",
+    "detail": "Chess.com a confié ses réseaux sociaux à des étudiants, encouragés à être irrévérencieux et à faire des mèmes (Star Tribune). Le compte TikTok de Chess.com aurait 2,25 millions d'abonnés (estimation tierce, mai 2026). Le mème « 2.13 seconds » (Hikaru qui comprend que Magnus perd) : montage de @flashccfx, 17,3 millions de vues en 11 jours en octobre 2026 ; la reprise par Chess.com, 1,1 million de vues en 6 jours (Know Your Meme). Le mème « Google en passant / Holy hell » est devenu un réflexe de la communauté. Bot à personnalité Mittens (janvier 2023) : 120 millions de parties jouées contre les bots-chats ce mois-là, dont environ 40 millions contre Mittens, et une vidéo d'Hikaru à 3,5 millions de vues. Le format contraste « 2800 elo vs 400 elo » dépasse 5 millions de vues. La plus forte croissance des joueurs vient des 13-17 ans (NYT, repris par l'AFR, 2023).",
+    "application": "Écrire comme la communauté : clins d'œil aux mèmes (« Google Déflagration »), légendes de réaction avec emoji, contraste « échecs normaux / échecs avec pouvoirs ». Donner une personnalité à l'Oracle (l'IA) dans les légendes, en restant fidèle à ce que fait vraiment le jeu.",
+    "sources": [
+     "https://www.startribune.com/chess-its-not-just-for-geeks-anymore/600278381",
+     "https://socialpruf.com/tiktok/chess",
+     "https://knowyourmeme.com/memes/213-seconds-chess-realization-that-magnus-is-losing",
+     "https://knowyourmeme.com/memes/en-passant-google-en-passant",
+     "https://en.wikipedia.org/wiki/Mittens_(chess)",
+     "https://vidiq.com/youtube-stats/channel/@gothamchess/videos/",
+     "https://www.afr.com.au/life-and-luxury/arts-and-culture/how-chess-became-the-latest-teenage-fad-20230501-p5d4nq"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "« X, mais… » : le gabarit de titre qui a déjà fait ses preuves, aussi pour les échecs",
+    "detail": "Dream a percé avec le format « ___ but ___ » : « Minecraft, But Item Drops Are Random And Multiplied » (2019), entre 32 et 59 millions de vues selon les sources. Shotgun King se vend sur Steam avec l'accroche « Chess, but you replace your entire army with a royal shotgun » (93 % d'avis positifs sur 3 890). Passant s'est fait connaître dans la presse comme le « Balatro des échecs ». Les variantes d'échecs ont déjà un public. Atomic : une prise fait exploser les pièces. Antichess : la prise est obligatoire. Duck chess : un obstacle bloque une case ; Chess.com l'a lancé après qu'il a circulé chez les streamers.",
+    "application": "Chaque pouvoir est un « mais… » tout prêt : « Les échecs, mais chaque prise fait exploser ta pièce » (Déflagration, cousine de l'Atomic mais sans dégâts aux voisines), « Les échecs, mais qui peut prendre doit prendre » (Lune de sang, l'obligation de l'Antichess), « Les échecs, mais une case devient un mur pour toujours » (Mur de glace). On en fait une série : un épisode par pouvoir, soit 8 vidéos.",
+    "sources": [
+     "https://www.businessinsider.nl/meet-dream-the-mysterious-minecraft-youtuber-whos-one-of-the-fastest-growing-creators-on-the-platform/",
+     "https://en.wikipedia.org/wiki/Dream_(YouTuber)",
+     "https://store.steampowered.com/app/1972440",
+     "https://www.pcgamesn.com/passant/steam-launch",
+     "https://lichess.org/variant/atomic",
+     "https://lichess.org/team/antichess",
+     "https://www.chess.com/news/view/chesscom-launches-duck-seirawan-setup-chess"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Défi et « échec » : très efficaces, à condition de rester honnêtes",
+    "detail": "Les pubs « fail » (un joueur rate un niveau facile, le spectateur se dit « je ferais mieux ») sont parmi les formats les plus rentables du jeu mobile (MAF, Udonis). Mais l'ASA britannique a interdit en 2020 deux pubs Facebook de Homescapes et Gardenscapes : le gameplay montré n'était pas représentatif (selon Playrix, 0,03 % des joueurs atteignaient ces niveaux), et la mention « Not all images represent actual gameplay » n'a pas suffi. Même sanction pour Top War en 2022. PocketGamer.biz (avril 2025) propose des alternatives saines : rendre le joueur malin (quiz, choix), le visuel « satisfaisant », le sentiment d'accomplissement, la musique calée sur l'action, et des mécaniques réelles. En France, l'article L121-2 du Code de la consommation sanctionne les pratiques trompeuses sur les caractéristiques essentielles d'un service.",
+    "application": "Spellmate a le défi honnête intégré : 49 problèmes réels, dont des problèmes à pouvoirs (« Prenez petit », « La Lune retournée », « Le Mur qui enferme », « La marée descend »). On fait des vidéos « Trouve le coup » avec la mauvaise réponse (le « fail »), puis la bonne : la mécanique est vraie et le problème jouable en un clic.",
+    "sources": [
+     "https://maf.ad/en/blog/fail-ads-mobile-games/",
+     "https://www.blog.udonis.co/mobile-marketing/mobile-games/fake-mobile-game-ads",
+     "https://asa.org.uk/rulings/plr-worldwide-sales-ltd-g20-1061644-plr-worldwide-sales-ltd.html",
+     "https://www.gamedeveloper.com/business/uk-regulator-bans-misleading-i-homescapes-i-i-gardenscapes-i-pin-puzzle-ads",
+     "https://www.asa.org.uk/rulings/rivergame-ltd-g22-1166092-rivergame-ltd.html",
+     "https://www.pocketgamer.biz/why-disturbing-mobile-ads-work-and-how-to-succeed-without-them-6478539/",
+     "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563114",
+     "/home/user/ChessCardGame/src/shared/puzzles.ts"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Trouver une vidéo gagnante demande du volume : publier souvent et jeter vite",
+    "detail": "AppsFlyer × TikTok (2024) : 2 % des variations créatives captent 68 % des budgets, et il faut souvent plus de 50 versions pour trouver une bonne publicité. TikTok conseille 3 à 5 créations très différentes par groupe d'annonces, renouvelées quand la diffusion baisse. Étude Buffer (octobre 2025, environ 11,4 millions de TikTok) : passer de 1 à 2-5 publications par semaine donne +17 % de vues par publication, 6-10 en donnent +29 %, 11 et plus +34 %. La médiane reste autour de 500 vues quel que soit le rythme : c'est la queue de distribution qui progresse. presskit.gg (février 2026) : 2 à 3 publications par semaine au minimum, la plupart des vidéos sous 1 000 vues, un succès par mois est déjà une victoire. Mortal Rite (2022) : 253 vidéos, une tous les 2 jours, 126 millions de vues, 61 749 ajouts à la liste de souhaits, environ 1 conversion pour plus de 2 000 vues, sans un euro de publicité.",
+    "application": "Comme les captures coûtent peu, viser 1 vidéo par jour sur TikTok pendant 3 semaines, puis la même vidéo sur Reels et Shorts le lendemain, sans filigrane. On garde les gagnantes, on décline leurs accroches, on abandonne le reste sans regret. Ordre de grandeur réaliste : 1 joueur pour quelques milliers de vues.",
+    "sources": [
+     "https://ads.tiktok.com/business/tr/blog/creative-performance-appsflyer-report",
+     "https://ads.tiktok.com/help/article/creative-best-practices?lang=en",
+     "https://buffer.com/resources/how-often-should-you-post-on-tiktok/",
+     "https://presskit.gg/field-guides/tiktok-indie-game-marketing",
+     "https://newsletter.gamediscover.co/p/this-game-used-tiktok-to-get-120m"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Avec 50 €, on amplifie une vidéo qui marche déjà, on ne teste pas à froid",
+    "detail": "TikTok Ads Manager (aide de juillet 2026, montants en dollars) : budget journalier de campagne supérieur à 50 $, de groupe d'annonces supérieur à 20 $. Pour un groupe en budget total, le minimum vaut jours × 20 $. Pour le web, TikTok recommande même 30 $ par jour et par groupe en EMEA. Avec 50 €, cela fait à peine 2 jours d'un seul groupe d'annonces : impossible de suivre la recommandation de 3 à 5 groupes. La Promotion TikTok, dans l'application, part d'environ 3 $ par jour, pour 1 à 7 jours, compte de 18 ans et plus (Sprout Social, septembre 2025, à vérifier dans l'app). Les Spark Ads (officielles, juin 2026) servent à booster une publication organique ; l'engagement revient à la publication. presskit.gg : la publicité payante TikTok rentabilise rarement un jeu indépendant, sauf les Spark Ads (50 à 100 $) posées sur une vidéo qui marche déjà (environ 50 000 vues). Meta : le minimum dépend de la devise du compte (API minimum_budgets), à lire dans le Gestionnaire. Google ne publie pas de minimum pour les Shorts.",
+    "application": "Les 50 € servent à pousser 1 ou 2 vidéos organiques gagnantes : Promotion ou Spark Ads sur TikTok, ou boost Reels sur Meta. On ne crée pas de campagne TikTok Ads Manager à froid. Le critère de choix vient de l'organique : taux d'accroche, durée de visionnage, partages.",
+    "sources": [
+     "https://ads.tiktok.com/help/article/budget?lang=en",
+     "https://ads.tiktok.com/business/fr/how-it-works/budgeting",
+     "https://sproutsocial.com/insights/tiktok-promotion/",
+     "https://ads.tiktok.com/help/article/spark-ads?lang=en",
+     "https://presskit.gg/field-guides/tiktok-indie-game-marketing",
+     "https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/ad-account/minimum_budgets",
+     "https://support.google.com/google-ads/answer/16041697?hl=en"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Les pubs payantes visent les adultes ; les ados viennent par l'organique",
+    "detail": "TikTok (aide d'octobre 2026) : pas de publicité personnalisée pour les 13-17 ans dans l'EEE, et la possibilité de cibler les moins de 18 ans est limitée. Or la croissance des échecs en ligne vient d'abord des 13-17 ans (NYT, 2023). Il faut aussi avoir 18 ans pour utiliser la Promotion.",
+    "application": "Dans les pubs payantes, parler aux adultes de 18 à 34 ans : joueurs occasionnels, gamers, « je jouais aux échecs au collège ». La bonne accroche montre l'absence de friction (« pas de compte, pas d'appli »). Les formats mèmes plus jeunes restent dans l'organique.",
+    "sources": [
+     "https://ads.tiktok.com/help/article/protecting-minors-on-tiktok-advertising-initiatives",
+     "https://www.afr.com.au/life-and-luxury/arts-and-culture/how-chess-became-the-latest-teenage-fad-20230501-p5d4nq",
+     "https://sproutsocial.com/insights/tiktok-promotion/"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Les créateurs relaient mieux que le compte du studio, d'où l'intérêt d'un kit de captures à reprendre",
+    "detail": "YAPYAP (2025) : l'annonce sur TikTok a atteint 1,5 million de vues, surtout grâce à des créateurs qui ont repris la bande-annonce. presskit.gg en conclut que « le plus gros impact ne venait pas du compte du développeur ». Google conseille d'utiliser des contenus de créateurs authentiques pour les Shorts. Les Shorts YouTube restent trouvables dans la recherche pendant des mois.",
+    "application": "Préparer un kit libre de droits : clips 9:16 de 3 à 6 s, sans texte, un par pouvoir, plus le roi qui bascule. Le proposer aux créateurs d'échecs francophones (à repérer directement sur TikTok, je n'ai trouvé aucun classement fiable) pour des réactions, des duos ou des stitchs. Le format « réaction » arrive ainsi sans acteurs payés.",
+    "sources": [
+     "https://presskit.gg/field-guides/tiktok-indie-game-marketing",
+     "https://support.google.com/google-ads/answer/16041697?hl=en"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Étiquetage IA et mesure : deux obligations à régler avant de payer",
+    "detail": "IA : Google indique que les visuels générés ou retouchés par IA peuvent devoir être étiquetés dans l'UE. Les obligations de transparence de l'article 50 de l'AI Act s'appliquent depuis le 2 août 2026, notamment pour les hypertrucages (DLA Piper). Des agences rapportent que TikTok impose depuis juillet 2026 la mention « contenu généré par IA » dans le Gestionnaire pour les pubs réalistes générées par IA ; je n'ai pas pu le vérifier sur la page officielle. Mesure : le site n'a aucun outil d'audience. La CNIL exempte de consentement la mesure d'audience sous conditions (finalité limitée, pas de transmission à des tiers qui réutilisent les données). Un pixel Meta ou TikTok, lui, demande un consentement préalable selon une source non officielle. Taux d'accroche : vues de 3 s divisées par les impressions sur Meta, vues de 2 s divisées par les impressions sur TikTok. Les repères de 25 à 30 % sur Meta viennent de prestataires, pas de Meta.",
+    "application": "La vidéo doit être construite sur de vraies captures. Si une voix ou une image de synthèse réaliste est ajoutée, activer l'étiquette IA. Pour la mesure, on évite un pixel (qui imposerait un bandeau) : un lien distinct par vidéo (par exemple chess-powers.com/?v=A1), compté côté serveur, plus les statistiques natives des plateformes.",
+    "sources": [
+     "https://support.google.com/google-ads/answer/16041697?hl=en",
+     "https://www.dlapiper.com/en-gb/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency",
+     "https://www.stellarsearch.co.uk/insight/tiktoks-ai-ad-disclosure-rules-are-live-what-brands-running-ai-creative-need-to-do-now",
+     "https://www.cnil.fr/fr/cookies-solutions-pour-la-mesure-daudience",
+     "https://donneespersonnelles.fr/meta-pixel-rgpd",
+     "https://billo.app/blog/hook-rate/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "« Faire la même chose » : il existe des bibliothèques publiques des pubs qui tournent",
+    "detail": "Depuis août 2023 (DSA), la bibliothèque publicitaire de Meta affiche toutes les publicités diffusées dans l'UE, avec dates de diffusion, ciblage et portée estimée. TikTok Creative Center, rubrique Top Ads, permet de filtrer par région, objectif, langue et format, et de trier par portée ou CTR (la page s'affichait vide lors de mon passage).",
+    "application": "Avant chaque série, chercher « échecs », « chess », « puzzle », Chess.com et d'autres jeux de stratégie dans la bibliothèque Meta (pays : France). Je fais l'hypothèse qu'une pub qui tourne depuis des semaines est rentable. On en copie la structure (accroche, rythme, fin), jamais les visuels.",
+    "sources": [
+     "https://about.fb.com/news/2023/08/new-features-and-additional-transparency-measures-as-the-digital-services-act-comes-into-effect/",
+     "https://transparency.meta.com/en-gb/researchtools/ad-library-tools/",
+     "https://ads.tiktok.com/business/creativecenter/inspiration/topads"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Spellmate a déjà de quoi faire des vidéos natives, avec quelques limites de capture",
+    "detail": "D'après le dépôt (lu, pas filmé) : un effet WebGL propre à chaque pouvoir et des sons synthétisés. L'accueil lance une vraie partie contre l'IA au premier toucher ; la main de cartes est alors tirée au hasard. Les problèmes à pouvoirs sont accessibles par URL (/problemes/<id>). Les climats sont annoncés un tour à l'avance (Présage). Limite de capture : le Sablier fou n'existe que dans les parties à la pendule et l'IA ne le joue pas (timedOnly, humanOnly). Le code contient encore les anciennes cartes « Duel » (Foudre, Résurrection, Retour arrière…), qui ne font pas partie des 8 Pouvoirs actuels.",
+    "application": "Filmer à partir des URL de problèmes pour avoir des positions fixes, et monter les scènes entre deux onglets via le lien d'invitation. Prévoir plusieurs prises sur l'accueil à cause du tirage au hasard. Ne jamais montrer une carte Duel.",
+    "sources": [
+     "/home/user/ChessCardGame/README.md",
+     "/home/user/ChessCardGame/src/shared/cards.ts",
+     "/home/user/ChessCardGame/src/shared/puzzles.ts",
+     "/home/user/ChessCardGame/src/client/pages/Puzzles.tsx"
+    ],
+    "confiance": "forte"
+   }
+  ],
+  "recommandations": [
+   "FIL ROUGE CRÉATIF : une série « Les échecs, mais… » (un épisode par pouvoir, 8 au total) et une série « Trouve le coup » (problèmes à pouvoirs réels). Les deux se publient en organique sur TikTok, puis Reels et Shorts. Les 50 € ne servent qu'à amplifier la ou les deux meilleures vidéos. Promesse à répéter à chaque fin : « Gratuit. Sans compte. Tu touches une pièce, tu joues. » + chess-powers.com.",
+   "10 ACCROCHES (texte à l'image 0, visuel déjà en action ; toutes conformes aux règles du jeu). 1) « Les échecs, mais chaque prise fait exploser ta pièce 💥 » (Déflagration, l'explosion en cours dès l'image 1). 2) « Il a pris ma tour avec sa dame. Erreur fatale. » (Déflagration : la dame disparaît avec la tour). 3) « Sa propre carte l'a fait mater 😭 » (problème « La Lune retournée »). 4) « Mat en 2. Indice : tu DOIS prendre. » (défi Lune de sang). 5) « POV : tu poses un mur de glace sur sa dernière case de fuite. » (problème « Le Mur qui enferme »). 6) « Je viens de couper l'échiquier en deux. » (Faille, gouffre sur une rangée). 7) « Ère glaciaire : plus aucun pion ne bouge. Des deux côtés. » 8) « Pendant la Trêve, ma dame se promène. Personne ne peut la prendre. » 9) « Google en passant ? Non. Google Déflagration. » (clin d'œil au mème, pour les initiés). 10) « Ce site est une partie d'échecs. Touche une pièce. » (démo zéro clic, l'accroche à privilégier pour la pub payante). Variante de titre YouTube pour chaque épisode : « Les échecs, mais [règle du pouvoir] ».",
+   "CONCEPT A, « Les échecs, mais chaque prise explose » (Déflagration, 20 s, série). 0-1,5 s : gros plan 3D, deux pièces explosent ; texte « Les échecs, mais chaque prise fait exploser ta pièce 💥 » ; son d'explosion du jeu. 1,5-4 s : retour arrière rapide (effet de rembobinage), la carte Déflagration est lancée puis annoncée en Présage ; texte « Il lance Déflagration… ». 4-8 s : l'effet arrive sur l'échiquier ; texte « La pièce qui prend meurt avec sa victime. ». 8-11 s : l'adversaire prend une tour avec sa dame, les deux explosent ; texte « Il prend avec sa dame… » puis « …adieu la dame 😭 ». 11-14 s : on prend avec un simple pion ; texte « Moi ? Je prends petit. ». 14-17 s : écran de choix des cartes ; texte « 8 pouvoirs. 3 cartes. Visibles des deux camps. ». 17-20 s : carton final « Joue gratuitement, sans compte : chess-powers.com », dernière image raccordée à l'explosion du début (boucle). Captures : problème /problemes/carte-deflagration (« Prenez petit », où Dxa4 perd la dame) et une partie amicale entre deux onglets pour la prise par la dame. À vérifier : la page du problème joue-t-elle la mauvaise réponse ?",
+   "CONCEPT B, « Trouve le mat » (défi honnête façon « fail ad », problème « La Lune retournée », 18 s). 0-1,5 s : la position, avec la lune rouge active ; texte « Lune de sang : qui peut prendre DOIT prendre. Mat en 2. Trouve. ». 1,5-4,5 s : compte à rebours 3-2-1 avec tic-tac ; texte « Indice : toi aussi, tu dois prendre. ». 4,5-7 s : le piège, Txa7 joué ; texte « Txa7 ? Un pion… et pas de mat. » avec son d'échec. 7-12 s : retour, puis la solution réelle jouée sur le site : Fxd5 ! Txd5 (forcé par la Lune) Te8#, le roi bascule ; textes « Fxd5 !! », « La Lune force sa tour à prendre… », « …Te8, mat. ». 12-14,5 s : texte « Son propre sort l'a tué. ». 14,5-18 s : carton « 49 problèmes + 1 problème du jour, gratuits : chess-powers.com/problemes ». Déclinaisons sur le même schéma : « Le Mur qui enferme », « La marée descend », « Prenez petit ».",
+   "CONCEPT C, « Échecs normaux vs échecs avec pouvoirs » (comparatif montage satisfaisant, 20 s, 7 plans, calé sur une musique CML). 0-2 s : écran partagé ; en haut, un échiquier classique en 2D qui bouge un pion lentement avec un tic de pendule (« Échecs normaux ») ; en bas, la même ouverture sur Spellmate et un sort qui part (« Échecs avec pouvoirs »). Puis un plan de 2 s par pouvoir, une étiquette de 4 à 6 mots chacun : 2-4 s Ère glaciaire « Tous les pions gelés » ; 4-6 s Mur de glace « Une case murée. Pour toujours. » ; 6-8 s Faille « La rangée devient un gouffre » ; 8-10 s Grande Marée « Tous les pions avancent » ; 10-12 s Lune de sang « Qui peut prendre doit prendre » ; 12-14 s Déflagration « Chaque prise explose » ; 14-16 s roi maté qui bascule « … ». 16-20 s : carton « Gratuit · sans compte · navigateur : chess-powers.com ». Le format reprend le contraste « 2800 vs 400 » (plus de 5 millions de vues) et suit la règle des 5 plans et plus.",
+   "CONCEPT D, « Ce site est une partie d'échecs » (démo zéro clic, concept principal pour la pub payante, 25 s, capture d'écran de téléphone avec touchers visibles). 0-2 s : main ou doigt qui touche une pièce sur l'écran d'accueil, l'échiquier passe en plein écran ; texte « Ce site est une partie d'échecs. ». 2-6 s : premiers coups contre l'Oracle ; texte « Pas de compte. Pas d'appli. Tu touches, tu joues. ». 6-12 s : on ouvre une carte de la main, puis « Lancer ce sort », l'effet se déclenche ; texte « Et tu as 3 sorts. ». 12-18 s : 2 ou 3 coups accélérés jusqu'au mat, le roi bascule ; texte « L'Oracle a 3 niveaux. Bon courage. ». 18-21 s : bouton d'invitation par lien ; texte « Ou défie un ami avec un simple lien. ». 21-25 s : carton « chess-powers.com, gratuit, mobile et ordinateur ». Plusieurs prises nécessaires, car la main est tirée au hasard sur l'accueil ; garder la prise avec la carte la plus spectaculaire.",
+   "BRIEF DE PRODUCTION POUR L'AGENT VIDÉO. Format 1080×1920 en 9:16, 30 ou 60 images/s, export à haut débit, 720p au strict minimum. Texte dès l'image 0, au plus 8 mots par carton, police grasse très contrastée, et tout le texte dans x 120-960 et y 250-1250 (contrôle avec le gabarit officiel TikTok et le garde-fou Meta). Sous-titres incrustés. Appel à l'action final d'au moins 3 s. Au moins 5 plans, une coupe toutes les 1,5 à 3 s. Fin en boucle. Son : effets du jeu en premier plan, musique CML ou libre de droits, voix off facultative (de préférence la vraie voix du fondateur ; une voix de synthèse réaliste suppose l'étiquette IA). Marque : « Spellmate » et l'URL discrètes dès les premières secondes (Google : la marque tôt), sans masquer l'accroche. Livrables par concept : un montage de 15-20 s, un de 25-30 s, et 3 accroches alternatives (2 premières secondes) sur le même corps. Soit 4 concepts × 3 accroches = 12 fichiers, plus une version propre sans texte pour le kit créateurs. Pas d'intro logo, pas de rendu « bande-annonce », pas de filigrane TikTok sur les versions Reels et Shorts.",
+   "PLAN DE CAPTURE (vraies images du site uniquement). Positions fixes : /problemes/carte-deflagration, /problemes/carte-lune, /problemes/carte-mur-enferme, /problemes/carte-maree, /problemes/carte-faille. Scènes mises en scène : deux navigateurs reliés par le lien d'invitation, une partie amicale jouée exprès pour obtenir la prise, l'explosion ou le mat voulus. Ce sont de vraies mécaniques, donc la pub reste conforme. Le Sablier fou ne se filme que dans une partie à la pendule entre humains. Pour le concept D : enregistrement d'écran natif du téléphone, touchers affichés, à la densité 2 ou 3. Ne montrer que les 8 Pouvoirs actuels, jamais d'anciennes cartes Duel ni la boutique (les paiements sont coupés).",
+   "CADENCE ORGANIQUE (3 semaines de laboratoire gratuit). Une vidéo par jour sur TikTok, reprise le lendemain sur Instagram Reels et YouTube Shorts. Ordre conseillé : semaine 1, les épisodes « Les échecs, mais… » des 4 pouvoirs les plus visuels (Déflagration, Faille, Ère glaciaire, Mur de glace) et le concept C ; semaine 2, les « Trouve le mat » et le concept D ; semaine 3, on décline les accroches des 2 meilleures vidéos. Légende : la question ou le défi, 3 à 5 hashtags (#echecs #chess #chesstok et celui du pouvoir), pas de lien cliquable sur TikTok, URL dans la bio. Répondre à tous les commentaires, idéalement par une vidéo-réponse. Les commentaires « c'est cassé, cette carte » sont du carburant gratuit.",
+   "UTILISATION DES 50 € CÔTÉ CRÉA. On ne lance rien en payant avant au moins 7 à 10 vidéos organiques. Choisir les 1 ou 2 vidéos dont le taux d'accroche (vues de 2 s ou 3 s divisées par les impressions), la durée moyenne et les partages sont les meilleurs de son propre compte. Puis : Promotion TikTok ou Spark Ads sur la meilleure (objectif visites du site, 5 à 7 jours, montant minimum affiché par l'app, à vérifier), et/ou un boost Reels Meta sur le concept D. Viser les adultes en France et en Belgique francophone. Ne pas ouvrir de campagne TikTok Ads Manager classique : le minimum de 20 $ par jour et par groupe épuise le budget en 2 jours sur un seul groupe. Prérequis : mentions légales de production complètes et un lien de suivi par vidéo.",
+   "MESURE MINIMALE. Un paramètre d'URL distinct par vidéo et par plateforme (?v=A1-tt, ?v=A1-ig…), compté côté serveur sans cookie tiers. Le relever chaque jour avec les statistiques natives : taux d'accroche, durée moyenne, taux de visionnage complet, partages, visites du profil. Règle de décision : on décline une vidéo dont le taux d'accroche et la durée dépassent nettement la médiane du compte ; une vidéo sous la médiane après 48 h est abandonnée. Un succès par mois est déjà un bon résultat (presskit.gg).",
+   "KIT CRÉATEURS ET « RÉACTION » SANS ACTEURS. Publier un dossier de clips 9:16 sans texte, libres de droits (un par pouvoir, plus le roi qui bascule et l'écran de choix des cartes). L'envoyer à une dizaine de créateurs d'échecs francophones repérés sur TikTok, avec une phrase de pitch : « Les échecs, mais avec 8 sorts : teste et réagis, c'est gratuit et sans compte ». Les relances, réactions et stitchs de créateurs ont porté l'essentiel de la portée de YAPYAP. S'il y a contrepartie, la loi impose la mention de collaboration commerciale.",
+   "VEILLE « ON FAIT LA MÊME ». Avant chaque nouvelle série, passer 20 minutes dans la bibliothèque publicitaire de Meta (pays : France ; mots-clés échecs, chess, puzzle, jeu de stratégie) et dans TikTok Creative Center, rubrique Top Ads. Noter la structure des pubs qui tournent depuis longtemps : accroche, nombre de plans, durée, carton de fin. On reproduit ces structures avec les vraies images de Spellmate, jamais leurs visuels."
+  ],
+  "pieges": [
+   "Faux gameplay ou fonctions inexistantes : montrer une carte Duel (Foudre, Résurrection…), une foule de joueurs en ligne alors que l'appariement retombe souvent sur l'IA, ou la boutique alors que les paiements sont coupés. C'est le motif exact de l'interdiction des pubs Playrix par l'ASA en 2020, et une pratique trompeuse au sens de l'article L121-2 du Code de la consommation.",
+   "Chiffres inventés dans les accroches (« 99 % des joueurs ratent ça ») : ce sont des allégations trompeuses. Préférer une question (« Tu prends avec quoi ? »).",
+   "Sons tendance de la bibliothèque générale sur un compte professionnel ou dans une pub : ils ne sont pas autorisés pour un usage commercial. Utiliser les sons du jeu et la Commercial Music Library.",
+   "Ouvrir sur un logo, un menu, un chargement ou un plan large calme : le spectateur décroche avant 1 à 3 s. L'effet doit être en cours dès l'image 1.",
+   "Expliquer la règle complète d'un pouvoir à l'écran : au-delà de 8 mots par carton, la vidéo exige du contexte, et une vidéo qui en demande ne marche pas sur TikTok.",
+   "Texte ou appel à l'action dans le tiers bas ou sur le bord droit : la légende, les boutons et le pseudo le masquent. Toujours contrôler avec le gabarit de zone sûre officiel.",
+   "Style bande-annonce trop léché (caméra cinéma, titre en lettres d'or) : sur les réseaux, il est sauté plus vite qu'une capture d'écran brute et un ton de mème.",
+   "Juger le résultat sur 1 ou 3 vidéos : la médiane tourne autour de 500 vues quel que soit le rythme (Buffer). Il faut du volume avant de conclure.",
+   "Dépenser les 50 € à froid dans TikTok Ads Manager : avec 20 $ minimum par jour et par groupe d'annonces, il ne reste qu'un groupe pendant 2 jours, sans apprentissage ni comparaison possible.",
+   "Attendre de ces 50 € qu'ils « rentabilisent » : les cas documentés tournent autour d'une conversion pour plusieurs milliers de vues, et les achats sont coupés. Ce budget achète de l'apprentissage, pas du chiffre d'affaires.",
+   "Cibler ou écrire pour les mineurs dans les pubs payantes : TikTok ne leur sert pas de pub personnalisée dans l'EEE et limite le ciblage des moins de 18 ans. Le ton « ado » reste dans l'organique.",
+   "Voix ou images de synthèse réalistes sans étiquette IA (règles TikTok et Google, article 50 de l'AI Act). Avec de vraies captures et la vraie voix du fondateur, le risque disparaît.",
+   "Ajouter un pixel Meta ou TikTok sans bandeau de consentement : il faut alors une CMP. Les paramètres d'URL comptés côté serveur suffisent pour ce test.",
+   "Utiliser des extraits ou l'image de créateurs connus (GothamChess, Hikaru, Magnus) ou l'interface de Chess.com (icône « Brilliant ») dans une pub : droits d'auteur et droit à l'image. Les clins d'œil restent textuels et dans l'organique.",
+   "Filmer le Sablier fou contre l'IA : il n'apparaît que dans les parties à la pendule et l'IA ne le joue pas. Prévoir une partie entre deux humains (ou deux onglets).",
+   "Se fier aux chiffres des agences comme s'ils étaient officiels : les gains de « +x % » de TikTok datent de 2021 et sont mesurés par la plateforme, et les repères de taux d'accroche viennent de prestataires. Comparer d'abord à la médiane de son propre compte."
+  ]
+ },
+ {
+  "angle": "payant",
+  "constats": [
+   {
+    "titre": "TikTok Ads Manager (et donc Spark Ads) : les minimums ne permettent pas un vrai test avec 50 €",
+    "detail": "Le centre d'aide TikTok (mis à jour en juillet 2026) impose un budget quotidien supérieur à 50 $ au niveau de la campagne et supérieur à 20 $ au niveau du groupe d'annonces. En budget « à vie », le minimum d'un groupe est le nombre de jours × 20 $ (exemple officiel : 31 jours = 620 $). On peut laisser le budget de campagne « sans limite » : seul le minimum du groupe s'applique alors. La page « Best practices for budget » (août 2026) recommande au moins 100 $ pour les objectifs de haut de tunnel, et au moins 2 jours entre deux modifications. TikTok exprime ces seuils en dollars : le montant exact pour un compte en euros n'est affiché que dans l'outil (un guide tiers conseille de s'y fier plutôt que de convertir). Les Spark Ads (diffuser un post organique grâce à un code d'autorisation) se gèrent dans Ads Manager et sont soumises aux mêmes minimums.",
+    "application": "Avec 50 € (un peu moins après TVA ou frais), Ads Manager paie environ 2 jours d'UN seul groupe d'annonces. C'est trop peu pour comparer des créatives et c'est quatre fois sous le minimum recommandé par TikTok. Garder Ads Manager et les Spark Ads pour une phase 2 à 100 € ou plus, une fois le message validé.",
+    "sources": [
+     "https://ads.tiktok.com/help/article/budget?lang=en",
+     "https://ads.tiktok.com/help/article/budget-best-practices",
+     "https://ads.tiktok.com/resources/help/article/budget-and-bidding-faq?lang=en",
+     "https://predis.ai/resources/tiktok-ads-minimum-budget/",
+     "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=en"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "TikTok Promote (« Promouvoir » depuis l'appli) : le format le mieux adapté à 50 €",
+    "detail": "Promote propose l'objectif « Get sales > More website visits », qui ne demande pas de pixel (aide officielle, juillet 2026). Il faut avoir au moins 18 ans (aide officielle). Le minimum n'est pas écrit dans l'aide officielle : Sprout Social (septembre 2025) indique environ 3 $ par jour (« peut varier selon l'objectif ») pour une durée de 1 à 7 jours. D'après un guide tiers, les vidéos d'un compte Business doivent utiliser un son original ou la Commercial Music Library. Toujours d'après un guide tiers, arrêter une promotion avant la fin rend le budget restant au solde Promote, mais pas les coupons. Promote booste un post déjà publié, donc ses likes et commentaires restent visibles. Un repère, ancien et fourni par TikTok lui-même : selon le Spark Ads Creative Playbook (données internes du T4 2020 au T2 2021), les annonces bâties sur un post organique ont +30 % de visionnage complet, +142 % d'engagement et un CPM inférieur de 4 % face à l'In-Feed classique.",
+    "application": "Publier d'abord les 3 vidéos en organique sur le compte TikTok de Spellmate. Ensuite, promouvoir la ou les 2 meilleures avec « Plus de visites du site web », à environ 5 € par jour et par vidéo pendant 3 jours, après avoir vérifié le minimum affiché dans l'appli. Si un ciblage par lieu est proposé, viser la France (éventuellement la Belgique et la Suisse francophones), 18 ans et plus. Je n'ai pas pu vérifier que Promote permet de cibler un pays.",
+    "sources": [
+     "https://ads.tiktok.com/help/article/how-to-set-up-promote-for-website-visits-and-conversions?lang=en",
+     "https://ads.tiktok.com/resources/help/article/about-promote-on-tiktok?lang=en",
+     "https://sproutsocial.com/insights/tiktok-promotion/",
+     "https://megadigital.ai/en/blog/tiktok-promotion-features/",
+     "https://ads.tiktok.com/business/creativecenter/quicktok/online/Spark-Ads-Creative-Playbook/pc/en"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Meta (Facebook / Instagram Reels) : petit minimum et découpage facile, mais plus cher en France et frais en plus",
+    "detail": "Meta ne publie pas de tableau en euros que j'aie pu lire. Selon des guides tiers, le plancher technique est d'environ 1 € par jour pour un ensemble optimisé sur les impressions : Ads Manager signale tout budget sous 0,90 €. Un autre guide cite 5 $ par jour pour les clics sur lien ou les vues de page de destination. Le montant exact s'affiche dans Ads Manager. Jon Loomer rapporte que l'optimisation « vues de page de destination » fonctionne désormais sans pixel (Meta modéliserait les vues). Je n'ai pas pu lire sa page, ni trouver de confirmation officielle. La phase d'apprentissage demande environ 50 résultats en 7 jours par ensemble de publicités (sources secondaires qui citent Meta). Depuis le 1er juillet 2026, Meta facture en plus du budget des frais de localisation de 3 % sur les publicités diffusées en France (annonce de mars 2026), et ajoute la TVA par-dessus dans son propre exemple.",
+    "application": "Utiliser Meta comme contrôle, pas comme canal principal. Campagne « Trafic », destination site web, optimisation « Clics sur le lien » (aucun pixel installé), placements Reels et Stories, France, 18 ans et plus, audience Advantage+. Un ensemble à 5 € par jour pendant 3 jours (15 €) avec les 2 meilleures vidéos. À ce budget, l'ensemble restera en « apprentissage limité » : c'est normal.",
+    "sources": [
+     "https://www.aureliusmedia.co/blog/meta-ads-minimum-budget",
+     "https://cropink.com/minimum-budget-for-facebook-ads",
+     "https://www.jonloomer.com/qvt/landing-page-views-no-longer-require-a-pixel/",
+     "https://www.jonloomer.com/learning-phase/",
+     "https://searchengineland.com/meta-is-passing-europes-digital-taxes-directly-to-advertisers-471303",
+     "https://www.emarketer.com/content/meta-passes-location-fees-onto-businesses-raising-ad-costs-across-europe",
+     "https://www.bloomberg.com/news/articles/2026-03-10/meta-hikes-fees-for-advertisers-to-cover-europe-s-digital-taxes"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Repères de coûts en France pour 2025-2026 : des fourchettes larges et des sources hétérogènes",
+    "detail": "META FRANCE (Superads : médianes toutes industries, décembre 2025 à novembre 2026, devise non indiquée, probablement le dollar) : CPM moyen d'environ 11,25, au plus bas en janvier 2026 (6,43) et au plus haut en novembre 2026 (20,32, période du Black Friday). Une autre page Superads (septembre 2025 à août 2026) donne environ 8,06. Le CPC moyen tourne autour de 0,74 (de 0,54 à 1,16). Le CTR « gaming » en France est d'environ 1,27 % (octobre 2024 à août 2025, extrait Superads). Au niveau mondial, Superads donne pour le gaming un CTR d'environ 1,0 % et un CPC d'environ 1,55 $, sans doute tirés par les campagnes d'installation d'applis (mon interprétation), et pour le divertissement un CTR d'environ 1,95 %. Aux États-Unis (WordStream 2025), le CTR moyen des campagnes de trafic est de 1,71 % et le CPC « Arts & Entertainment » de 0,49 $. TIKTOK FRANCE : CPM de 3 à 8 € et CPC de 0,20 à 0,80 €, contre 12 à 20 € de CPM et 0,50 à 2 € de CPC sur Meta (Adintime, juin 2026, sans méthodologie publiée). Le CTR médian de TikTok est de 0,61 % (Triple Whale, août 2025 à juillet 2026, en baisse depuis 0,70 %), contre 0,84 % selon WebFX. Pour le jeu mobile sur TikTok : CPM de 5,5 à 8 $ et CTR de 1,5 à 2,5 % (TikAdSuite, repris par Influee en août 2026). ATTENTION : l'étude Metricool (CPC trafic de 0,03 $ sur TikTok contre 0,07 $ sur Meta) est MONDIALE (628 969 campagnes), elle ne vaut pas pour la France.",
+    "application": "Prévoir un CPC de 0,20 à 0,80 € sur TikTok et de 0,50 à 1,20 € sur Meta. Ces fourchettes servent de seuils d'arrêt (voir les recommandations). Rien ne justifie d'attendre : le pic de novembre est passé, et décembre 2025 comme janvier 2026 ont été des mois bon marché dans les données Superads.",
+    "sources": [
+     "https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/france/traffic",
+     "https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/france",
+     "https://www.superads.ai/facebook-ads-costs/cpc-cost-per-click/france",
+     "https://www.superads.ai/facebook-ads-costs/ctr-click-through-rate/gaming/france",
+     "https://www.superads.ai/facebook-ads-costs/cpc-cost-per-click/gaming",
+     "https://www.superads.ai/facebook-ads-costs/ctr-click-through-rate/entertainment",
+     "https://www.wordstream.com/blog/2025-facebook-ads-benchmarks",
+     "https://localiq.com/blog/facebook-advertising-benchmarks/",
+     "https://adintime.com/en/blog?id=311",
+     "https://www.triplewhale.com/blog/tiktok-benchmarks",
+     "https://webfx.com/blog/social-media/tiktok-benchmarks",
+     "https://influee.co/fr/blog/tiktok-cpm",
+     "https://www.cbnews.fr/node/103352",
+     "https://metricool.com/fr/tendances-social-ads/"
+    ],
+    "confiance": "faible"
+   },
+   {
+    "titre": "Reddit Ads : des clics bon marché sont possibles, mais les communautés d'échecs parlent anglais et le site est 100 % français",
+    "detail": "Le minimum de 5 $ par jour est largement repris (Stackmatix, qui renvoie à business.reddit.com/advertise). La page d'aide officielle que j'ai lue ne mentionne plus de minimum. En campagne de trafic, l'aide officielle indique que l'enchère « lowest cost » est facturée au CPM optimisé et l'enchère « cost cap » au clic. Les campagnes Max (bêta depuis le CES de janvier 2026, objectifs trafic et conversion) auraient un minimum de 20 $ par jour : Stackmatix l'affirme sans source, je ne l'ai pas vérifié. r/chess compte environ 1,9 M de membres (estimation de The Hive Index) et parle anglais. Je n'ai trouvé aucun subreddit d'échecs francophone actif. Reddit a enregistré 12,8 M de visiteurs mensuels en France en 2025 (Médiamétrie, cité par Siècle Digital en février 2026). Un cas réel de jeu indé (Danchi Days, de décembre 2025 à avril 2026, 7 000 $, ciblage US/UK/AU/CA) : CPC de 0,12 à 0,19 $, CTR de 0,43 à 1,64 %. Les images vives et les accroches courtes adaptées à chaque communauté ont le mieux marché. L'auteur conseille de ne rien modifier pendant 2 à 3 jours et d'utiliser « cost cap » pour un petit budget. Il conclut pourtant que Reddit Ads n'en vaut « probablement pas la peine » hors jeu AAA ou niche très ciblée.",
+    "application": "Pas de Reddit dans ce test de 50 € : envoyer des anglophones de r/chess ou r/AnarchyChess vers un site en français gaspillerait les clics. À rouvrir quand une version anglaise existera. L'humour de r/AnarchyChess colle alors très bien aux pouvoirs (Déflagration, Lune de sang) : enchère « cost cap » facturée au clic, quelques dollars par jour, au moins 1 à 2 semaines.",
+    "sources": [
+     "https://www.stackmatix.com/blog/reddit-ads-minimum-spend",
+     "https://business.reddithelp.com/articles/Knowledge/How-much-do-Reddit-Ads-cost",
+     "https://www.searchenginejournal.com/reddit-introduces-max-campaigns-its-new-automated-campaign-type/564361/",
+     "https://thehiveindex.com/communities/r-chess/",
+     "https://siecledigital.fr/2026/02/12/reseaux-sociaux-en-france-x-recule-reddit-explose/",
+     "https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "YouTube et Google Ads : inadaptés à 50 €, mais les Shorts organiques sont gratuits",
+    "detail": "Google laisse le budget libre, mais la dépense d'un jour peut atteindre 2 fois la moyenne quotidienne. Depuis le 1er avril 2026, l'API impose 5 $ par jour minimum aux campagnes Demand Gen (qui couvrent YouTube, dont les Shorts). L'aide Demand Gen recommande 10 à 20 fois le CPA visé et 100 $ par jour par groupe d'annonces pour éviter un démarrage à froid. Le guide officiel de YouTube Promote (dans Studio) indique des résultats possibles dès 5 $, mais recommande au moins 100 $. Google ajoute 2 % de frais réglementaires pour la France, qui passent à 3 % au 1er janvier 2027. L'offre de crédit pour nouveaux annonceurs (environ 400 €) demande d'abord une dépense équivalente sous 60 jours (source tierce), donc hors de portée ici. Je n'ai trouvé aucune donnée de CPC Search pour le jeu en France. Le CPC moyen mondial de Google Ads est de 5,26 $ selon WordStream et de 5,42 $ selon Search Engine Land.",
+    "application": "Publier les mêmes vidéos verticales en YouTube Shorts organiques (0 €) et ne pas acheter de YouTube ou de Google dans ce test.",
+    "sources": [
+     "https://support.google.com/google-ads/answer/2375454?hl=en",
+     "https://developers.google.com/ads/blog/posts/2026/02/minimum-budget-requirement-for-demand",
+     "https://support.google.com/google-ads/answer/14718973",
+     "https://services.google.com/fh/files/misc/youtube_promote_creator_playbook.pdf",
+     "https://support.google.com/google-ads/answer/9750227?hl=en",
+     "https://www.trendtrack.io/fr/blog-post/comment-obtenir-les-400-euros-offerts-par-google-ads",
+     "https://wordstream.com/blog/2025-google-ads-benchmarks",
+     "https://searchengineland.com/google-ads-costs-rising-but-conversion-rates-improved-in-2025-477927"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Mesurer sans pixel ni bandeau : la CNIL exempte la mesure d'audience, mais pas la mesure des campagnes ni les UTM",
+    "detail": "Selon la page CNIL du 4 juillet 2025, l'exemption de consentement exige : une finalité limitée à la mesure d'audience pour le compte exclusif de l'éditeur, des statistiques anonymes, aucun recoupement, aucun suivi d'un site à l'autre, une information des utilisateurs (par exemple dans la politique de confidentialité), un traceur d'environ 13 mois au plus et une conservation de 25 mois au plus. L'outil d'auto-évaluation CNIL de juillet 2025 précise : au plus trois types d'événements (présence sur une page, utilisation d'une fonctionnalité comme un clic de bouton, temps de chargement, défilement ou temps passé) ; une IP éventuelle ramenée à l'échelle de la ville puis tronquée d'au moins un octet ; un référent limité au nom de domaine ; un moyen d'opposition (bouton ou lien dans la politique de confidentialité). Surtout, il exige que « toute mesure à visée marketing » (performance des campagnes publicitaires, canaux d'acquisition) soit désactivée par défaut, ainsi que la « collecte ou import [...] d'UTM ou d'identifiant de campagne dans les URLs ». Le CEPD (lignes directrices 2/2023, v2.0 du 7 octobre 2024, points 49 à 51) range les liens traçants, ceux qui servent à connaître l'origine du trafic, dans le champ de l'article 5(3) ePrivacy, c'est-à-dire l'article 82 de la loi Informatique et Libertés. La CNIL reprend ce raisonnement pour les paramètres de requête dans sa recommandation du 12 mars 2026 sur les pixels dans les courriels. Meta ajoute à chaque clic un fbclid unique, et TikTok peut ajouter un ttclid : ce sont des identifiants individuels.",
+    "application": "(1) Mesures des plateformes : impressions, CPM, clics, CTR, CPC, durée de visionnage, coût par visite dans Promote. (2) Compteurs serveur agrégés, sans identifiant et sans IP stockée : chargements de l'accueil, événement socket « home:hello » (la page a vraiment tourné), premier coup joué contre l'Oracle, partie terminée, inscriptions, domaine référent. Le tableau d'administration compte déjà inscriptions et parties par jour (src/server/admin.ts), mais les parties de l'accueil contre l'Oracle ne sont peut-être pas enregistrées dans `games` : à vérifier. (3) Attribution par fenêtres de temps : une seule plateforme à la fois, comparée à 7 jours de référence. La fréquentation actuelle étant presque nulle, l'effet de la publicité se verra. (4) Pas de pixel Meta ni TikTok, qui imposeraient un bandeau. Pas d'UTM sans avis juridique. Si UTM malgré tout : un code par campagne seulement, compté en agrégé, jamais lié à un cookie ni à un compte, et fbclid/ttclid ignorés sans être journalisés. Désactiver l'ajout automatique d'UTM dans TikTok. Caddy n'a aujourd'hui aucune directive de journal d'accès (Caddyfile) : la garder ainsi. Ceci est mon analyse, pas un avis juridique.",
+    "sources": [
+     "https://www.cnil.fr/fr/cookies-solutions-pour-la-mesure-daudience",
+     "https://cnil.fr/sites/default/files/2025-07/outil_d_auto-evaluation_mesure_d_audience.pdf",
+     "https://edpb.europa.eu/system/files/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf",
+     "https://www.cnil.fr/sites/default/files/2026-04/recommandation-pixels_de_suivi.pdf",
+     "https://developers.facebook.com/documentation/ads-commerce/conversions-api/parameters/fbp-and-fbc",
+     "https://ads.tiktok.com/help/article/tiktok-click-id?lang=en",
+     "https://ads.tiktok.com/help/article/track-offsite-web-events-with-utm-parameters"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Entre clic, visite et partie, il y aura des pertes, et aucun chiffre public ne les mesure",
+    "detail": "TikTok (aide d'avril 2026) indique que ses clics et les pages vues d'un outil tiers « varieront toujours ». Sur une Spark Ad, balayer l'écran ou toucher le profil mène au profil TikTok, pas au site. Beaucoup de clics pour peu de pages vues peut vouloir dire que les gens préfèrent rester dans TikTok. Je n'ai trouvé aucun taux de perte publié : les « 25 à 40 % » que citent certains éditeurs n'ont pas de méthode. Pour Spellmate s'ajoute un risque technique, que je n'ai pas vérifié : un accueil WebGL lourd dans le navigateur intégré de TikTok ou d'Instagram, sur un téléphone moyen.",
+    "application": "Avant tout lancement, ouvrir chess-powers.com depuis un lien dans TikTok et dans Instagram, sur un Android de milieu de gamme et sur un iPhone, puis mesurer le temps avant le premier coup jouable. Règle d'arrêt : si les « home:hello » comptés côté serveur pendant la fenêtre restent sous 50 % des clics annoncés par la plateforme, tout couper et corriger.",
+    "sources": [
+     "https://ads.tiktok.com/help/article/discrepancies-with-third-party-click-metrics"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Créatives : ce qui a fait ses preuves, et ce que les régulateurs sanctionnent",
+    "detail": "Selon TikTok, plus de 63 % des vidéos au meilleur CTR montrent leur message clé ou leur produit dans les 3 premières secondes (étude TikTok, blog d'octobre 2020). L'aide « creative best practices » (juin 2025) recommande toujours d'énoncer la proposition dans les 3 premières secondes. Le blog « creative effectiveness » de TikTok attribue aux 6 premières secondes 90 % de l'effet sur la mémorisation. Ces chiffres viennent de TikTok lui-même. Sur Reddit, d'après le cas Danchi Days : visuels vifs, accroches de moins d'environ 50 caractères adaptées à chaque communauté. Côté sanctions : le 4 novembre 2026, l'ASA britannique a interdit des publicités de King (Farm Heroes Saga), Scopely/Loom Games (Pixel Flow), Omnilojo (Dark War Survival) et Vistrex (Idle Zombie Miner) parce que leur jeu montré ne correspondait pas au vrai jeu. La mention « Not actual gameplay » ne suffit pas à corriger l'impression trompeuse. Pour Kingshot, l'ASA admet qu'une publicité se concentre sur un mode, à condition que ce mode existe bien dans le jeu. Playrix (Homescapes, Gardenscapes) avait déjà été sanctionné en 2020.",
+    "application": "Brief pour Fable 5.2 : 3 vidéos verticales 9:16 tirées de VRAIES captures du jeu (les effets WebGL réels sont l'argument), chacune ouvrant sur un pouvoir dès la première seconde. (A) Déflagration : « Il prend ma dame… et explose avec. » (B) Lune de sang : « Obligé de prendre. Il n'avait pas le choix. » (C) Grande Marée ou Faille : « Tous les pions avancent d'un coup. » Texte en français à l'écran, son original ou sons du jeu (aucune musique sous licence), fin sur « Gratuit · sans compte · dans le navigateur · chess-powers.com ». Une animation de Fable peut servir d'habillage (titres, transitions), mais jamais remplacer le vrai jeu. Pas de « des milliers de joueurs en ligne ». La durée courte, d'environ 10 à 20 s, est ma recommandation, pas un chiffre sourcé.",
+    "sources": [
+     "https://ads.tiktok.com/business/library/Auction_Ads_Creative_Tips.pdf",
+     "https://ads.tiktok.com/help/article/creative-best-practices?lang=en",
+     "https://ads.tiktok.com/business/en-US/blog/creative-effectiveness",
+     "https://buttondown.com/melodicambient/archive/danchi-days-3600-wishlists-through-reddit-ads-was",
+     "https://mobilegamer.biz/asa-bans-misleading-mobile-game-ads-from-king-scopely-dark-war-survival-publisher-and-more/",
+     "https://ppc.land/uk-watchdog-bans-3-kingshot-mobile-game-ads-over-misleading-gameplay/",
+     "https://www.gamedeveloper.com/business/uk-regulator-bans-misleading-i-homescapes-i-i-gardenscapes-i-pin-puzzle-ads"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Coûts cachés : 50 € facturés ne font pas 50 € de diffusion",
+    "detail": "Meta ajoute 3 % de frais de localisation pour la France depuis le 1er juillet 2026, en plus du budget et avant TVA. Google ajoute 2 %, puis 3 % à partir du 1er janvier 2027. Je n'ai trouvé aucune source sur des frais français chez TikTok. Je n'ai pas non plus trouvé de source officielle de Meta ou de TikTok sur la TVA facturée à un particulier en France. En règle générale, un prestataire facture la TVA à un non-assujetti (impots.gouv.fr), au taux normal de 20 %. À faire confirmer selon le statut du fondateur (particulier, micro-entreprise, numéro de TVA).",
+    "application": "Fixer des plafonds de dépense pour que la facture totale ne dépasse pas 50 € : prévoir environ 45 € de diffusion (ou environ 41 € si 20 % de TVA s'ajoutent), et garder 5 € de marge.",
+    "sources": [
+     "https://searchengineland.com/meta-is-passing-europes-digital-taxes-directly-to-advertisers-471303",
+     "https://www.emarketer.com/content/meta-passes-location-fees-onto-businesses-raising-ad-costs-across-europe",
+     "https://support.google.com/google-ads/answer/9750227?hl=en",
+     "https://www.impots.gouv.fr/professionnel/prestations-aux-non-assujettis"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Ce que 50 € peuvent raisonnablement donner : un calcul, pas une promesse",
+    "detail": "Calcul à partir des fourchettes citées. TikTok Promote, 30 € : au CPC de 0,20 à 0,80 €, cela fait 37 à 150 clics. Par le CPM, 30 € à 3 à 8 € les mille donnent 3 750 à 10 000 impressions ; avec un CTR de 0,6 à 1,5 %, environ 22 à 150 clics. Retenir donc environ 25 à 150 clics. Meta, 15 € : au CPC de 0,50 à 2 €, environ 8 à 30 clics. Total : environ 30 à 180 clics. HYPOTHÈSES, à remplacer par vos mesures : 50 à 80 % des clics deviennent une visite où la page a vraiment tourné, soit environ 15 à 145 visiteurs ; 30 à 70 % de ces visiteurs jouent un premier coup contre l'Oracle, soit environ 5 à 100 parties commencées. Inscriptions : quelques unités au mieux. Chiffre d'affaires : 0 €, puisque PAYMENTS_MODE=off.",
+    "application": "L'objectif du test n'est pas d'être rentable : il s'agit de mesurer (1) l'accroche qui fait cliquer au meilleur coût, (2) le coût par partie commencée, (3) la part de joueurs qui rejouent. Ce sont les données nécessaires pour décider d'un budget de 100 à 300 €.",
+    "sources": [
+     "https://adintime.com/en/blog?id=311",
+     "https://www.triplewhale.com/blog/tiktok-benchmarks",
+     "https://influee.co/fr/blog/tiktok-cpm",
+     "https://www.superads.ai/facebook-ads-costs/cpc-cost-per-click/france"
+    ],
+    "confiance": "faible"
+   },
+   {
+    "titre": "« Rentabiliser » : impossible aujourd'hui, quel que soit le budget publicitaire",
+    "detail": "Tant que les paiements sont coupés en production (PAYMENTS_MODE=off), chaque euro de publicité est une dépense sans recette possible. Les mentions légales de production sont encore des modèles, aucune mesure d'audience n'existe, et l'appariement en ligne retombe sur l'IA faute de joueurs. Pour être rentable, il faut que le revenu par joueur acquis (skins) dépasse le coût d'acquisition par joueur, et le test de 50 € ne peut mesurer que ce second terme.",
+    "application": "Ordre logique : (1) mentions légales et politique de confidentialité réelles, compteurs agrégés ; (2) test de 50 € pour connaître le coût par joueur ; (3) activation des paiements et mesure du revenu par joueur sur le trafic organique ; (4) augmentation du budget seulement si le revenu par joueur dépasse le coût par joueur.",
+    "sources": [
+     "dépôt /home/user/ChessCardGame : src/server/admin.ts (compteurs quotidiens existants)",
+     "dépôt /home/user/ChessCardGame : src/client/pages/Legal.tsx (cookies strictement nécessaires seulement)",
+     "dépôt /home/user/ChessCardGame : Caddyfile (pas de journal d'accès)"
+    ],
+    "confiance": "forte"
+   }
+  ],
+  "recommandations": [
+   "CHOIX : 50 € = environ 30 € sur TikTok Promote (objectif « Plus de visites du site web », sans pixel) + environ 15 € sur Meta Trafic (« Clics sur le lien », Reels et Stories) comme contrôle + environ 5 € de marge pour les frais et la TVA. Ni Reddit, ni YouTube/Google, ni TikTok Ads Manager dans ce test.",
+   "PRÉALABLES, de J-7 à J-1, 0 € : (a) remplacer les mentions légales modèles ; (b) ajouter à la politique de confidentialité la mesure agrégée et un lien d'opposition ; (c) ajouter des compteurs serveur horaires sans identifiant ni IP : chargements de l'accueil, « home:hello », premier coup joué, partie terminée, inscriptions, domaine référent ; (d) tester l'accueil WebGL depuis les navigateurs intégrés de TikTok et d'Instagram, sur un Android de milieu de gamme et sur un iPhone ; (e) relever 7 jours de référence.",
+   "COMMANDE À FABLE 5.2 : 3 vidéos 9:16 (1080×1920) faites de vraies captures du jeu, une par pouvoir (A Déflagration, B Lune de sang, C Grande Marée ou Faille), avec le pouvoir visible dès la 1re seconde, des sous-titres français, le son original du jeu, et une carte de fin « Gratuit · sans compte · dans le navigateur · chess-powers.com ». Même fichier pour TikTok, Reels et Shorts. Fable ne doit pas fabriquer de faux gameplay.",
+   "J0 à J3, 0 € : publier A, B et C en organique sur TikTok, Instagram Reels et YouTube Shorts. Après 48 à 72 h, garder les 2 vidéos dont la durée moyenne de visionnage et le taux de visionnage complet sont les meilleurs.",
+   "J4 à J6, environ 30 € : TikTok Promote sur ces 2 posts, objectif « Plus de visites du site web », 18 ans et plus, France si l'option existe, environ 5 € par jour et par vidéo pendant 3 jours (vérifier le minimum affiché). Ne rien modifier pendant la promotion.",
+   "J7 à J9, environ 15 € : Meta, campagne Trafic, optimisation « Clics sur le lien », placements Reels et Stories, France, 18 ans et plus, audience Advantage+, un seul ensemble à 5 € par jour avec les 2 mêmes vidéos. Variante : si TikTok a donné un coût par partie commencée nettement plus bas, mettre ces 15 € sur la meilleure vidéo TikTok. Les deux plateformes ne tournent jamais en même temps, pour attribuer les résultats par fenêtre de temps sans UTM.",
+   "CRITÈRES D'ARRÊT pour chaque vidéo, une fois environ 5 € dépensés : sur TikTok, couper si le CTR reste sous 0,5 % ou si le CPC dépasse 0,80 €, borne haute de la fourchette France ; sur Meta, couper si le CTR du lien reste sous 0,8 % ou si le CPC dépasse 1,20 €. Arrêt général : si les « home:hello » comptés côté serveur restent sous 50 % des clics de la plateforme le premier jour, c'est un problème technique à corriger avant de dépenser plus.",
+   "LECTURE à J10 : le critère de victoire est le coût par partie commencée (dépense de la fenêtre ÷ premiers coups joués au-dessus de la référence), pas le CPC. Repères proposés : 0,50 € ou moins, accroche validée, passer à 100 à 200 € (TikTok Ads Manager ou Spark Ads) ; entre 0,50 et 2 €, retravailler l'accroche ou le chargement ; au-delà de 2 €, ne pas augmenter le budget.",
+   "MESURE : se contenter des tableaux de bord des plateformes et des compteurs agrégés. Aucun pixel. Pas d'UTM sans avis juridique (ils sortent du cadre de l'exemption CNIL). Ne jamais journaliser fbclid ni ttclid. Ne pas ajouter de journal d'accès Caddy contenant les IP.",
+   "À VÉRIFIER dans les outils : quota de recherche web épuisé avant la fin, donc non vérifié. Règles des pages d'atterrissage de TikTok et de Meta (langue, mentions légales, politique de confidentialité), obligation DSA d'indiquer le bénéficiaire et le payeur chez Meta pour l'UE, ciblage par lieu dans Promote, minimum exact en euros dans Promote et dans Meta.",
+   "APRÈS LE TEST : activer les paiements et mesurer le revenu par joueur avant toute hausse du budget. Ouvrir Reddit (r/AnarchyChess, r/chess, enchère « cost cap » facturée au clic) quand une version anglaise existera."
+  ],
+  "pieges": [
+   "Lancer TikTok Ads Manager ou des Spark Ads avec 50 € : plus de 20 $ par jour et par groupe d'annonces (plus de 50 $ si la campagne a un budget), 100 $ recommandés par TikTok. Le budget part en 2 jours sur une seule variante.",
+   "Choisir un objectif de conversion sans pixel ni historique : la phase d'apprentissage de Meta demande environ 50 résultats par semaine. Rester sur trafic ou visites.",
+   "Cibler r/chess ou r/AnarchyChess sur Reddit alors que le site est en français : clics anglophones perdus.",
+   "Appliquer à la France des repères mondiaux (Metricool : CPC de 0,03 $ sur TikTok) : ils sont tirés vers le bas par les pays bon marché.",
+   "Oublier les frais : 3 % de frais de localisation France chez Meta depuis juillet 2026, 2 % puis 3 % chez Google au 1er janvier 2027, TVA possible. 50 € facturés font environ 41 à 48 € de diffusion.",
+   "Penser que les UTM entrent dans la mesure d'audience exemptée : l'outil CNIL de juillet 2025 demande de désactiver UTM et identifiants de campagne, et le CEPD (lignes directrices 2/2023) range les liens traçants sous l'article 5(3). Installer un pixel Meta ou TikTok obligerait à mettre un bandeau de consentement.",
+   "Journaliser les URL d'arrivée : fbclid et ttclid sont des identifiants de clic individuels, et un journal d'accès stocke aussi les IP.",
+   "Faire tourner TikTok et Meta en même temps : sans UTM, on ne sait plus qui a amené quoi. Enchaîner les fenêtres.",
+   "Modifier une annonce en cours de diffusion : TikTok demande au moins 2 jours entre deux changements, et le cas Reddit recommande 2 à 3 jours. Sur Reddit, modifier une annonce efface ses votes et commentaires.",
+   "Laisser Fable produire une cinématique qui ne ressemble pas au jeu, ou annoncer « des milliers de joueurs en ligne » : l'ASA a sanctionné ce type de publicité le 4 novembre 2026 (King, Scopely…), la mention « not actual gameplay » ne protège pas, et l'appariement retombe aujourd'hui sur l'IA.",
+   "Utiliser une musique tendance sous licence dans une vidéo promue depuis un compte Business : seuls le son original ou la Commercial Music Library sont acceptés (source tierce).",
+   "Supposer que l'accueil WebGL s'ouvre bien dans les navigateurs intégrés de TikTok et d'Instagram sans l'avoir testé : chaque clic perdu au chargement est payé.",
+   "Attendre un retour sur investissement : avec des paiements coupés, le revenu est de 0 €. Le test mesure le coût par joueur, rien d'autre.",
+   "Tirer des conclusions par créative avec environ 15 € chacune : l'échantillon est trop petit pour comparer les taux de conversion. Ne juger les créatives que sur les métriques des plateformes (CTR, CPC, visionnage), et le parcours sur le site qu'au global.",
+   "Prendre mes fourchettes de résultats pour des données : les pertes entre clic et visite, puis entre visite et partie, sont des hypothèses à remplacer par vos compteurs. Rien de ce plan n'a encore été vérifié dans les outils publicitaires réels."
+  ]
+ },
+ {
+  "angle": "organique",
+  "constats": [
+   {
+    "titre": "Ce qui a déjà marché pour une variante d'échecs : un créateur connu y joue en direct (Duck Chess), puis les autres suivent",
+    "detail": "Duck Chess a été inventé en 2016 par Tim Paulden. D'après Chess.com, il est devenu viral en 2022 quand l'IM Eric Rosen y a joué en stream ; Hikaru Nakamura, Anna Cramling et Levy Rozman (GothamChess) ont suivi. Selon House of Staunton, le stream de Rosen a dépassé 130 000 vues, et la variante a été ajoutée à la plateforme de variantes de Chess.com en 2022 (le mois exact diffère selon les sources). Hors échecs, on observe le même mécanisme : un streamer joue, sa communauté découvre. Pour Balatro, le stream de Northernlion du 19 juillet 2023 a fait bondir les abonnés Steam d'environ 400 %, selon l'analyse de Brothers in Gaming reprise par Gigazine. Le jeu s'est ensuite vendu à plus d'un million d'exemplaires le premier mois.",
+    "application": "Il faut copier ce schéma : une variante, un créateur qui y joue en direct, puis une communauté qui joue à son tour. L'objectif n° 1 du lancement est qu'un seul créateur d'échecs francophone joue une vraie partie de Spellmate devant son public. Il faut lui rendre la chose triviale : un lien privé « Défi créateur » qui ouvre une partie sans compte, des cartes déjà expliquées à l'écran et, idéalement, un mode où son chat vote la carte (voir la mécanique « Chat contre streamer »). Une fois ce premier contenu publié, il sert de preuve pour démarcher les créateurs suivants et la presse.",
+    "sources": [
+     "https://www.chess.com/terms/duck-chess",
+     "https://www.houseofstaunton.com/chess-blog/what-is-duck-chess/",
+     "https://gigazine.net/gsc_news/en/20250207-balatro-successful-launch-strategy",
+     "https://www.brothers-in-gaming.com/post/balatro"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Les créateurs d'échecs francophones : chiffres au 8 décembre 2026 et liens avec Chess.com",
+    "detail": "Chiffres vidIQ relevés le 8/12/2026 (estimations d'un outil tiers) :\n- **Julien Song** (MI) : environ 1,02 M d'abonnés YouTube, 33 vidéos sur les 28 derniers jours. Son Discord compte environ 22 000 membres.\n- **Blitzstream Facile** (Kevin Bordi) : environ 1,22 M d'abonnés.\n- **Echecs - Blitzstream** : 376 000 abonnés, environ 5 vidéos par semaine, environ 52 900 vues moyennes par vidéo (total des vues divisé par le nombre de vidéos).\n- **Joachim Mouhamad** (série « Road to GM ») : 145 000 abonnés, 20 vidéos sur 28 jours.\n- **Marc Quenehen** (« Progresser aux échecs avec Marc Quenehen ») : 112 000 abonnés.\n\nSur Twitch, Blitzstream avait 240 000 abonnés en août 2026 (Wikipédia) et ChesscomFR environ 97 600. Pour les petites chaînes, Échecs au Roi (mai 2026) cite Sylvain Ravot (environ 9 000), Dinochess (environ 3 500), Échecs et Raph, Chess Trainer 2000, Yosha Iglesias, Pro Evolution Échecs (Kevin Terrieux) et l'Étienne Bacrot. Sur Twitch, Gartin591 diffuse régulièrement des parties commentées et EchecsCrasse est listé parmi les streamers Chess.com.\n\nPoint clé : Kevin Bordi est responsable éditorial de Chess.com France depuis 2018, et Chess.com a créé un « bot Julien Song » et l'a désigné créateur du mois. Les deux plus gros créateurs sont donc liés à un concurrent direct. On ne peut pas compter sur eux, même si rien n'interdit d'essayer.",
+    "application": "Il faut viser d'abord les créateurs moyens et petits (3 000 à 150 000 abonnés) : Joachim Mouhamad, Marc Quenehen, Sylvain Ravot, Échecs et Raph, Dinochess, Yosha Iglesias, les streamers Twitch du milieu de tableau, plus les créateurs « gaming » qui jouent parfois aux échecs. Pour les contacter : l'adresse professionnelle de l'onglet « À propos » de YouTube (non vérifiée ici, chaîne par chaîne), le Discord du créateur, ou une réponse sincère sous une vidéo récente.\n\nPour Julien Song et Blitzstream : une seule prise de contact, courte et soignée, sans relance insistante.\n\nExemple de message (courriel ou message privé), objet « Des échecs avec des pouvoirs : un défi pour ta chaîne ? » :\n« Bonjour [prénom], je suis [prénom], développeur seul en France. J'ai créé Spellmate (chess-powers.com) : de vrais échecs, plus 3 cartes de pouvoir par joueur, visibles des deux camps. Déflagration : toute prise fait exploser le preneur avec sa victime. Lune de sang : qui peut prendre doit prendre. Mur de glace : une case bloquée pour toujours. J'ai vu ta vidéo [titre précis] et je crois qu'un [format précis, par exemple un blitz contre ton chat, où le chat vote la carte à lancer] marcherait très bien. Pas de compte ni d'installation : je t'envoie un lien privé et tu joues en 10 secondes. Je ne demande rien en échange. Démo de 20 s : [GIF]. Merci pour tes vidéos ! »",
+    "sources": [
+     "https://vidiq.com/youtube-stats/channel/@juliensong/",
+     "https://vidiq.com/youtube-stats/channel/UCho9uPByw7z1mOhTqEnfWUA",
+     "https://vidiq.com/youtube-stats/channel/UCcXH6W9ey_h8LEx2lFxp5fg",
+     "https://vidiq.com/youtube-stats/channel/@joachimmouhamad/",
+     "https://vidiq.com/youtube-stats/channel/@marcquenehen/",
+     "https://fr.wikipedia.org/wiki/Kevin_Bordi",
+     "https://echecsauroi.fr/chaines-youtube-sur-les-echecs/",
+     "https://www.twitchmetrics.net/c/117546026-chesscomfr",
+     "https://twitchtracker.com/gartin591/streams",
+     "https://www.chess.com/streamers",
+     "https://www.chess.com/news/view/julien-song-bot",
+     "https://www.chess.com/article/view/creator-of-the-month-im-julien-song",
+     "https://discord.com/servers/juliensong-878715350252924958"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Ce que coûte un créateur, et la loi française sur les cadeaux",
+    "detail": "Les guides de tarifs (sources tierces, sans grille française propre à YouTube) estiment un placement avec la formule vues moyennes × CPM ÷ 1 000, avec un CPM de sponsoring d'environ 15 à 50 $. Pour une chaîne à environ 53 000 vues par vidéo, comme Echecs - Blitzstream, cela donne environ 800 à 2 600 $ par intégration : 15 à 50 fois le budget de test. Les mêmes guides indiquent que, pour les petits créateurs, un produit offert peut suffire quand il correspond à leur public.\n\nCadre légal : la loi n° 2023-451 du 9 juin 2023 (article 5) impose la mention « publicité » ou « collaboration commerciale » sur tout contenu promotionnel contre rémunération ou avantage. Un guide tiers précise qu'un cadeau en nature compte comme avantage ; c'est à confirmer dans le texte officiel.",
+    "application": "Avec 50 €, on ne paie aucun créateur. Il faut proposer de la valeur non monétaire :\n- un contenu clé en main (un défi, un tournoi privé pour sa communauté avec lien de partie, une partie contre le fondateur) ;\n- éventuellement un objet cosmétique exclusif à son nom pour sa communauté. La boutique est déjà purement cosmétique, ce qui reste cohérent avec « zéro pay-to-win ».\n\nDès qu'on offre quelque chose (même un objet de la boutique), il faut écrire au créateur qu'il doit afficher « collaboration commerciale », et le prévoir dans le message de contact.",
+    "sources": [
+     "https://www.creatorsjet.com/fr/blog/combien-les-marques-paient-elles-pour-des-sponsorisations-youtube",
+     "https://www.modash.io/fr/blog/youtube-influencer-pricing",
+     "https://www.economie.gouv.fr/influenceur-createur-contenu-mesures-encadrement",
+     "https://www.vie-publique.fr/loi/288793-loi-influenceurs-proposition-de-loi-delaporte-vojetta",
+     "https://lamicrobyflo.fr/loi-influenceurs-2023-nouvelles-regles-du-jeu-pour-les-influenceurs-en-france/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "En France, les échecs avec des célébrités et des gamers font de l'audience (Sardoche, Inoxtag, ZEvent)",
+    "detail": "Le streamer de jeux vidéo Sardoche a gagné PogChamps 3 (Chess.com, 2021), entraîné par Kevin Bordi. Selon Esports Charts, le pic d'audience de ce tournoi a atteint 375 110 spectateurs. Streams Charts lui donne environ 1,196 M d'abonnés Twitch, mais ne relève aucun stream sur les 30 derniers jours au moment de la mesure. Inoxtag a organisé un tournoi d'échecs entre personnalités, commenté par Julien Song (février 2025, sur YouTube). Blitzstream a participé au ZEvent 2022. Selon L'ADN (mai 2025), les formats qui mélangent échecs et célébrités font partie de ce qui marche, comme les vidéos courtes qui décryptent une séquence de coups ou montrent la réflexion à voix haute.",
+    "application": "Les pouvoirs rendent les échecs lisibles et spectaculaires pour un public de joueurs de jeux vidéo, qui n'a pas besoin de connaître les ouvertures. C'est l'argument à donner aux streamers gaming : « les échecs, mais avec des sorts ». C'est réaliste en phase 2 seulement, une fois qu'un premier contenu d'un créateur d'échecs existe. Le format à proposer : « deux streamers, trois cartes chacun, une partie de 10 minutes ».",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Kevin_Bordi",
+     "https://streamscharts.com/channels/sardoche",
+     "https://www.dexerto.fr/divertissement/victoire-sardoche-echecs-pogchamps-3-reactions-1437617/",
+     "https://www.breakflip.com/actualites/youtube/inoxtag-organise-un-tournoi-d-echecs-qui-sont-les-participants-et-quand-aura-t-il-lieu-65712",
+     "https://www.ladn.eu/nouveaux-usages/les-echecs-font-leur-grand-show-sur-les-reseaux/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Vidéo courte (TikTok, Shorts, Reels) : une idée par vidéo, l'action dès la première seconde, publier souvent",
+    "detail": "Selon L'ADN (mai 2025), Julien Song a percé surtout par Instagram et TikTok, avec des vidéos courtes à plusieurs millions de vues. Le guide Game Developer pour les développeurs indépendants (mars 2021, donc daté, l'auteur prévient que TikTok change vite) recommande : une seule idée par vidéo, environ 15 s, ouvrir directement sur l'action, publier souvent, un style brut accepté, réutiliser les vidéos sur Reels et Shorts. Ses exemples : Clone Drone in the Danger Zone a gagné plus de 23 000 abonnés en un peu plus de 3 mois, Cloud Gardens 9 000 en moins d'une semaine. Un guide pour créateurs de jeux (Eklipse) indique que la plupart des abandons ont lieu dans les 2 premières secondes et conseille de commencer au cœur de l'action, jamais sur un menu. Selon une étude Médiamétrie et CSA rapportée par Siècle Digital, 69 % des 15-24 ans vont sur YouTube chaque semaine.",
+    "application": "Spellmate a des accroches visuelles toutes prêtes : l'explosion de Déflagration, le Mur de glace, la Faille, la Grande Marée, le roi maté qui bascule.\n\nSérie de départ (30 jours, une vidéo par jour, le même fichier vertical publié sur TikTok, Shorts et Reels) :\n- « 1 pouvoir = 1 vidéo » × 8 ;\n- « Le problème du jour avec pouvoirs » : « Mat en 1… mais Trêve : aucune prise permise » ;\n- « POV : ton adversaire lance Lune de sang » ;\n- « Le pouvoir le plus cruel contre un débutant ? » ;\n- réactions de vrais joueurs (amis, club).\n\nChaque vidéo suit le même déroulé : effet visuel dès 0 s, texte incrusté en français, 15 à 25 s, et un écran final « chess-powers.com · gratuit, sans compte ». C'est aussi le cahier des charges des vidéos de l'agent Fable : fournir 3 ou 4 variantes courtes plutôt qu'un seul film long, puis garder celle qui retient le mieux.",
+    "sources": [
+     "https://www.ladn.eu/nouveaux-usages/les-echecs-font-leur-grand-show-sur-les-reseaux/",
+     "https://www.gamedeveloper.com/business/tiktok-guide-for-indie-game-devs",
+     "https://blog.eklipse.gg/beginner-guide-2/tiktok-algorithm-gaming-creators.html",
+     "https://siecledigital.fr/2026/04/03/tendances-audiovideo-2026-youtube-est-officiellement-la-premiere-chaine-de-france/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Reddit monte en France ; la règle sur tous les sous-forums est de participer avant de se promouvoir",
+    "detail": "Selon Médiamétrie (rapporté par Siècle Digital, février 2026), Reddit a eu 12,8 M de visiteurs uniques mensuels en France en 2025, soit +72 % sur un an.\n\nRègles des sous-forums (lues sur des miroirs et des sources secondaires, car reddit.com refuse nos lectures automatiques) :\n- **r/chess** (environ 1,9 M de membres selon The Hive Index) : autopromotion limitée ; les comptes sans historique de participation n'ont pas le droit de se promouvoir ; la promotion de produits payants est en général interdite (refonte des règles d'avril 2024). En cas de doute, écrire aux modérateurs.\n- **r/WebGames** (wiki, peut-être daté) : le titre doit commencer par le nom du jeu ; un site perso qui ne contient que ses propres jeux est limité à un post par semaine ; un jeu ne peut pas être republié dans les 3 mois ; risque de bannissement fantôme si cela ressemble à du spam.\n- **r/playmygame** (environ 105 000) : il faut un jeu jouable gratuitement ; les simples bandes-annonces sont retirées.\n- **r/IndieGaming** (environ 500 000) : autopromotion autorisée mais fréquence plafonnée.\n- **r/Games** : un créneau « Indie Sunday », une fois par mois.\n- **r/chessvariants** : environ 9 500 abonnés selon un miroir.\n- **r/AnarchyChess** : forum de mèmes (knook, en passant) ; règles officielles introuvables.\n- **r/france** : règles d'autopromotion introuvables.\n\nCe qui marche : un GIF ou un extrait court accrocheur, avec un titre à la première personne. Exemple Laysara (janvier 2022) : un extrait de 30 s posté sur r/gaming a rapporté environ 11 000 listes de souhaits en 24 h ; le développeur avait fait 11 posts non promotionnels avant. Chris Zukowski parle d'environ 1 post d'autopromotion pour 10 posts ordinaires. La règle « 90/10 » est une habitude de la communauté, pas une règle officielle de Reddit.",
+    "application": "Il faut un compte Reddit personnel du fondateur, qui commente sincèrement pendant 2 à 3 semaines avant tout lien. Ensuite, un post par sous-forum, adapté à chacun, avec la barre latérale relue le jour même.\n\nr/chessvariants (en anglais) : « Designing 8 power cards for chess that affect BOTH players: which one is broken? » Corps : chaque joueur choisit 3 cartes sur 8, visibles des deux camps, et en lance une par tour avant son coup (Blood Moon : qui peut prendre doit prendre ; Detonation : toute prise détruit aussi le preneur ; Ice Wall : une case bloquée pour toujours…). « Solo dev from France, site is French-only for now (chess-powers.com, no account). I'm mainly after balance feedback: which card would you ban? »\n\nr/AnarchyChess : uniquement un GIF de Déflagration sur une prise en passant, titre dans le ton du forum, par exemple « New response to en passant just dropped: the capturing pawn explodes too ». Lien en commentaire seulement si c'est permis.\n\nr/france ou un fil d'autopromotion français, s'il existe : « J'ai codé seul un jeu d'échecs à cartes de pouvoir, gratuit et sans compte : vos retours, même durs ? »\n\nr/WebGames et r/playmygame : à garder pour après une version anglaise, sinon la conversion sera faible.",
+    "sources": [
+     "https://siecledigital.fr/2026/02/12/reseaux-sociaux-en-france-x-recule-reddit-explose/",
+     "https://lr.in.psf.lt/r/chess/wiki/rules",
+     "https://lr.in.psf.lt/r/chess/comments/1btdq9f/important_rework_of_rchess_rules",
+     "https://www.threadotter.com/subreddit-rules/chess",
+     "https://thehiveindex.com/communities/r-chess/",
+     "https://thehiveindex.com/communities/r-anarchychess/",
+     "https://axebps-redlib.hf.space/r/WebGames/wiki/index",
+     "https://www.steampageanalyzer.com/blog/reddit-indie-game-marketing",
+     "https://howtomarketagame.com/?p=1731",
+     "https://redship.io/blog/reddit-self-promotion-rules-2026"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Un pic sur Reddit ne fait pas un public : le cas HalfChess",
+    "detail": "Le créateur de HalfChess (une variante sur un demi-échiquier) raconte que son jeu est devenu viral sur Reddit, dans la catégorie des variantes d'échecs, pendant quelques jours après sa sortie le 1er janvier 2017, sans jamais décoller ensuite. C'est un récit du créateur lui-même, ancien et sans chiffres.",
+    "application": "Le lancement doit s'appuyer sur des raisons de revenir : problème du jour avec série de jours, revanche en un clic, classement Elo, défi d'un ami. Il faut mesurer le retour des joueurs à J+1 et J+7 (voir l'outil de mesure) avant d'élargir la promotion, sinon le trafic d'un pic est perdu.",
+    "sources": [
+     "https://medium.com/halfchess/halfchess-the-half-of-the-story-you-did-not-know-777f8b73d540"
+    ],
+    "confiance": "faible"
+   },
+   {
+    "titre": "Chess.com a déjà « Spell Chess » : le public d'échecs comparera, il faut s'en démarquer",
+    "detail": "Chess.com propose la variante Spell Chess : chaque joueur dispose de 5 sorts de gel (zone de 3×3 cases figée pour le tour) et de 2 sorts de saut, lancés avant le coup, avec un temps de recharge de trois coups. Chess.com organise des championnats communautaires de cette variante (Luca Moroni l'a gagné une deuxième année de suite en 2025). Par ailleurs, Monochess, « une variante d'échecs avec des cartes d'action qui tordent les règles », a été présentée sur Hacker News le 28 mai 2026 et n'a obtenu que 3 points et 6 commentaires.",
+    "application": "Cela prouve que le public d'échecs aime les sorts, et prévient que des concurrents existent. Message de différenciation à utiliser partout : « 8 pouvoirs qui touchent les deux camps, un choix de 3 cartes visibles de l'adversaire, donc un jeu de bluff et d'anticipation, des effets 3D, en français, sans compte ni installation ». Dans les fils de discussion, il faut anticiper la question « c'est comme Spell Chess ? » avec une réponse courte et honnête.",
+    "sources": [
+     "https://www.chess.com/terms/spell-chess",
+     "https://www.chess.com/news/view/2025-community-championships-spell-chess-luca-moroni-wins",
+     "https://www.chessvariants.org/rules/spellchess",
+     "https://hnshowcase.com/post/48309054/monochess-a-chess-variant-with-rule-bending-action-cards",
+     "https://news.ycombinator.com/item?id=48309054"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Hacker News (Show HN) : Spellmate respecte les règles, mais un site en français et un public anglophone limitent l'intérêt",
+    "detail": "Règles officielles de Show HN :\n- c'est pour quelque chose que les gens peuvent essayer, de préférence sans inscription ni e-mail ;\n- pas de page d'accueil commerciale ni de projet bâclé ;\n- le titre commence par « Show HN » ;\n- ne pas demander à ses amis de voter ou de commenter.\n\nRègles générales : ne pas utiliser HN surtout pour se promouvoir ; pas de majuscules ni de points d'exclamation dans les titres ; ne jamais solliciter de votes ; « Please don't put generated text in HN posts » (pas de texte généré par une IA). Aucune règle sur la langue. Précédent proche : Monochess, 3 points.",
+    "application": "C'est un canal de priorité basse pour un lancement d'abord français. Il ne vaut le coup qu'avec une interface anglaise, même minimale. L'angle qui intéresse HN est technique : un moteur de règles validé par les tests « perft », une couche WebGL alignée sur l'échiquier, des pendules arbitrées par le serveur, des sons synthétisés, un seul développeur.\n\nTitre possible : « Show HN: Spellmate – chess with power cards that affect both players ». Le texte du post et les réponses doivent être écrits par le fondateur lui-même : les exemples de ce rapport ne doivent pas être recopiés tels quels. Ne prévenir personne pour voter.",
+    "sources": [
+     "https://news.ycombinator.com/showhn.html",
+     "https://news.ycombinator.com/newsguidelines.html",
+     "https://hnshowcase.com/post/48309054/monochess-a-chess-variant-with-rule-bending-action-cards"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Product Hunt : sélection à la main par l'équipe, lancement à 0 h 01 heure du Pacifique, aucune règle sur la langue",
+    "detail": "Selon l'aide officielle de Product Hunt (mise à jour le 2 novembre 2026) :\n- chaque lancement part à 0 h 01, heure du Pacifique, le jour choisi ;\n- l'équipe relit chaque lancement et choisit à la main ceux mis en avant (« featured ») ; seuls ceux-là concourent au classement du jour ;\n- la formule de classement n'est pas publiée ;\n- acheter des votes est interdit (retrait du lancement, bannissement).\n\nLes critères de mise en avant (10 mars 2026) : produits numériques disponibles tout de suite, jugés utiles, nouveaux, soignés et créatifs. Ils ne disent rien sur la langue ni sur les jeux.\n\nLe « mardi à jeudi » comme meilleurs jours vient de blogs d'agences, sans données officielles. Un développeur français a demandé sur Product Hunt si lancer une application réservée au marché français avait du sens, sans obtenir de réponse claire.",
+    "application": "À garder pour plus tard, une fois l'anglais disponible et quelques retours ou citations de joueurs à montrer. Le jour J, il faut que le fondateur soit présent pour répondre aux commentaires (il est à 9 h 01 en France quand le lancement part). Pour un public français, l'impact attendu est faible.",
+    "sources": [
+     "https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works",
+     "https://help.producthunt.com/en/articles/9883485-product-hunt-featuring-guidelines",
+     "https://help.producthunt.com/en/articles/484926-why-is-my-post-not-on-the-homepage",
+     "https://www.producthunt.com/p/introduce-yourself/nicolas-building-vino-nexus",
+     "https://www.scrolllaunch.com/blog/best-day-to-launch-on-product-hunt-2026"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Forums et Discord d'échecs : Chess.com interdit la publicité pour les sites concurrents ; Lichess la tolère dans les blogs, avec une portée réduite",
+    "detail": "Selon l'aide de Chess.com, faire du spam ou de la publicité pour des sites concurrents fait partie des comportements interdits, et ses conditions d'utilisation interdisent la publicité dans les forums. Les sanctions vont de l'avertissement à la fermeture du compte. Sur Lichess, les règles de bonne conduite des blogs autorisent un peu de publicité, mais Lichess se réserve le droit de réduire la visibilité des billets surtout promotionnels ; les messages de forum hors règles sont supprimés.\n\nDiscord francophones : Chess FR (environ 2 640 membres, se présente comme la plus grande communauté francophone), Apprendre les échecs (dit environ 80 000 utilisateurs depuis 2016, chiffre déclaré par le serveur), et le serveur de Julien Song (environ 22 000 membres).",
+    "application": "Sur Chess.com : aucun lien vers Spellmate, nulle part (forums, clubs). Sur Lichess : un billet de blog de fond, par exemple « Comment j'ai équilibré 8 pouvoirs aux échecs (et ceux que j'ai jetés) », avec un seul lien en fin de billet. Sur Discord : demander d'abord aux modérateurs le salon autorisé pour l'autopromotion, publier un seul message avec un GIF, et proposer une soirée de parties avec les membres. Exemple : « Salut, je suis le dev de Spellmate (échecs + cartes de pouvoir, gratuit, sans compte). Les modos m'ont autorisé à poster ici. Je cherche 10 joueurs pour une soirée test jeudi à 21 h : je joue contre vous en direct, et vos critiques m'intéressent. »",
+    "sources": [
+     "https://support.chess.com/article/474-what-are-the-sites-policies",
+     "https://www.chess.com/legal/community",
+     "https://lichess.org/page/blog-etiquette",
+     "https://lichess.org/page/community-guidelines",
+     "https://discord.com/servers/chess-fr-1334297206014083224",
+     "https://discord.com/servers/apprendre-les-echecs-discord-731498439489355776",
+     "https://discord.com/servers/juliensong-878715350252924958"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "FFE et clubs : environ 86 000 licences et une fédération qui veut relier jeu en ligne et clubs",
+    "detail": "Selon des documents de la FFE, il y avait 86 049 licences A et B au 10 avril 2026, dont 39 881 premières licences. Ce chiffre d'avril n'est pas strictement comparable à un bilan de fin de saison. D'après un autre bilan FFE (non consulté directement), les licences A sont passées de 35 265 à 42 321 sur la saison, soit environ +20 %. Selon L'ADN (2025), plus de la moitié des licenciés ont 12 ans ou moins. En 2023, la FFE a choisi la plateforme française Immortal Game pour ses compétitions en ligne : son président estimait alors qu'environ 5 millions de Français jouent au moins une partie en ligne par an sans connaître les clubs. Le premier championnat de France de blitz en ligne (2024) a réuni plus de 1 000 inscrits et a été commenté par Blitzstream.",
+    "application": "Les clubs sont le meilleur remède au problème du lancement : peu de joueurs connectés en même temps. Un club, c'est 10 à 40 personnes qui peuvent jouer ensemble le même soir, par lien d'invitation, sans compte.\n\nOffre « Soirée Spellmate » à envoyer à 30 clubs et à quelques comités départementaux : une fiche d'une page avec les 8 pouvoirs, un déroulé de tournoi interne par liens, et la promesse d'un retour personnel du fondateur.\n\nExemple de courriel : « Bonjour, je suis un développeur indépendant français. J'ai créé Spellmate, des échecs avec 3 cartes de pouvoir par joueur, visibles des deux camps. C'est gratuit, ça marche dans le navigateur du téléphone, sans compte. Ça plaît pour une soirée de club ou une animation jeunes, parce que les pouvoirs mettent à égalité débutants et confirmés. Je vous envoie une fiche d'une page et je peux animer la soirée à distance. »\n\nNe pas viser de partenariat officiel avec la FFE à court terme : elle a déjà un partenaire en ligne. Comme beaucoup de licenciés sont des enfants, prévoir un discours adapté aux parents et aux animateurs.",
+    "sources": [
+     "https://www.echecs.asso.fr/Actus/6797/Cat-Lic-AetB.pdf",
+     "https://echecs.asso.fr/%28swkxhr55odp5p4555z2ryo45%29/Actus/6797/EFFBRUTS.pdf",
+     "https://www.ladn.eu/nouveaux-usages/les-echecs-font-leur-grand-show-sur-les-reseaux/",
+     "https://www.journaldunet.com/web3/1524231-echecs-la-ffe-mise-sur-le-jeu-en-ligne-avec-immortal-game/",
+     "https://www.journaldugeek.com/2024/01/17/echecs-comment-participer-au-premier-championnat-de-france-en-ligne/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Presse : Korben parle déjà de petits sites d'échecs indépendants ; la presse régionale aime les inventeurs locaux",
+    "detail": "Korben.info a présenté e4e5.app (un jeu d'échecs minimaliste : 5 niveaux, sans pub, installable sur téléphone) et la plateforme Jocly. Les propositions commerciales passent par son formulaire de contact ou l'adresse indiquée dans korben.info/en/llms.txt, et le site refuse ce qui ne correspond pas à ses thèmes ou à son lectorat. Le Journal du Geek a couvert le championnat de France en ligne de la FFE (2024). Europe Échecs est un mensuel publié depuis 1959, dirigé par le GMI Bachar Kouatly. Selon Neozone, Le Progrès a parlé d'un échiquier inventé par des Français (médaille d'or au concours Lépine 2025) : la presse régionale suit les inventeurs locaux.",
+    "application": "Il faut un dossier de presse en ligne : une page « /presse » avec 3 GIFs, 4 captures, le logo, un texte de 150 mots et un paragraphe sur le fondateur.\n\nAngle pour la presse tech (Korben, Journal du Geek, Numerama…) : « un développeur seul recrée les échecs avec des sorts, dans le navigateur, sans compte ».\nAngle pour la presse d'échecs (Europe Échecs) : « les pouvoirs comme porte d'entrée pour les débutants et les clubs ».\nAngle pour la presse régionale du lieu du fondateur : « un [ville] invente les échecs à pouvoirs ».\n\nN'envoyer qu'après avoir des faits à raconter (un créateur qui a joué, un club qui a organisé une soirée, X parties jouées). Sans ces faits, le message n'a aucun angle.",
+    "sources": [
+     "https://korben.info/un-jeu-dechecs-minimaliste.html",
+     "https://korben.info/jocly-pour-les-amateurs-de-jeux-et-les-developpeurs.html",
+     "https://korben.info/contact/",
+     "https://korben.info/en/llms.txt",
+     "https://www.journaldugeek.com/2024/01/17/echecs-comment-participer-au-premier-championnat-de-france-en-ligne/",
+     "https://en.wikipedia.org/wiki/Europe_%C3%89checs",
+     "https://www.neozone.org/innovation/un-francais-a-invente-un-echiquier-dont-les-pions-sont-imperdables-et-impossible-a-voler/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "X, LinkedIn, Bluesky, Discord : où sont les Français (Médiamétrie 2025)",
+    "detail": "Médiamétrie 2025, rapporté par Siècle Digital :\n- X : 15,6 M de visiteurs uniques mensuels (−16 %) et 4,2 M par jour (−21 %) ;\n- LinkedIn : 4,0 M par jour ;\n- Discord : 3,1 M par jour (première entrée dans le top 10) ;\n- Threads : 1,2 M par jour ;\n- Bluesky : 95 000 par jour.\n\nSur LinkedIn, des sources d'éditeurs d'outils (intéressées, donc à prendre avec prudence) indiquent que les pages entreprise ne touchent qu'environ 1,6 % de leurs abonnés, et que les récits personnels des fondateurs suscitent davantage de commentaires. Aucune source officielle de LinkedIn n'a été trouvée.",
+    "application": "**LinkedIn** : publier sur le profil personnel du fondateur, pas sur une page Spellmate. Un post par semaine qui raconte la construction : décisions, erreurs, chiffres honnêtes. Il touche les parents, la tech, la presse et d'éventuels partenaires.\nExemple : « J'ai construit seul un site d'échecs où l'on joue avec des sorts. 3 choses que j'ai apprises en équilibrant 8 pouvoirs : 1) un pouvoir doit gêner aussi celui qui le lance… [GIF] Gratuit, sans compte : chess-powers.com. Dites-moi lequel vous banniriez. »\n**X** : republier les vidéos courtes et répondre avec un GIF pertinent aux comptes d'échecs français, sans spam.\n**Bluesky** : marginal en France, ne pas y passer de temps.\n**Discord** : déjà traité dans le constat sur les forums et Discord.",
+    "sources": [
+     "https://siecledigital.fr/2026/02/12/reseaux-sociaux-en-france-x-recule-reddit-explose/",
+     "https://www.agilitypr.com/pr-news/branding-reputation/the-company-page-is-dead-long-live-the-expert/",
+     "https://metricool.com/fr/algorithme-linkedin/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Partage d'un résultat à la Wordle : la grille d'émojis a déclenché la diffusion",
+    "detail": "Selon Wikipédia, qui cite le New York Times, Wordle est passé de 90 joueurs le 1er novembre 2021 à plus de 300 000 le 2 janvier 2022, puis à plus de 2 millions une semaine plus tard. La grille d'émojis a été inventée par un groupe d'amis en Nouvelle-Zélande, puis intégrée au jeu par son créateur. Wikipédia attribue le phénomène viral sur Twitter, fin décembre 2021, à l'ajout de ce partage. Chessle a déjà adapté le principe aux échecs : une position par jour et 6 essais.\n\nDans Spellmate aujourd'hui : la page Problèmes a un problème du jour avec une série de jours d'affilée, mais aucun bouton de partage (/home/user/ChessCardGame/src/client/pages/Puzzles.tsx). L'aperçu des liens partagés utilise une image fixe (/home/user/ChessCardGame/public/og.jpg).",
+    "application": "Ajouter un bouton « Partager mon résultat » sur le problème du jour, avec un texte qui ne dévoile pas la solution, par exemple :\n« Spellmate · Problème du jour n° 37\n🧊 Ère glaciaire · ✅ trouvé en 2 essais\nSérie : 🔥 5 jours\nchess-powers.com/problemes »\n\nUn émoji par pouvoir (🧊 glace, 💥 Déflagration, 🌊 Grande Marée, 🌑 Lune de sang, ⏳ Sablier, 🕊️ Trêve, 🕳️ Faille, 🧱 Mur) crée une identité visuelle propre. Ajouter aussi un aperçu de lien qui montre la position du problème, généré pour chaque problème.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wordle",
+     "https://www.npr.org/2022/01/14/1072980440/a-simple-word-game-is-the-newest-social-media-phenomenon",
+     "https://www.chess.com/blog/ryanchen100/combine-wordle-and-chess-you-get-chessle"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Défi d'un ami, revanche, extrait de partie, mode streamer : ce qu'apportent les jeux multijoueurs dans le navigateur",
+    "detail": "CrazyGames, un portail de jeux dans le navigateur, affirme que les jeux multijoueurs en ligne retiennent deux fois mieux les joueurs sur la durée. Ses règles demandent de pouvoir partager la salle de jeu et de continuer à jouer avec le même groupe en fin de partie. Crowd Control permet aux spectateurs de déclencher des effets dans le jeu du streamer ; plus de 70 000 créateurs l'avaient utilisé selon TechCrunch (mai 2023). Board Game Arena, plateforme française gratuite dans le navigateur, revendiquait plus de 4 millions de comptes et des joueurs parlant plus de 40 langues à ses 10 ans (août 2020), en partie grâce à des traducteurs bénévoles.\n\nDans Spellmate aujourd'hui : l'invitation par lien sans compte existe, avec le texte « Je vous défie aux échecs… avec des pouvoirs. » (/home/user/ChessCardGame/src/client/game/overlays.tsx). Il n'y a ni partage de fin de partie, ni extrait vidéo, ni mode streamer.",
+    "application": "Par ordre de rapport effort / effet :\n1. **Fin de partie** : une carte à partager (« J'ai maté l'Oracle niveau 3 avec Déflagration en 24 coups »), avec un aperçu de lien qui montre la position finale et les cartes jouées, et un bouton « Défie-moi » qui renvoie vers une partie avec les mêmes cartes.\n2. **Extrait vidéo** : un bouton « Enregistrer ce sort » qui capture 6 à 8 s de l'animation WebGL en vertical 9:16, avec l'adresse du site incrustée. Chaque joueur devient alors une source de contenu pour TikTok.\n3. **Mode « Chat contre streamer »** : les spectateurs votent la carte à lancer à chaque tour. C'est l'argument décisif pour les créateurs, sur le modèle de Crowd Control.\n4. **Parrainage purement cosmétique** : un échiquier ou un roi offert quand 3 amis invités terminent une partie (cohérent avec « zéro pay-to-win »).\n5. **Traduction** : une interface anglaise, plus tard d'autres langues, pour ouvrir Reddit en anglais, Hacker News et Product Hunt.",
+    "sources": [
+     "https://docs.crazygames.com/requirements/multiplayer/",
+     "https://techcrunch.com/2023/05/01/crowd-control-interactive-stream/",
+     "https://en.boardgamearena.com/news?id=455"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "À régler avant de faire venir du monde : mesure d'audience, mentions légales, paiements, joueurs connectés, chargement sur téléphone",
+    "detail": "- **Mesure d'audience** : la CNIL a publié le 4 juillet 2025 un outil d'auto-évaluation pour les outils de mesure exemptés de consentement. Matomo affirme pouvoir fonctionner sans consentement s'il est bien configuré. Selon une source secondaire, depuis le 1er janvier 2026 la CNIL ne tient plus de liste publique des outils exemptés : c'est à l'éditeur du site de prouver la conformité. Le site n'a aujourd'hui aucun outil de mesure.\n- **Mentions légales** : l'article 6 de la LCEN impose les mentions légales. CMS rapporte une condamnation à 6 000 € d'amende pour absence de mentions permettant d'identifier l'éditeur (TGI Paris, 2014). Les mentions en production sont encore des modèles.\n- **Paiements** : ils sont coupés en production (PAYMENTS_MODE=off), donc tout le trafic obtenu rapporte 0 €.\n- **Joueurs connectés** : avec très peu de joueurs, l'appariement en ligne retombe sur l'IA.\n- **Chargement** : le fondateur jugeait le site « très gourmand », surtout au chargement (/home/user/ChessCardGame/docs/RETOURS-FONDATEUR.md). Or le trafic venu de TikTok et de Reddit arrive surtout sur téléphone.",
+    "application": "Semaine 0, avant toute promotion :\n1. Installer Matomo en mode « exemption CNIL », avec des liens étiquetés par canal (paramètres UTM) pour chaque créateur, sous-forum ou post.\n2. Remplir les vraies mentions légales.\n3. Activer les paiements ou assumer que la phase 1 vise l'audience. Sinon, « rentabiliser » reste à zéro.\n4. Regrouper le trafic sur des créneaux annoncés (« soirée Spellmate jeudi 21 h », tournoi d'un club, live d'un créateur) pour que des humains se croisent vraiment.\n5. Dire honnêtement que l'Oracle (l'IA) prend le relais quand personne n'est connecté.\n6. Vérifier le premier chargement sur un vrai téléphone Android d'entrée de gamme.",
+    "sources": [
+     "https://www.cnil.fr/fr/cookies-solutions-pour-la-mesure-daudience",
+     "https://matomo.org/faq/how-do-i-configure-matomo-without-tracking-consent-for-french-visitors-cnil-exemption/",
+     "https://www.economie.gouv.fr/mentions-sur-votre-site-internet-les-obligations-respecter",
+     "https://cms.law/fr/fra/legal-updates/le-defaut-de-mentions-legales-peut-conduire-a-la-condamnation-penale-de-l-rsquo-editeur-du-site"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Les 50 € servent à pousser la meilleure vidéo organique, pas à lancer une campagne",
+    "detail": "L'aide officielle de TikTok Ads fixe des minimums de budget par groupe d'annonces (environ 20 $ par jour d'après les résultats de recherche ; la page n'a pas été lue en direct). Pour « Promouvoir » (booster une vidéo depuis l'application), seules des sources tierces donnent un minimum d'environ 3 à 5 $ par jour. Aucune source officielle pour la France n'a été trouvée : le montant est à vérifier dans l'application.",
+    "application": "Publier en organique pendant 7 à 10 jours, repérer la vidéo qui retient le mieux, puis consacrer une partie des 50 € à la booster depuis l'application, avec un lien étiqueté. On teste ainsi une accroche déjà validée au lieu de payer pour découvrir laquelle marche. Le reste de la stratégie payante relève d'un autre volet.",
+    "sources": [
+     "https://ads.tiktok.com/help/article/budget?lang=fr",
+     "https://topqlearn.com/how-much-does-tiktok-promote-cost"
+    ],
+    "confiance": "faible"
+   }
+  ],
+  "recommandations": [
+   "Semaine 0 (avant toute promotion) : installer Matomo en mode « exemption CNIL » avec des liens étiquetés par canal, remplir les vraies mentions légales, décider l'activation des paiements (sinon le trafic rapporte 0 €), vérifier le premier chargement sur un téléphone Android modeste, et publier une page /presse (GIFs, captures, logo, texte de 150 mots, paragraphe sur le fondateur).",
+   "Avant de démarcher qui que ce soit, ajouter trois mécaniques de partage : un bouton « Partager mon résultat » sur le problème du jour (texte à émojis qui ne dévoile pas la solution, série de jours), une carte de fin de partie avec aperçu de lien généré et bouton « Défie-moi », et un lien privé « Défi créateur » qui ouvre une partie sans compte.",
+   "Semaines 1 à 4 : une vidéo verticale par jour (15 à 25 s, effet visuel dès la première seconde, une idée par vidéo, texte en français, écran final « chess-powers.com · gratuit, sans compte »), publiée à l'identique sur TikTok, Shorts et Reels. Démarrer par la série « 1 pouvoir = 1 vidéo » × 8. Demander à l'agent Fable 3 ou 4 variantes courtes sur ce modèle plutôt qu'un seul film long.",
+   "Semaine 2 : envoyer l'offre « Soirée Spellmate » à 30 clubs FFE et à quelques comités départementaux (fiche d'une page, tournoi interne par liens d'invitation, animation à distance par le fondateur). C'est le meilleur moyen d'avoir de vrais humains connectés en même temps.",
+   "Semaine 2 : sur les Discord francophones (Chess FR, Apprendre les échecs), demander l'autorisation aux modérateurs, puis proposer une soirée test à heure fixe où le fondateur joue contre les membres.",
+   "Semaine 3 : contacter 10 à 15 créateurs moyens ou petits (par exemple Joachim Mouhamad, Marc Quenehen, Sylvain Ravot, Échecs et Raph, Dinochess, Yosha Iglesias, des streamers Twitch d'échecs) avec un message personnalisé, un format précis à proposer (« chat contre streamer », défi contre le fondateur, tournoi privé pour leur communauté) et un GIF. Un seul contact soigné pour Julien Song et Blitzstream, en sachant qu'ils sont liés à Chess.com.",
+   "Développer le mode « Chat contre streamer » (les spectateurs votent la carte) avant les relances aux créateurs : c'est l'argument qui transforme Spellmate en contenu pour eux.",
+   "Reddit : compte personnel du fondateur, 2 à 3 semaines de participation sincère, puis un post adapté par sous-forum (r/chessvariants : question d'équilibrage ; r/AnarchyChess : GIF de Déflagration sur une prise en passant ; un sous-forum français seulement si ses règles l'autorisent). Relire la barre latérale le jour même.",
+   "LinkedIn et X : un récit de fondateur par semaine sur le profil personnel (décisions d'équilibrage, chiffres honnêtes, GIF). Sur X, republier les vidéos courtes. Ne pas investir dans Bluesky.",
+   "Presse (semaine 4 ou plus, une fois des faits à raconter) : Korben et Journal du Geek (angle « un développeur seul »), Europe Échecs (angle clubs et débutants), presse régionale du lieu du fondateur (angle « inventeur local »).",
+   "Plus tard, une fois une interface anglaise en place : r/WebGames, r/playmygame, r/IndieGaming, Show HN (texte écrit par le fondateur, angle technique), puis Product Hunt avec le fondateur disponible toute la journée du lancement.",
+   "Les 50 € : après 7 à 10 jours d'organique, booster dans l'application la vidéo qui retient le mieux, avec un lien étiqueté, puis comparer au coût par partie jouée des canaux gratuits.",
+   "Indicateurs à suivre chaque semaine : parties terminées par canal, part de joueurs revenus à J+1 et J+7, partages du problème du jour, invitations envoyées puis acceptées, et, une fois les paiements actifs, ventes de cosmétiques par canal."
+  ],
+  "pieges": [
+   "Faire venir du trafic alors que les paiements sont coupés, sans outil de mesure et avec des mentions légales qui sont encore des modèles : on ne gagne rien, on ne sait pas d'où viennent les joueurs, et on s'expose juridiquement.",
+   "Promettre « des joueurs en ligne » alors que l'appariement retombe sur l'IA : la déception sera publique sur Reddit et Discord. Il vaut mieux des créneaux annoncés et l'honnêteté sur l'Oracle.",
+   "Poster des liens vers Spellmate sur les forums ou clubs Chess.com : la publicité pour des sites concurrents y est interdite, avec risque de sanction du compte. Sur Lichess, les messages promotionnels de forum sont supprimés.",
+   "Publier sur Reddit avec un compte neuf ou sans historique : r/chess interdit l'autopromotion à ces comptes, et un comportement de spam peut valoir un bannissement fantôme. Les règles des sous-forums ont été lues sur des miroirs ou des sources secondaires (reddit.com a refusé nos lectures automatiques) : elles sont à revérifier le jour même.",
+   "Demander à des amis de voter sur Hacker News ou acheter des votes sur Product Hunt : c'est interdit, avec risque de retrait ou de bannissement. HN interdit aussi le texte généré par une IA dans les posts : les exemples de messages de ce rapport sont à réécrire avec les mots du fondateur.",
+   "Brûler Show HN, Product Hunt ou les gros sous-forums anglophones avec un site uniquement en français : ces lancements sont souvent à usage unique. Un précédent proche, Monochess (une variante à cartes), a obtenu 3 points sur HN.",
+   "Offrir un cosmétique ou un avantage à un créateur sans qu'il affiche « collaboration commerciale » : c'est contraire à la loi n° 2023-451 du 9 juin 2023.",
+   "Tout miser sur Julien Song ou Blitzstream : ils sont liés à Chess.com (bot Julien Song ; Kevin Bordi responsable éditorial de Chess.com France depuis 2018). Il vaut mieux viser d'abord les créateurs moyens et petits.",
+   "Ignorer Spell Chess de Chess.com : les joueurs d'échecs feront la comparaison. Il faut une réponse prête qui explique la différence (8 pouvoirs qui touchent les deux camps, choix de cartes visibles, 3D, sans compte).",
+   "Confondre un pic viral et un public : HalfChess a été viral sur Reddit quelques jours, sans décoller ensuite. Sans boucles de retour (problème du jour, revanche, défi, Elo), le trafic d'un pic se perd.",
+   "Envoyer le trafic TikTok, presque entièrement sur téléphone, vers une page lourde à charger : le fondateur a lui-même jugé le site « très gourmand » au chargement. À vérifier sur un vrai téléphone avant le premier post.",
+   "Plus de la moitié des licenciés FFE ont 12 ans ou moins : la communication vers les clubs doit s'adresser aussi aux parents et aux animateurs. Les obligations propres aux mineurs (données, boutique) n'ont pas été étudiées ici et restent à vérifier.",
+   "Limites de cette recherche : les audiences des créateurs sont des estimations d'outils tiers (vidIQ, Streams Charts) au 8/12/2026. Plusieurs pages officielles (Chess.com, Lichess, Korben, sidebars Reddit) ont refusé la lecture directe et sont citées via les résultats de recherche. Le quota de recherches web a été épuisé avant de vérifier quelques cas (Gartic Phone, fonctions de partage de Lichess et de Chess.com, règles de r/france)."
+  ]
+ },
+ {
+  "angle": "revenus",
+  "constats": [
+   {
+    "titre": "Limites de cette recherche (à lire d'abord)",
+    "detail": "Le quota de recherche web (WebSearch), partagé par tous les agents du workflow, était déjà épuisé à ma première requête. J'ai donc travaillé uniquement avec WebFetch sur des pages officielles ou de référence dont je connaissais l'adresse. Plusieurs sites bloquent les robots (Cloudflare ou 403) : chess.com (prix des abonnements), lichess.org/costs (budget et dons), ko-fi.com (frais), patreon.com, Légifrance, economie.gouv.fr et EUR-Lex (page vide). Ce qui vient de ces sites n'est donc PAS vérifié : prix Gold/Platinum/Diamond de chess.com, budget annuel de Lichess, frais Ko-fi, RPM publicitaire en France, texte exact des articles du Code de la sécurité intérieure. Les chiffres juridiques et fiscaux viennent d'entreprendre.service-public.gouv.fr (pages vérifiées en 2026, sauf une), ce qui est solide.",
+    "application": "Avant de citer l'un des points marqués « non vérifié » dans une vidéo, une pub ou un document public, le contrôler à la main. Pour compléter (prix chess.com, RPM France, frais Ko-fi), il faudra une nouvelle session de recherche avec un quota WebSearch disponible.",
+    "sources": [
+     "https://lichess.org/costs (403, Cloudflare)",
+     "https://www.chess.com/membership (403, Cloudflare)",
+     "https://ko-fi.com/gold (403)"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Chess.com : du freemium (abonnement + pub pour les non-payants) qui ne marche qu'à une échelle énorme",
+    "detail": "Chess.com est un service freemium : des fonctions gratuites, d'autres réservées aux abonnés. La pub s'affiche aux visiteurs anonymes et aux comptes gratuits, jamais aux payants (encadré de Wikipedia EN). Échelle : environ 250 millions de membres vers le 27 février 2026, et 292,5 millions au 19 novembre 2026 ; environ 11 millions d'utilisateurs actifs par jour en avril 2023 ; plus de 650 salariés. Rachat de Play Magnus Group (chess24, Chessable) annoncé en août 2022 et conclu le 16 décembre 2022, pour environ 80 M$ (83 M$ selon Wikipedia FR). Le boom de l'hiver 2022-2023 est documenté : l'activité a doublé entre début décembre 2022 et fin janvier 2023, avec des serveurs saturés et l'appli n°1 de l'App Store iOS le 2 février 2023. Non vérifié : le prix des formules Gold, Platinum et Diamond, et le nombre d'abonnés payants (chess.com bloque les robots, Wikipedia ne donne rien).",
+    "application": "Ne pas copier l'abonnement et la pub de chess.com au lancement : ce modèle suppose des millions d'utilisateurs. À retenir : (1) un gratuit très généreux, et un payant qui retire une gêne ou ajoute du prestige ; (2) l'audience des échecs arrive par pics liés à la culture (séries, streamers, tournois de célébrités comme PogChamps, lancé en 2020). Spellmate doit avoir sa boutique OUVERTE et légale avant un pic, pas après.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chess.com",
+     "https://fr.wikipedia.org/wiki/Chess.com"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Lichess : les dons marchent pour une association sans pub, avec une audience mondiale",
+    "detail": "Lichess est géré par une association sans but lucratif. Il vit des dons de « patrons », remerciés par un badge visible, n'affiche aucune publicité, et toutes ses fonctions sont gratuites (Wikipedia EN). Audience : plus de 4,8 millions de parties par jour, selon un chiffre cité par Wikipedia FR (source Konbini du 2 décembre 2022), et la 299e place mondiale SimilarWeb en août 2026. Le budget annuel et le montant des dons, publiés sur lichess.org/costs, n'ont pas pu être lus (page bloquée) : non vérifiés.",
+    "application": "Spellmate n'a ni le statut associatif, ni l'audience, ni la promesse « tout gratuit pour toujours » de Lichess. Un bouton « Faire un don » rapporterait très peu et pose des problèmes (voir le constat sur les dons et Stripe). En revanche, le ressort du badge visible marche : le reprendre en vendant un vrai produit numérique, un « Pack Soutien » ou « Fondateur » avec un badge exclusif affiché en partie, à côté du nom.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lichess",
+     "https://fr.wikipedia.org/wiki/Lichess"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Taux de payeurs dans les jeux gratuits : de 0,5 % à 6 %, souvent autour de 1,5 % (données anciennes, surtout mobiles)",
+    "detail": "Flurry (juillet 2011) : la part de joueurs qui dépensent dans un jeu gratuit va de 0,5 % à 6 % selon la qualité et les mécaniques du jeu. SWRV (rapport cité par le Washington Post, vers 2015) : seuls 1,5 % des joueurs paient. Le revenu est très concentré : environ la moitié vient d'environ 10 % des joueurs (SWRV), et Recode titrait en février 2014 que la moitié de l'argent des jeux mobiles venait de 0,15 % des joueurs. Ces chiffres datent de 2011 à 2015 et portent sur le mobile ; je n'ai trouvé aucune donnée récente et vérifiable sur les jeux web.",
+    "application": "Hypothèse de travail pour Spellmate : 0,5 à 1,5 % de payeurs parmi les joueurs actifs. Garder une offre « haut de gamme » pour les rares gros payeurs (le Trésor du Bazar à 24,99 € existe déjà), et une offre d'entrée simple. À remplacer par les vrais chiffres dès qu'on mesure.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Free-to-play"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Freemium par abonnement très optimisé (Duolingo) : environ 8 % de payants, et c'est aussi un concurrent sur les échecs",
+    "detail": "Duolingo : 130 millions d'utilisateurs actifs mensuels (T1 2025), 10,9 millions d'abonnés payants (juin 2025), 1,04 Md$ de chiffre d'affaires en 2025. Le rapport d'environ 8 % est mon calcul, sur deux dates différentes. Wikipedia indique aussi que la fonction Échecs de Duolingo comptait environ 7 millions d'utilisateurs actifs par jour début 2026.",
+    "application": "Environ 8 % est un plafond atteint par une entreprise cotée après des années d'optimisation. Ne pas le prendre comme objectif. Surtout, « jouer aux échecs gratuitement sur mobile » est déjà tenu par chess.com et Duolingo : Spellmate doit se vendre et se monétiser sur ce qu'il est seul à offrir (les Pouvoirs et leurs effets 3D), pas sur les échecs gratuits.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Duolingo"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Cosmétique seul et offres « supporter » : un modèle éprouvé quand la communauté aime le jeu",
+    "detail": "Path of Exile, gratuit et financé par des microtransactions « éthiques » surtout cosmétiques, avait reçu 2,2 M$ de contributions de joueurs pendant sa bêta fermée (au 21 janvier 2013). Wikipedia cite aussi Dota 2 et Fortnite parmi les jeux qui ne vendent que du cosmétique, pour que payants et non-payants restent à égalité.",
+    "application": "Le modèle de Spellmate (skins seulement, « zéro pay-to-win ») est le bon. Ce qui manque : une offre de LANCEMENT limitée dans le temps, qui récompense les premiers soutiens (badge « Fondateur » jamais revendu, nom dans une page de remerciements). C'est la monétisation la plus adaptée à un jeu qui a peu de joueurs mais des fans.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Path_of_Exile",
+     "https://en.wikipedia.org/wiki/Free-to-play"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Passe de saison (battle pass) : très efficace, mais seulement avec du contenu régulier et beaucoup de joueurs",
+    "detail": "Origine : le Compendium de Dota 2 (2013), dont 25 % des recettes allaient à la dotation du tournoi, puis le Battle Pass de Fortnite (2018). L'analyste Michael Pachter estimait à plus de 5 millions les passes vendus, soit plus de 50 M$, le premier jour de la saison 3 de Fortnite (février 2018) : c'est une estimation, pas un chiffre officiel. Un passe comprend une piste gratuite et une piste payante, aux récompenses surtout cosmétiques.",
+    "application": "Pas maintenant. Un passe exige une nouvelle saison de cosmétiques toutes les quelques semaines, et assez de joueurs pour qu'avancer dans une piste ait du sens. C'est trop lourd pour un fondateur seul en phase de lancement. À envisager à l'étape 3 (voir les recommandations), avec une vraie piste gratuite.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Battle_pass"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Frais de paiement : la partie fixe de Stripe mange les petits prix",
+    "detail": "Stripe en France : 1,5 % + 0,25 € pour une carte standard de l'EEE, 2,8 % + 0,25 € pour une carte premium de l'EEE, 2,5 % + 0,25 € pour une carte britannique et 3,15 % + 0,25 € pour une carte internationale (plus 2 % en cas de conversion de devise). Sur la grille de Spellmate (carte EEE standard) : 1,99 € coûte 0,28 € de frais (14 %), 4,99 € coûte 0,32 € (6,5 %), 9,99 € coûte 0,40 € (4 %) et 24,99 € coûte 0,62 € (2,5 %). Les « marchands officiels » (merchant of record) qui gèrent la TVA à ta place coûtent plus cher : Paddle prend 5 % + 0,50 $ par transaction, soit plus de 25 % sur un objet à 1,99 €. Lemon Squeezy (5 % + 0,50 $) n'accepte plus de nouvelles inscriptions et fermera le 31 mars 2027.",
+    "application": "Garder Stripe en direct : il est déjà intégré au code (PAYMENTS_MODE, webhook, e-mail de confirmation). Mettre en avant les collections (5,99 à 9,99 €) et les packs (12,99 et 24,99 €) plutôt que les objets à 1,99 €, et pousser le panier (déjà présent) pour regrouper les achats. N'envisager Paddle qu'au-delà de 10 000 € par an de ventes à des particuliers d'autres pays de l'UE, et jamais Lemon Squeezy.",
+    "sources": [
+     "https://stripe.com/fr/pricing",
+     "https://www.paddle.com/pricing",
+     "https://www.lemonsqueezy.com/pricing",
+     "/home/user/ChessCardGame/src/shared/catalog.ts"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Dons (Ko-fi, Patreon) : moins bons qu'un « Pack Soutien » vendu par Stripe",
+    "detail": "Patreon a annoncé en juin 2025 qu'il prendrait 10 % des revenus des nouveaux créateurs (Wikipedia, citant TechCrunch du 16 juin 2025), en plus des frais de paiement. Les frais de Ko-fi n'ont pas pu être vérifiés (site bloqué). Côté Stripe, les collectes de fonds sont soumises à conditions et visent les associations et organismes caritatifs. Stripe interdit le « traitement de paiements sans vente de biens ou de services authentiques ni acceptation de dons ».",
+    "application": "Ne pas ouvrir de page de dons au nom d'une micro-entreprise. Vendre plutôt un produit numérique « Soutenir Spellmate » (badge Soutien ou Fondateur, plus une collection) par la boutique Stripe existante : environ 1,5 % + 0,25 € de frais au lieu de 10 % et plus, un vrai contenu livré, un achat clair pour l'URSSAF. Les sommes encaissées entrent de toute façon dans le chiffre d'affaires (à confirmer avec l'URSSAF ou un comptable).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Patreon",
+     "https://stripe.com/fr/legal/restricted-businesses"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Publicité display sur le site : peu de revenus, un bandeau obligatoire, contraire à l'accueil jouable",
+    "detail": "AdSense reverse 80 % des revenus des annonces aux éditeurs de contenu (environ 68 % quand l'annonceur achète par Google Ads). Le paiement n'intervient qu'à partir de 70 € de gains. Depuis le 16 janvier 2024, Google exige dans l'EEE et au Royaume-Uni une plateforme de consentement (CMP) certifiée et intégrée au TCF pour diffuser des annonces personnalisées ; sans elle, seules des annonces limitées ou non personnalisées sont possibles. Pour les jeux HTML5, Google propose l'Ad Placement API (interstitiels et vidéos récompensées). Je n'ai trouvé aucun RPM (revenu pour 1 000 pages vues) public et fiable pour la France : non vérifié.",
+    "application": "Pas de pub display sur chess-powers.com tant que l'audience est faible. Il faudrait un bandeau de consentement, ce qui casse la promesse « on joue dès le premier toucher » et « pas de bandeau ». Les revenus seraient de quelques euros, sous le seuil de 70 €. Seule piste éventuelle, plus tard : une vidéo récompensée facultative (par exemple pour essayer un skin premium une partie), jamais d'interstitiel au milieu d'une partie.",
+    "sources": [
+     "https://support.google.com/adsense/answer/180195?hl=fr",
+     "https://support.google.com/adsense/answer/1709871?hl=fr",
+     "https://support.google.com/adsense/answer/13554116?hl=fr",
+     "https://developers.google.com/ad-placement"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Portails de jeux web (CrazyGames, Poki) : des joueurs ET un partage des revenus publicitaires, au prix d'une version anglaise et de leur SDK",
+    "detail": "CrazyGames : intégration de son SDK obligatoire, seules ses publicités sont autorisées. Un « Basic Launch » de 7 à 21 jours, sans monétisation, s'arrête après au moins 7 jours et 500 parties ; vient ensuite le « Full Launch » avec partage des revenus. Les jeux multijoueurs peuvent passer directement au Full Launch. Achats intégrés via Xsolla, sur invitation seulement, réservés aux joueurs connectés. Paiement à partir de 100 € de gains. Publier ailleurs ne retire pas l'éligibilité au partage. Le pourcentage reversé n'est pas publié dans la documentation lue. Poki revendique 100 millions de joueurs par mois. Ses conditions de partage ne figurent pas sur sa page développeurs.",
+    "application": "C'est la piste la plus sérieuse pour résoudre en même temps le manque d'adversaires (l'appariement retombe sur l'IA) et la monétisation publicitaire, sans pub sur ton propre site. Mais le site est 100 % en français, et ces portails sont mondiaux : il faut d'abord une version anglaise et l'intégration du SDK, et clarifier avec CrazyGames si la boutique Stripe peut coexister avec Xsolla. Étape 2 ou 3, pas avant que les ventes directes soient ouvertes et mesurées.",
+    "sources": [
+     "https://docs.crazygames.com/",
+     "https://docs.crazygames.com/faq/",
+     "https://docs.crazygames.com/requirements/ads/",
+     "https://docs.crazygames.com/requirements/multiplayer/",
+     "https://docs.crazygames.com/sdk/in-game-purchases/",
+     "https://docs.crazygames.com/payouts/",
+     "https://developers.poki.com/"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Statut, cotisations et TVA en 2026 : la micro-entreprise en franchise de TVA suffit largement",
+    "detail": "Plafonds de la micro-entreprise pour 2026 : 203 100 € de chiffre d'affaires pour la vente de marchandises, 83 600 € pour les prestations de services BIC et pour les activités libérales BNC (page vérifiée le 21 février 2026). Cotisations sociales : 12,3 % pour la vente de marchandises (13,3 % avec versement libératoire de l'impôt), 21,2 % pour les services BIC (22,9 %), 25,6 % pour le libéral non réglementé (27,8 %) (page vérifiée le 1er janvier 2026). Franchise en base de TVA en 2026 : 37 500 € de seuil de base et 41 250 € de seuil majoré pour les services, 85 000 € et 93 500 € pour les ventes. Le projet de seuil unique à 25 000 € a été abandonné. Si l'on dépasse le seuil majoré, la TVA est due dès le premier jour du dépassement. Les factures portent la mention « TVA non applicable - article 293 B du CGI », et la TVA payée sur les achats n'est pas récupérable. Pour les services électroniques vendus à des particuliers d'autres pays de l'UE, ce sont les règles du pays du vendeur qui s'appliquent sous le seuil de 10 000 € par an ; au-delà, c'est la TVA du pays du client, via le guichet unique (OSS).",
+    "application": "S'immatriculer en micro-entreprise, en entrepreneur individuel. La vente de skins numériques relève très probablement des « prestations de services BIC » (21,2 %), à confirmer au moment de la déclaration. Rester en franchise de TVA : le seuil de 37 500 € représente environ 3 125 € de chiffre d'affaires par mois, très loin pour l'instant. Après Stripe et 22,9 % de cotisations et d'impôt, un achat de 8 € rapporte net environ 5,80 € (72 %).",
+    "sources": [
+     "https://entreprendre.service-public.gouv.fr/vosdroits/F32353",
+     "https://entreprendre.service-public.gouv.fr/vosdroits/F36232",
+     "https://entreprendre.service-public.gouv.fr/vosdroits/F21746",
+     "https://europa.eu/youreurope/business/taxation/vat/cross-border-vat/index_fr.htm"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Obligations avant de vendre en ligne : le site n'est pas encore conforme",
+    "detail": "Mentions légales d'un entrepreneur individuel : nom et prénom suivis de « EI », adresse, e-mail, téléphone, numéro d'immatriculation au RNE, numéro de TVA s'il existe, hébergeur (nom, adresse, téléphone), directeur de la publication. Leur absence est punie de 75 000 € pour un entrepreneur individuel (et d'un an d'emprisonnement selon la page e-commerce). Les CGV sont obligatoires pour vendre à des particuliers (amende de 3 000 € pour un entrepreneur individuel selon F23455, 15 000 € selon F37351 : les deux pages divergent). Il faut un « double clic » (récapitulatif, possibilité de modifier, confirmation) et un bouton de validation « Commande avec obligation de paiement » ou une formule équivalente sans ambiguïté. Le droit de rétractation dure 14 jours. Une fonctionnalité de rétractation en ligne, gratuite, avec une mention du type « renoncer au contrat ici » et un accusé de réception sur support durable, est désormais exigée (art. L221-21 et D221-5, page vérifiée le 19 juin 2026). La résiliation en ligne des abonnements est obligatoire depuis le 1er juin 2023. Le médiateur de la consommation est obligatoire et payé par le professionnel ; son nom, son adresse et son site doivent figurer sur le site et dans les CGV ; à défaut, amende de 3 000 € pour un entrepreneur individuel. État du code : les mentions légales LEGAL_* sont encore des modèles (« [Raison sociale] », « [SIREN] »…), et les CGV contiennent « [nom et coordonnées du médiateur choisi…] ». Sont déjà en place : la case de renonciation à la rétractation (L221-28), jamais cochée d'office, et l'e-mail de confirmation d'achat.",
+    "application": "Liste à cocher AVANT de passer PAYMENTS_MODE à « stripe » : remplir LEGAL_COMPANY (« Prénom Nom EI »), LEGAL_ADDRESS (une domiciliation si tu ne veux pas publier ton adresse personnelle), LEGAL_SIREN (numéro RNE ou SIREN), LEGAL_VAT (« TVA non applicable, art. 293 B du CGI »), LEGAL_HOST (Hetzner, avec adresse et téléphone), LEGAL_DIRECTOR et un numéro de téléphone. Adhérer à un médiateur référencé et l'inscrire dans les CGV. Ajouter un lien « Se rétracter / renoncer au contrat ici » dans le compte. Vérifier que le bouton « Payer X € » est jugé assez clair (il l'est très probablement, mais « Commander et payer X € » ne laisse aucun doute).",
+    "sources": [
+     "https://entreprendre.service-public.gouv.fr/vosdroits/F37351",
+     "https://entreprendre.service-public.gouv.fr/vosdroits/F23455",
+     "https://entreprendre.service-public.gouv.fr/vosdroits/F33338",
+     "/home/user/ChessCardGame/src/server/config.ts",
+     "/home/user/ChessCardGame/src/client/pages/Legal.tsx",
+     "/home/user/ChessCardGame/src/client/pages/shop/CheckoutModal.tsx",
+     "/home/user/ChessCardGame/src/server/shop.ts"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Prix barrés et promotions : les « -46 % » sont permis, les fausses promotions sont un délit",
+    "detail": "Toute annonce de réduction doit indiquer la réduction et le prix de référence, c'est-à-dire le prix pratiqué pendant au moins 30 jours avant la réduction. Une promotion reconduite au point de devenir permanente peut être une pratique commerciale trompeuse, punie de 2 ans d'emprisonnement et 300 000 € d'amende pour un entrepreneur individuel. Un manquement aux règles d'information sur les prix coûte 3 000 € pour un entrepreneur individuel. La page date du 2 juillet 2024, plus ancienne que les autres.",
+    "application": "Les badges « -46 % » de Spellmate comparent un pack à la somme des prix unitaires vendus en même temps. C'est une présentation de lot, défendable car ces prix sont réellement pratiqués. En revanche, ne jamais lancer de « -50 % ce week-end » sans prix de référence tenu 30 jours, ni de « promo de lancement » permanente. Préférer des nouveautés limitées dans le temps (Pack Fondateur jusqu'à une date fixe) aux remises.",
+    "sources": [
+     "https://entreprendre.service-public.gouv.fr/vosdroits/F34344"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Tournois payants avec gains et « packs mystère » : interdits ou à très haut risque en France, et refusés par Stripe",
+    "detail": "Une loterie, en droit français, est une opération offerte au public qui fait naître l'espérance d'un gain dû, même partiellement, au hasard, en échange d'un sacrifice financier. Depuis la loi n° 2014-344 du 17 mars 2014, l'interdiction couvre aussi les jeux qui reposent sur le savoir-faire du joueur (art. L322-2 et L322-2-1 du Code de la sécurité intérieure, selon Wikipedia FR, qui manque de sources ; Légifrance n'a pas pu être lu). Le régime JONUM (loi SREN du 21 mai 2024, art. 40-41, décret n° 2026-60 du 4 février 2026, en vigueur le 7 février 2026) est réservé aux personnes morales. Il impose des joueurs majeurs et une déclaration préalable à l'ANJ, et vise des objets numériques monnayables obtenus par le hasard : sans rapport avec Spellmate. Stripe interdit en outre « le paiement d'un droit d'entrée ou d'inscription promettant au participant de gagner un prix de valeur » et les « jeux d'adresse, dont les tournois et compétitions de jeux vidéo », quand ils offrent un gain.",
+    "application": "Organiser des tournois GRATUITS, avec en récompense des cosmétiques ou un titre non monnayables (« Champion de la Lune de sang, décembre 2026 »). Aucun droit d'inscription contre un gain de valeur. Aucun pack de skins au contenu tiré au hasard. Les compétitions à droit d'entrée encadrées par la loi de 2016 exigent un avis juridique : à écarter.",
+    "sources": [
+     "https://fr.wikipedia.org/wiki/Jeu_d%27argent",
+     "https://anj.fr/jeux-objets-numeriques-monetisables-jonum",
+     "https://stripe.com/fr/legal/restricted-businesses"
+    ],
+    "confiance": "moyenne"
+   },
+   {
+    "titre": "Mesurer sans bandeau, c'est possible, et c'est indispensable pour juger le test à 50 €",
+    "detail": "La CNIL (page du 4 juillet 2025) exempte de consentement les traceurs de mesure d'audience à plusieurs conditions : finalité limitée à la mesure pour le seul compte de l'éditeur, statistiques anonymes uniquement, aucun recoupement avec d'autres traitements, aucun suivi d'une personne d'un site à l'autre. Elle recommande des traceurs d'une durée de vie d'environ 13 mois et une conservation des données de 25 mois au plus. Elle ne cite aucun outil et propose une grille d'auto-évaluation.",
+    "application": "Avant de dépenser les 50 €, compter côté serveur, sans cookie de suivi, les arrivées par source (paramètre utm_source de chaque pub) et les étapes clés : première partie jouée, partie terminée, compte créé, achat. Enregistrer la source dans les métadonnées de l'achat Stripe. Sinon, impossible de savoir quelle pub ou quelle vidéo a rapporté quoi. Le mentionner dans la politique de confidentialité.",
+    "sources": [
+     "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience"
+    ],
+    "confiance": "forte"
+   },
+   {
+    "titre": "Ce qui a vraiment fait décoller un jeu web gratuit : le rendez-vous quotidien et un résultat partageable (Wordle)",
+    "detail": "Wordle est passé de 90 joueurs le 1er novembre 2021 à plus de 300 000 le 2 janvier 2022, puis à plus de 2 millions environ une semaine plus tard. Ses leviers : une grille de résultat en emoji, partageable sans rien révéler, et une seule énigme par jour. Le New York Times l'a racheté le 31 janvier 2022 pour une somme « dans le bas des sept chiffres ».",
+    "application": "Spellmate a déjà un « problème du jour ». Y ajouter une grille de résultat partageable sans spoiler (par exemple « Spellmate #37 : mat en 3, Pouvoir utilisé : Lune de sang, 2 essais ») et un lien direct. C'est l'acquisition gratuite qui rendra la monétisation possible. Sans joueurs, la meilleure boutique ne rapporte rien.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Wordle"
+    ],
+    "confiance": "forte"
+   }
+  ],
+  "recommandations": [
+   "CADRAGE HONNÊTE (à dire au fondateur) : aujourd'hui, avec très peu de joueurs, « rentabiliser » ne veut pas dire gagner sa vie, mais ouvrir légalement la caisse, faire ses 10 premiers clients et mesurer. Formule : revenu mensuel brut ≈ joueurs actifs du mois × taux de payeurs × panier moyen. Avec mes hypothèses (taux de 0,5 à 1,5 % d'après Flurry 2011 et SWRV 2015, panier de 8 € pris dans la grille actuelle), on obtient : 500 joueurs actifs par mois → 20 à 60 € ; 2 000 → 80 à 240 € ; 10 000 → 400 à 1 200 € ; 50 000 → 2 000 à 6 000 €. Le net fait environ 72 % du brut, après Stripe et 22,9 % de cotisations et d'impôt (micro BIC services avec versement libératoire). Ce sont des HYPOTHÈSES, à remplacer par les vrais chiffres après un mois de boutique ouverte.",
+   "LE TEST À 50 € EST UN TEST D'APPRENTISSAGE, PAS D'INVESTISSEMENT : avec 1,5 % de payeurs et 5,80 € net par acheteur, un joueur acquis vaut environ 0,09 € (0,03 € avec 0,5 % de payeurs). Pour être remboursés par les premiers achats, les 50 € devraient donc amener environ 575 joueurs (ou environ 1 700 à 0,5 %). L'objectif du test : savoir quel format ou quel Pouvoir montré (Déflagration, Grande Marée…) fait JOUER une partie, et à quel coût par partie jouée. Pas de test sans le comptage par source décrit dans les constats.",
+   "ÉTAPE 0, à faire avant toute vente (1 à 2 semaines, coût faible) : (a) immatriculer une micro-entreprise en entrepreneur individuel, avec l'activité « édition et vente de contenus numériques de jeu en ligne », probablement en prestations de services BIC (21,2 % ; 22,9 % avec versement libératoire), à confirmer ; (b) rester en franchise de TVA (seuil de 37 500 € pour les services) ; (c) remplir toutes les variables LEGAL_* en production, avec la mention « EI », une domiciliation si besoin, le numéro RNE ou SIREN, « TVA non applicable, art. 293 B du CGI », et l'hébergeur Hetzner avec son adresse et son téléphone ; (d) adhérer à un médiateur de la consommation référencé et remplacer le texte provisoire des CGV ; (e) ajouter un lien « Se rétracter / renoncer au contrat ici » (art. L221-21) ; (f) activer et faire vérifier le compte Stripe, régler STRIPE_SECRET_KEY et STRIPE_WEBHOOK_SECRET, puis PAYMENTS_MODE=stripe ; (g) faire un vrai achat de 1,99 € puis le rembourser pour tester toute la chaîne (paiement, webhook, livraison, e-mail).",
+   "ÉTAPE 1, dès l'ouverture, quel que soit le nombre de joueurs (le code de la boutique existe déjà, donc le coût est quasi nul) : lancer une OFFRE FONDATEUR limitée à une date annoncée et fixe (par exemple jusqu'au 31 mars 2027). Le plus simple : un badge « Fondateur » exclusif, jamais revendu ensuite et visible en partie près du nom, offert avec tout achat d'au moins 9,99 € (une collection légendaire, le Grimoire à 12,99 € ou le Trésor à 24,99 €). Cela pousse le panier au-dessus de la zone où les frais fixes de Stripe pèsent lourd, sans fausse promotion. Ajouter une page « Remerciements » aux fondateurs (avec leur accord). Présenter le tout comme « Soutenir Spellmate » plutôt qu'ouvrir des dons Ko-fi ou Patreon.",
+   "ÉTAPE 1 aussi : mettre en place le comptage côté serveur, sans bandeau et dans le cadre de l'exemption CNIL : arrivées par utm_source, première partie, partie finie, compte, achat, avec la source dans les métadonnées Stripe. Objectif chiffré : 10 premiers acheteurs, et connaître le taux de payeurs et le panier réels.",
+   "ÉTAPE 2, de 500 à environ 5 000 joueurs actifs par mois : (a) une nouvelle collection cosmétique liée à un Pouvoir tous les 1 à 2 mois (« Collection Ère glaciaire »), présentée comme une nouveauté et non comme une promotion ; (b) des tournois hebdomadaires GRATUITS avec un titre ou un cosmétique à gagner ; (c) des codes créateurs pour streamers et youtubeurs échecs francophones (code promo Stripe, plus une part des ventes, à verser sur facture). Les créateurs doivent signaler le partenariat : règles françaises sur l'influence commerciale, à vérifier avant de lancer. (d) La grille de résultat partageable du problème du jour.",
+   "ÉTAPE 3, au-delà d'environ 5 000 à 10 000 joueurs actifs par mois (c'est mon jugement : c'est vers 10 000 que les hypothèses dépassent environ 1 000 € par mois) : (a) un passe de saison cosmétique avec une vraie piste gratuite ; (b) éventuellement un abonnement « Club Spellmate » à petit prix (badge, cosmétique mensuel, statistiques avancées, jamais d'avantage en partie), avec résiliation en ligne obligatoire ; (c) une version anglaise et une publication sur CrazyGames ou Poki, pour les adversaires humains et le partage des revenus publicitaires, après avoir clarifié avec CrazyGames que la boutique Stripe peut coexister avec Xsolla.",
+   "À NE PAS FAIRE, ni maintenant ni plus tard : vendre des cartes ou Pouvoirs, ou tout avantage en partie (cela détruit l'argument « zéro pay-to-win », le seul qui distingue la boutique) ; des tournois à droit d'entrée avec gains (loterie prohibée, refus de Stripe) ; des packs au contenu aléatoire ; de la pub display sur chess-powers.com tant que l'audience est faible (bandeau de consentement obligatoire, revenus sous le seuil de paiement AdSense de 70 €).",
+   "PRIX : garder la grille actuelle (objets de 1,99 à 4,99 €, collections de 5,99 à 9,99 €, Grimoire à 12,99 €, Trésor à 24,99 €), qui correspond aux usages du cosmétique. Mettre en avant les collections et les packs dans la vitrine et le parcours d'achat, car 0,25 € de frais fixes Stripe font 14 % d'un objet à 1,99 € contre 2,5 % du Trésor. Ne pas baisser les prix pour « lancer » : la règle du code (« un prix ne monte jamais ») rendrait la baisse définitive.",
+   "Coûts fixes à chiffrer avec le fondateur (je n'ai pas les montants) : serveur Hetzner, domaine, adhésion au médiateur, domiciliation éventuelle, comptable éventuel. Seuil de rentabilité du projet = ces coûts ÷ 5,80 € net par achat moyen de 8 €. Le calcul indique combien d'acheteurs par mois il faut pour couvrir les frais, première vraie cible de « rentabilité »."
+  ],
+  "pieges": [
+   "Le site de production affiche une boutique alors que les mentions légales sont encore des modèles (« [Raison sociale] », « [SIREN] ») : c'est déjà un risque (75 000 € pour un entrepreneur individuel selon service-public). Le corriger avant toute pub, la vidéo amènera du monde sur ces pages.",
+   "Le texte provisoire du médiateur dans les CGV (« [nom et coordonnées du médiateur choisi…] ») : vendre sans médiateur désigné coûte 3 000 € d'amende pour un entrepreneur individuel.",
+   "Le pack « Grimoire des sorts » promet « et les prochains offerts » (future: ['skin']) : chaque futur skin de sorts devra être livré gratuitement à tous ses acheteurs. Ne pas l'oublier en créant des sorts de saison, ou bien retirer ce pack de la vente avant d'en ajouter (règle « retired » du catalogue).",
+   "Prix TTC fixes qui « ne montent jamais » plus perte de la franchise de TVA (au-delà de 41 250 € de services dans l'année, TVA dès le jour du dépassement) : la TVA à 20 % serait prise sur la marge, soit environ 1/6 du prix. C'est lointain, mais à anticiper.",
+   "Lemon Squeezy : n'accepte plus de nouvelles inscriptions et ferme le 31 mars 2027. Paddle prend 5 % + 0,50 $, soit plus de 25 % d'un objet à 1,99 €. Ne pas quitter Stripe pour la TVA tant qu'on reste sous 10 000 € par an de ventes à des particuliers d'autres pays de l'UE.",
+   "Les dons Ko-fi ou Patreon pour une micro-entreprise : commission plus élevée (Patreon 10 % pour les nouveaux créateurs depuis 2025), aucune contrepartie claire, et Stripe ne traite les dons que sous conditions (associations). Mieux vaut un « Pack Soutien » avec un vrai contenu.",
+   "Les fausses promotions (« -50 % » permanent, « offre de lancement » sans fin) : pratique commerciale trompeuse, jusqu'à 2 ans d'emprisonnement et 300 000 € pour un entrepreneur individuel. L'offre Fondateur doit avoir une date de fin réelle et la respecter.",
+   "Tournois payants avec dotation, ou packs mystère payants : qualification de loterie prohibée (y compris pour les jeux d'adresse depuis 2014), refus de Stripe. Le régime JONUM de 2026 ne s'applique pas (réservé aux sociétés, aux majeurs, sur déclaration à l'ANJ).",
+   "Ajouter AdSense « pour voir » : il faut une plateforme de consentement certifiée TCF pour les annonces personnalisées dans l'EEE, donc un bandeau sur un accueil qui est une partie jouable, pour quelques euros sous le seuil de paiement de 70 €.",
+   "Lancer les 50 € de pub sans comptage par source : le résultat sera illisible. Lancer une pub ou une vidéo quand l'appariement en ligne retombe sur l'IA faute de joueurs : le promettre (« affronte des joueurs du monde entier ») serait trompeur. Vendre l'Oracle et les Pouvoirs, pas la foule.",
+   "Se positionner sur « les échecs gratuits » : le terrain est tenu par chess.com (292,5 millions de membres en novembre 2026) et Duolingo Échecs (environ 7 millions d'utilisateurs actifs par jour début 2026, selon Wikipedia). Spellmate ne gagne que sur les Pouvoirs et le spectacle.",
+   "Chiffres NON vérifiés dans cette recherche (sites bloqués, quota de recherche épuisé) : prix des abonnements chess.com, budget et dons de Lichess, frais Ko-fi, RPM publicitaire en France, pourcentage reversé par CrazyGames et Poki, texte exact des articles L322-2 et L322-2-1 du Code de la sécurité intérieure. Ne pas les citer publiquement sans contrôle. Le classement fiscal exact des ventes de skins (services BIC ou ventes) est aussi à confirmer avec l'URSSAF ou un comptable. Rien de tout cela n'a été validé par un juriste."
+  ]
+ }
+]

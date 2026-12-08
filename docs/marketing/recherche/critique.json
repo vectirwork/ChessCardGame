@@ -1,0 +1,131 @@
+{
+ "verdict": "Verdict : la stratégie est honnête et bien sourcée sur le fond. Elle a raison de dire que la publicité ne sera pas rentable, de préférer Promote à Ads Manager, de miser sur de vraies captures et de refuser pixels et UTM. Mais elle ne marchera pas telle qu'écrite, pour six raisons principales.\n(1) Les briefs ne disent pas qui filme le jeu. Fable risque de fabriquer des images, c'est-à-dire exactement le faux gameplay que la stratégie interdit.\n(2) Le calendrier tombe sur Noël et le Nouvel An : la semaine de référence, la fenêtre de pub 1, les e-mails aux clubs et les contacts créateurs.\n(3) Le test de 50 € est découpé en 2 vidéos × 2 plateformes × 2 fenêtres. Aucune conclusion n'est possible avec 5 à 100 parties commencées.\n(4) La TVA sur l'achat de pub fait dépasser les 50 €.\n(5) La boutique reste fermée pendant toute la fenêtre où une vidéo peut décoller, ce qui va contre la demande « rentabiliser ».\n(6) On ne pourra pas attribuer les sources organiques, et les attentes organiques ne sont pas chiffrées. Le cas Mortal Rite, pris en exemple, convertit environ 1 spectateur sur 2 000.\n\nFaits revérifiés aujourd'hui, 8 décembre 2026 :\n- TikTok Ads Manager : budget supérieur à 50 $ par campagne et à 20 $ par groupe d'annonces (https://ads.tiktok.com/help/article/budget?lang=en).\n- Promote : 18 ans minimum (https://ads.tiktok.com/resources/help/article/about-promote-on-tiktok?lang=en). Environ 3 $ par jour, de 1 à 7 jours, ciblage par lieu et centres d'intérêt, son original ou Commercial Music Library, vidéos publiques seulement (Sprout Social, septembre 2025 : https://sproutsocial.com/insights/tiktok-promotion/).\n- Stripe : 1,5 % + 0,25 € (https://stripe.com/fr/pricing).\n- Franchise de TVA 2026 inchangée : 37 500 € et 41 250 € (https://entreprendre.service-public.gouv.fr/vosdroits/F21746).\n- Micro-entreprise : 83 600 € pour les services (https://entreprendre.service-public.gouv.fr/vosdroits/F32353).\n- Médiateur : 3 000 € d'amende pour un entrepreneur individuel (https://entreprendre.service-public.gouv.fr/vosdroits/F33338).\n- Mentions légales : 75 000 €. Fonction de rétractation en ligne : page vérifiée le 19 juin 2026 (https://entreprendre.service-public.gouv.fr/vosdroits/F23455).\n- Citation de Carlsen sur Mittens et 40 millions de parties (https://en.wikipedia.org/wiki/Mittens_(chess)).\n- Décisions de l'ASA du 4 novembre 2026 (https://mobilegamer.biz/asa-bans-misleading-mobile-game-ads-from-king-scopely-dark-war-survival-publisher-and-more/).\n- Étude Buffer (https://buffer.com/resources/how-often-should-you-post-on-tiktok/).\n\nVérifié dans le code de /home/user/ChessCardGame, sans rien modifier :\n- La solution du problème « La Lune retournée » est valide : la Lune a encore 2 coups et expire avant Te8 (src/shared/puzzles.ts, carte-lune).\n- La séquence du brief A fonctionne : Présage de 2 demi-coups, Déflagration de 4 coups, donc 4...Dxf3 se joue bien sous Déflagration.\n- Une prise en passant sous Déflagration fait bien disparaître les deux pions, et le roi est exempté (src/shared/chess.ts, l. 250 et 276).\n- Choix des cartes en 45 s (src/shared/config/rules.ts).\n- Message « Ce n’est pas le meilleur coup. Réessayez. » (src/client/pages/Puzzles.tsx, l. 272).\n- 49 problèmes, dont 8 à cartes.\n\nJe n'ai pas pu vérifier (les sources sont à confirmer à la main) :\n- les règles de r/chessvariants, r/AnarchyChess et r/chess (reddit.com est inaccessible à mon outil) ;\n- les frais de localisation Meta de 3 % (page en 403) et les minimums Meta (page vide) ;\n- les pages d'aide TikTok sur le lien en bio et l'étiquetage IA (rendues en JavaScript) ;\n- les liens dans les Shorts ;\n- Gambonanza (article tronqué).\n\nMon quota de recherche web était épuisé dès la première requête : j'ai travaillé seulement par lecture directe d'URL. Rien de tout cela n'a été testé sur Spellmate.",
+ "problemes": [
+  {
+   "gravite": "bloquant",
+   "section": "Briefs A et B (plan « PRÉPARATION ») et § 4 Semaine 0 (« Confier à Fable les briefs »)",
+   "probleme": "Les briefs mélangent tournage et montage sans dire qui filme. La PRÉPARATION du brief A demande deux téléphones ou fenêtres en 1080×1920 et une partie jouée à deux. Un agent de montage comme Fable ne sait pas enregistrer de manière fiable un vrai rendu WebGL à 30 ou 60 i/s : en navigateur automatisé, le WebGL passe souvent en rendu logiciel et les enregistrements sont saccadés (constat d'expérience, non sourcé). Le risque est que l'agent « recrée » l'explosion ou la glace par génération. Ce serait exactement le faux gameplay que la stratégie interdit. L'ASA a sanctionné King et Scopely le 4 novembre 2026 et a jugé que la mention « Not actual gameplay » contredit l'annonce au lieu de la clarifier (https://mobilegamer.biz/asa-bans-misleading-mobile-game-ads-from-king-scopely-dark-war-survival-publisher-and-more/).",
+   "correction": "Couper chaque brief en deux blocs.\n(a) « Rushes à fournir par le fondateur » : liste fermée de fichiers, chacun avec sa durée.\n- A1_explosion_f3.mp4 (10 s), A2_lancement_sort.mp4, A3_prenez_petit.mp4, A4_choix_cartes.mp4.\n- B1_position.mp4, B2_txa7_refus.mp4, B3_solution_mat.mp4.\n- Tournage : enregistrement d'écran d'un vrai téléphone, en portrait, en 60 i/s, en mode Ne pas déranger, avec le son du jeu.\n(b) « Montage par Fable » : coupes, rembobinage, cartons, boucle, carton final.\nAjouter une règle écrite en tête de chaque brief : « Fable ne génère aucune image de l'échiquier ni des effets. Si un rush manque, il s'arrête et le signale. » Seule l'infographie D peut être illustrée, à condition de rester stylisée et non réaliste."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 4 Calendrier (J1 le 16 décembre), semaines 2 et 3, § 5.2 Fenêtres",
+   "probleme": "Avec J1 le 16 décembre :\n- la référence J8-J14 tombe du 23 au 29 décembre (Noël) ;\n- la fenêtre 1 (J15-J17) tombe du 30 décembre au 1er janvier (Saint-Sylvestre et Jour de l'an) ;\n- la fenêtre 2 tombe du 4 au 6 janvier ;\n- les e-mails aux clubs partent la semaine de Noël, et les contacts créateurs se font du 30 décembre au 5 janvier.\nLa référence n'est donc pas comparable aux fenêtres, la mesure « parties − référence » est faussée, et les e-mails seront noyés pendant les congés.",
+   "correction": "Garder l'organique à partir du 16 décembre, y compris l'accroche Noël du 22 décembre. Décaler toute la phase d'acquisition :\n- référence du lundi 5 au dimanche 11 janvier ;\n- e-mails aux clubs du 6 au 9 janvier, en proposant des soirées en février ;\n- créateurs du 6 au 16 janvier ;\n- une seule fenêtre de pub du 12 au 16 janvier, lecture les 17 et 18 ;\n- bilan vers le 26 janvier.\nAucune dépense publicitaire entre le 20 décembre et le 4 janvier."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 5.2 à 5.4 (déroulé, critères d'arrêt, relance)",
+   "probleme": "45 € sont répartis sur 2 vidéos, 2 plateformes et 2 fenêtres. Le document prévoit lui-même de 5 à 100 parties commencées au total, soit parfois 3 par vidéo. Couper après 5 € dépensés revient à juger sur 6 à 25 clics et quelques centaines d'impressions : impossible de distinguer un CTR de 0,5 % d'un CTR de 0,8 %. Choisir les vidéos à J14 sur les statistiques d'un compte neuf, dont la médiane tourne autour de 460 à 506 vues par post (Buffer, 11,4 millions de posts : https://buffer.com/resources/how-often-should-you-post-on-tiktok/), revient à tirer au sort. Enfin, la fenêtre 2 sur Meta à 15 € (8 à 30 clics) ne permet de rien conclure.",
+   "correction": "Faire un seul test, sur une seule plateforme (TikTok Promote) et une seule vidéo (A), avec au plus 2 accroches différentes sur les 2 premières secondes. Environ 40 € HT sur 4 à 5 jours consécutifs, à 8 à 10 € par jour. Ne rien couper avant 48 h, sauf panne technique. Annoncer l'objectif réel : mesurer l'entonnoir (clic → page vivante → premier coup) et les pertes au chargement, pas désigner une vidéo gagnante. Reporter Meta à un test ultérieur."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 5.2 (ligne « Marge 5 € ») et réglages Promote (« plafond total »)",
+   "probleme": "Les budgets affichés par Promote et Meta s'entendent hors taxes. Acheté comme particulier, l'achat de pub supporte la TVA. Acheté comme micro-entrepreneur assujetti, le lieu d'imposition d'un service acheté par un assujetti établi en France est la France (tableau « Assujetti France | France » : https://www.impots.gouv.fr/professionnel/prestations-aux-non-assujettis). En franchise, la TVA autoliquidée ne se déduit pas (art. 283-2 du CGI : à confirmer avec un comptable). Environ 20 % s'ajoutent donc : 45 € HT deviennent environ 54 € TTC, ce que la marge de 5 € ne couvre pas. S'y ajouteraient les frais de localisation Meta, dont je n'ai pas pu vérifier la date (page en 403).",
+   "correction": "Raisonner en TTC : plafond de 41 € HT pour 50 € TTC. Par exemple 35 € HT sur Promote et 6 € de marge. Vérifier le « Total » à l'écran de paiement avant de valider. Ajouter une ligne « Dépense TTC réellement débitée » au tableau du § 8."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 1 (« L'ordre qui en découle »), § 4 (plan sur 30 jours), § 6.5 (étape 1 · Ouverture)",
+   "probleme": "Tout le trafic du mois, y compris une éventuelle vidéo virale (le but même du plan), arrive pendant que les paiements sont coupés. Un pic vaut alors 0 € et ne se rattrape pas : le document cite lui-même HalfChess, viral quelques jours puis plus rien. L'ouverture de la boutique n'apparaît à aucune date du calendrier, ce qui va contre la demande « rentabiliser ». Le test publicitaire ne mesure non plus aucune intention d'achat.",
+   "correction": "Inscrire au calendrier « boutique ouverte (offre Fondateur datée) » comme jalon placé avant la fenêtre de pub. Elle ouvre dès l'arrivée du SIREN, le contrat de médiateur signé et Stripe activé (achat réel de 1,99 € puis remboursement). Ajouter au § 5.5 des compteurs agrégés : visites de la boutique, paiements commencés, achats. Si les prérequis ne sont pas prêts à temps, lancer la pub quand même, mais noter « fenêtre sans boutique »."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 4 Semaine 0 et § 6.2 (statut « Inconnu »)",
+   "probleme": "La semaine 0 prévoit 1 h pour les mentions légales alors que le statut est inconnu. Obtenir un SIREN après l'immatriculation, adhérer à un médiateur, passer la vérification d'identité de Stripe et ouvrir une éventuelle domiciliation prennent des jours, parfois des semaines. Dans les 7 mêmes jours, un fondateur seul doit aussi coder les compteurs (1 jour), créer le kit presse (½ journée) et les comptes, et préparer les 7 vidéos de la semaine 1. Ce n'est pas tenable.",
+   "correction": "Avant J1, publier des mentions « personne physique » complètes : nom, adresse de contact (une domiciliation si besoin), téléphone, hébergeur. Ajouter le SIREN dès qu'il arrive, sans retarder les vidéos. Lancer l'immatriculation et l'adhésion au médiateur dès le 9 décembre. Tourner en une seule séance les rushes des 7 premières vidéos. Repousser le kit presse et la page /presse à la semaine du 5 janvier."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 3 (ligne Mortal Rite), § 4 Semaine 1, § 8 (règles de décision)",
+   "probleme": "Le plan reprend le volume de Mortal Rite, mais pas son taux de conversion : 253 vidéos, 126,1 millions de vues, 61 749 souhaits Steam, « only about 1 in every 2,000+ people who view a video of ours will go and wishlist it » (https://newsletter.gamediscover.co/p/this-game-used-tiktok-to-get-120m). Le rythme d'une vidéo tous les 1,96 jours laisse supposer environ 16 mois (c'est mon estimation). Avec une médiane d'environ 500 vues (Buffer), 30 vidéos font environ 15 000 vues, soit de l'ordre de 10 visiteurs à ce ratio. Aucune attente organique n'est chiffrée, donc le bilan à J30 ressemblera à un échec.",
+   "correction": "Ajouter un tableau d'attentes organiques. Selon Buffer, le 90e centile passe de 3 722 vues (1 post par semaine) à 6 983 (2 à 5 posts) et à 10 092 (6 à 10 posts). Critère de succès à J30 : au moins une vidéo à plus de 10 fois la médiane du compte, pas un nombre de visiteurs. Garder le domaine à l'écran au moins 3 s et l'annoncer à voix haute s'il y a une voix. Écrire que l'horizon de décision sur l'organique est de 3 mois."
+  },
+  {
+   "gravite": "important",
+   "section": "Briefs (CTA, légende « lien en bio »), § 4 Semaine 0 (création des comptes), § 5.5 Plan B (« Description des Shorts »)",
+   "probleme": "Non revérifié : les pages d'aide de TikTok et de YouTube ne sont pas lisibles par mon outil. À ma connaissance, un compte TikTok personnel ne peut afficher de lien web dans sa bio qu'à partir d'un seuil d'abonnés, alors qu'un compte professionnel le peut d'emblée. De même, YouTube a rendu non cliquables les liens des descriptions de Shorts en 2023. Si c'est exact, la consigne « lien en bio » d'un compte neuf et le lien dans la description des Shorts ne mènent nulle part. Autre détail : « Spellmate · chess-powers.com » n'est pas un nom d'utilisateur valide ; c'est au mieux un nom affiché.",
+   "correction": "Avant J1, créer le compte TikTok en mode professionnel (les briefs respectent déjà la Commercial Music Library) et vérifier depuis un autre téléphone que le lien de la bio est cliquable. Sur YouTube, mettre le lien dans l'en-tête de la chaîne. Choisir un nom d'utilisateur court et identique partout (par exemple @chesspowers), et garder le carton final « chess-powers.com » au moins 3 s."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 2 (cibles), § 5.2 (« Choix des 2 vidéos »), brief B",
+   "probleme": "La pub vise la cible 1 : des adultes de 18 à 34 ans qui ne jouent pas en club. Or le brief B est un mat en 2 en notation (« Txa7 ? Raté. ») avec une règle piège : c'est un contenu pour joueurs (cible 2), qui décrochera un public froid. À l'inverse, l'accroche pensée pour la cible 1 (« Tu perds toujours contre ton pote ? Change les règles. ») ne figure dans aucun brief.",
+   "correction": "Retirer B des candidates à Promote : il reste en organique et sur Discord. Créer « A-pote » : les mêmes images que A, avec un premier carton « Tu perds toujours contre ton pote ? » (0 à 1,5 s) puis « Change les règles. » (1,5 à 2 s). Le test payant compare A et A-pote, pas A et B."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 4 « Créateurs à contacter » et Semaine 3",
+   "probleme": "Les propres exemples du document (Balatro, où les posts du développeur « n'ont jamais pris » ; Duck Chess) font des créateurs le levier principal. Pourtant le plan ne prévoit que 10 à 15 contacts, uniquement YouTube et Twitch, en semaine 3, c'est-à-dire pendant les congés, avec une seule relance. Les chiffres sont fragiles :\n- Joachim Mouhamad : 145 000 abonnés selon vidIQ (https://vidiq.com/youtube-stats/channel/@joachimmouhamad/), contre environ 54 000 pour sa chaîne « Road to GM » selon Échecs au Roi au 31 mai 2026 (https://echecsauroi.fr/chaines-youtube-sur-les-echecs/). Le chiffre de vidIQ est à recouper.\n- Dans cet article, les liens de Dinochess, Chess Trainer 2000 et Échecs et Raph pointent vers la même URL, et celui de Marc Quenehen vers Sylvain Ravot.",
+   "correction": "Viser 40 à 60 micro-créateurs francophones (1 000 à 50 000 abonnés), y compris des créateurs échecs sur TikTok et Instagram, la plateforme même du test. Les contacter du 6 au 16 janvier, avec le GIF de la Déflagration et deux phrases. Vérifier à la main l'URL et le nombre d'abonnés de chaque chaîne. Prévoir de 0 à 3 réponses, et ne bâtir aucune semaine autour d'une vidéo de créateur."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 5.5 Plan A (mesure sans cookie)",
+   "probleme": "Sans UTM, avec un référent souvent absent ou réduit dans les navigateurs intégrés des applis, et avec des fenêtres de temps qui ne valent que pour la pub, aucune source organique n'est attribuable : TikTok, Reels, Discord, clubs, Reddit, créateurs. La décision de J30 (« tout miser sur l'organique, les créateurs et les clubs ») se prendrait donc sans données.",
+   "correction": "Ajouter une question facultative, en un toucher, après la première partie terminée : « Comment as-tu connu Spellmate ? » (TikTok / Instagram / YouTube / Un ami / Club / Discord ou Reddit / Autre). Les réponses sont comptées de façon agrégée par heure, sans identifiant ni stockage dans le terminal. La décrire dans la politique de confidentialité, puis la faire valider avec l'outil de la CNIL (https://cnil.fr/sites/default/files/2025-07/outil_d_auto-evaluation_mesure_d_audience.pdf). Relever aussi les arrivées heure par heure dans les 3 h qui suivent chaque publication."
+  },
+  {
+   "gravite": "important",
+   "section": "§ 7 n° 2 (« Partager mon résultat », effet « Fort ») et § 3 (ligne Wordle)",
+   "probleme": "Le problème du jour parcourt les 49 problèmes du site (src/shared/puzzles.ts, dailyPuzzle). Seuls 8 sont à cartes, donc environ 5 jours sur 6 le problème du jour est un mat classique, que Lichess et chess.com proposent déjà. Le texte de partage prévu ne montre pas les pouvoirs. De plus, Wordle se diffusait par une grille d'émojis visuelle, pas par une ligne de texte. L'effet « Fort » est donc surestimé.",
+   "correction": "Réserver le problème du jour aux problèmes à cartes, et en écrire 20 à 30 de plus avant d'activer le partage. À défaut, faire passer en premier la « Partie du jour » (§ 7, n° 9). Format de partage : une grille d'émojis des essais, plus l'émoji de la carte, sans la solution. Ramener l'effet attendu à « Moyen » tant que le stock de problèmes à cartes reste sous 30."
+  },
+  {
+   "gravite": "mineur",
+   "section": "§ 5.3 (critère « pages vivantes < 50 % des clics »)",
+   "probleme": "TikTok prévient que ses clics et les mesures tierces « varieront toujours » (https://ads.tiktok.com/help/article/discrepancies-with-third-party-click-metrics). Les robots de vérification des annonces et d'aperçu de lien chargent aussi la page. Comparer des clics TikTok à home:hello peut donc tout couper à tort, ou au contraire masquer un vrai problème de chargement.",
+   "correction": "Surveiller un ratio interne au serveur : arrivées (page servie à un vrai navigateur, en excluant les agents de robots connus) → home:hello. Ce ratio isole les échecs de chargement. Le calibrer en semaine 0 depuis les navigateurs intégrés de TikTok et d'Instagram, et ne tout couper que s'il tombe nettement sous ce niveau de référence."
+  },
+  {
+   "gravite": "mineur",
+   "section": "§ 5.2 Fenêtre 1 (ciblage France, Belgique, Suisse)",
+   "probleme": "Le site est 100 % en français. Une grande partie des publics belge et suisse ne parle pas français, et ces impressions sont payées pour rien. D'après Sprout Social, le ciblage par lieu existe bien dans Promote (https://sproutsocial.com/insights/tiktok-promotion/).",
+   "correction": "France seule pour le test de 50 €."
+  },
+  {
+   "gravite": "mineur",
+   "section": "§ 6.2 (lignes « Rétractation en ligne » et « Bouton de commande »)",
+   "probleme": "La source [50] citée pour le lien de rétractation (F33338) traite de la médiation, pas de la rétractation. La bonne source est F23455 (vérifiée le 19 juin 2026 : https://entreprendre.service-public.gouv.fr/vosdroits/F23455). Elle impose une fonction gratuite libellée « renoncer au contrat ici » ou équivalent, une confirmation, une fonction visible et disponible pendant tout le délai de rétractation, et un accusé de réception sur support durable. Elle impose aussi un bouton « Commande avec obligation de paiement » ou une formule analogue sans ambiguïté. Amende : 15 000 € pour un entrepreneur individuel si l'information sur la rétractation manque.",
+   "correction": "Citer F23455. Libeller le bouton « Commande avec obligation de paiement » ou « Commander et payer X € ». Placer la fonction de rétractation dans le compte, dans le pied de page et dans l'e-mail de confirmation, et envoyer un accusé de réception par e-mail."
+  },
+  {
+   "gravite": "mineur",
+   "section": "§ 6.1 (taux de payeurs, formule mensuelle)",
+   "probleme": "Les données de Flurry (2011) et de SWRV (vers 2015) concernent des achats sur mobile, payés en un toucher dans les magasins d'applis. Ici, il faut créer un compte puis saisir sa carte, ce qui ajoute de la friction. Les 0,75 % de chess.com sont des abonnements, et le chiffre n'est pas revérifié. La formule fait aussi comme si chaque joueur actif pouvait acheter à nouveau chaque mois, alors que des cosmétiques s'achètent surtout une fois.",
+   "correction": "Ajouter un cas bas à 0,2 %, compter les acheteurs uniques en cumul plutôt qu'au mois, et remplacer toutes ces hypothèses par les chiffres réels dès les 10 premiers acheteurs."
+  },
+  {
+   "gravite": "mineur",
+   "section": "Brief A (accroche) et brief B (cartons de 0 à 2 s)",
+   "probleme": "L'accroche du brief A fait 9 mots, ce qui enfreint la règle du document lui-même (8 mots au plus par carton). Le brief B enchaîne deux cartons en 2 s, soit 1 s chacun, avec un texte dense.",
+   "correction": "Brief A : « Échecs : chaque prise fait exploser ta pièce. » (7 mots). Brief B : afficher seulement « Qui peut prendre DOIT prendre. » de 0 à 1,5 s, puis « Mat en 2. Trouve. » de 1,5 à 3 s."
+  },
+  {
+   "gravite": "mineur",
+   "section": "Briefs A et B (sons « libres de droits » : rembobinage, tic-tac)",
+   "probleme": "Promote exige un son original ou la Commercial Music Library (https://sproutsocial.com/insights/tiktok-promotion/). Une piste « libre de droits » importée peut être signalée par la détection de droits et bloquer la promotion.",
+   "correction": "Pour les vidéos candidates à Promote, n'utiliser que les sons du jeu ou des titres de la Commercial Music Library, ajoutés dans TikTok. Réserver les autres sons à l'organique."
+  },
+  {
+   "gravite": "mineur",
+   "section": "§ 4 Messages prêts à poster (r/chessvariants, r/AnarchyChess)",
+   "probleme": "Je n'ai pas pu relire les règles des sous-forums (reddit.com est inaccessible à mon outil). Le post en anglais renvoie vers un site entièrement en français : les lecteurs ne pourront ni lire les cartes ni donner un avis précis.",
+   "correction": "Joindre au post une image en anglais des 8 cartes (une déclinaison anglaise de l'infographie D), pour qu'il se suffise à lui-même. Mettre le lien en commentaire, et relire les règles le jour même."
+  },
+  {
+   "gravite": "mineur",
+   "section": "§ 9 (ligne « AI Act ») et commande à Fable",
+   "probleme": "Les vidéos seront montées par une IA. Si Fable ajoute une voix de synthèse ou une image réaliste générée, il faut l'étiqueter : obligations de l'art. 50 de l'AI Act (non revérifiées, [79]) et étiquette « contenu généré par l'IA » de TikTok (page d'aide illisible par mon outil). Les briefs n'en disent rien.",
+   "correction": "Écrire dans chaque brief : « Pas de voix de synthèse, pas d'image réaliste générée. Sinon, activer l'étiquette IA de TikTok et le signaler dans la légende. »"
+  },
+  {
+   "gravite": "mineur",
+   "section": "§ 4 Semaine 1 (« une vidéo par jour pendant 30 jours »)",
+   "probleme": "Une vidéo par jour, reprise sur Reels et Shorts, c'est beaucoup pour un fondateur seul qui doit aussi coder les compteurs, le partage et les répliques de l'Oracle, et régler le juridique. D'après Buffer, le 90e centile est de 6 983 vues pour 2 à 5 posts par semaine et de 10 092 pour 6 à 10 : le gain du rythme quotidien existe, mais il est modéré.",
+   "correction": "Demander à Fable un gabarit réutilisable (style des cartons, sous-titres, carton final, boucle), en plus des quatre vidéos phares. Tourner les rushes une fois par semaine. Viser 5 vidéos par semaine si le rythme quotidien ne tient pas."
+  }
+ ]
+}

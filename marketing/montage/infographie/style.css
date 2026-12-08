@@ -101,10 +101,10 @@ body { font-family: 'Inter', sans-serif; color: var(--texte); -webkit-font-smoot
 .a-etapes .etape svg { width: 120px; height: 120px; display: block; }
 .a-etapes .etape p { font-size: 50px; line-height: 1.08; font-weight: 900; }
 /* Grille : la légende, puis 4 rangées dont la hauteur suit le nombre de lignes de texte. */
-.a-grille { position: absolute; left: 120px; width: 840px; top: 250px; height: 1000px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: min-content repeat(4, auto); gap: 6px; }
+.a-grille { position: absolute; left: 120px; width: 840px; top: 250px; height: 1000px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: min-content repeat(4, auto); gap: 4px; }
 .a-grille .legende { grid-column: 1 / -1; height: 40px; padding-bottom: 2px; }
 .a-grille .legende .quand { text-shadow: 0 2px 0 rgba(0, 0, 0, 0.9), 0 0 12px #000; }
-.a-grille .pouvoir { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 3px; padding: 8px 14px 8px 15px; background: linear-gradient(100deg, hsl(var(--teinte) 70% 17% / 0.96), hsl(var(--teinte) 60% 9% / 0.96)); }
+.a-grille .pouvoir { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 3px; padding: 6px 14px 6px 15px; background: linear-gradient(100deg, hsl(var(--teinte) 70% 17% / 0.96), hsl(var(--teinte) 60% 9% / 0.96)); }
 .a-grille .tete { display: flex; align-items: center; gap: 10px; }
 .a-grille .carte { --l-carte: 62px; }
 .a-grille .tete .bloc { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; min-width: 0; }

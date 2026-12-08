@@ -23,7 +23,7 @@ body { font-family: 'Inter', sans-serif; color: var(--texte); -webkit-font-smoot
 .z-titre .fond::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7, 8, 33, 0.34), rgba(7, 8, 33, 0.3) 62%, var(--nuit) 100%); }
 .titre { position: relative; font-family: 'Cinzel', serif; font-weight: 900; font-size: var(--t-titre, 56px); line-height: 1.05; color: var(--or-clair);
   text-align: center; white-space: nowrap; letter-spacing: 0.01em; }
-.sous-titre { position: relative; font-size: 30px; font-weight: 700; color: var(--texte); }
+.sous-titre { position: relative; font-size: 30px; font-weight: 800; color: var(--texte); }
 .sous-titre .marque { font-family: 'Cinzel', serif; font-weight: 800; color: var(--or); letter-spacing: 0.04em; }
 
 /* Zone 2 : les trois étapes, de même largeur */
@@ -40,7 +40,7 @@ body { font-family: 'Inter', sans-serif; color: var(--texte); -webkit-font-smoot
 .z-legende { display: flex; align-items: center; justify-content: center; }
 .legende { display: flex; align-items: center; justify-content: center; gap: 22px; white-space: nowrap; }
 .legende .item { display: flex; align-items: center; gap: 8px; }
-.quand { font-size: 28px; font-weight: 700; line-height: 1; color: var(--texte); letter-spacing: -0.015em; }
+.quand { font-size: 28px; font-weight: 800; line-height: 1; color: var(--texte); letter-spacing: -0.015em; }
 
 /* Zone 3 : la grille des 8 pouvoirs */
 .z-grille { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, 1fr); gap: 8px; padding: 2px 16px; }
@@ -58,7 +58,7 @@ body { font-family: 'Inter', sans-serif; color: var(--texte); -webkit-font-smoot
 .famille.evenement { letter-spacing: -0.03em; }
 .famille.climat { background: var(--climat); } .famille.terrain { background: var(--terrain); } .famille.evenement { background: var(--evenement); }
 .regle { font-size: 28px; font-weight: 800; line-height: 1.1; color: #fff; letter-spacing: -0.015em; text-wrap: balance; }
-.mention { font-size: 28px; font-weight: 700; line-height: 1.1; color: var(--doux); letter-spacing: -0.02em; }
+.mention { font-size: 28px; font-weight: 800; line-height: 1.1; color: var(--doux); letter-spacing: -0.02em; }
 .duree { font-size: 28px; font-weight: 800; line-height: 1.12; color: hsl(var(--teinte) 100% 78%); letter-spacing: -0.015em; }
 .story { --haut-fiche: 9px; --t-titre: 52px; }
 .story .regle, .story .mention, .story .duree { line-height: 1.07; }
@@ -70,7 +70,7 @@ body { font-family: 'Inter', sans-serif; color: var(--texte); -webkit-font-smoot
 
 /* Zone 5 : pied */
 .z-pied { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-bottom: 12px; }
-.atouts { font-size: 29px; font-weight: 700; color: var(--texte); white-space: nowrap; }
+.atouts { font-size: 29px; font-weight: 800; color: var(--texte); white-space: nowrap; }
 .ligne-url { display: flex; align-items: center; gap: 22px; }
 .url { font-size: var(--t-url, 64px); font-weight: 900; line-height: 1.05; color: var(--or-clair); letter-spacing: -0.02em; white-space: nowrap; }
 .note { font-size: 28px; font-weight: 800; color: var(--encre); background: var(--evenement); padding: 5px 14px 7px; border-radius: 999px; white-space: nowrap; }
@@ -104,7 +104,7 @@ body { font-family: 'Inter', sans-serif; color: var(--texte); -webkit-font-smoot
 .a-grille { position: absolute; left: 120px; width: 840px; top: 250px; height: 1000px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: min-content repeat(4, auto); gap: 6px; }
 .a-grille .legende { grid-column: 1 / -1; height: 40px; padding-bottom: 2px; }
 .a-grille .legende .quand { text-shadow: 0 2px 0 rgba(0, 0, 0, 0.9), 0 0 12px #000; }
-.a-grille .pouvoir { flex-direction: column; align-items: stretch; justify-content: center; gap: 3px; padding: 8px 14px 8px 15px; background: linear-gradient(100deg, hsl(var(--teinte) 70% 17% / 0.96), hsl(var(--teinte) 60% 9% / 0.96)); }
+.a-grille .pouvoir { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 3px; padding: 8px 14px 8px 15px; background: linear-gradient(100deg, hsl(var(--teinte) 70% 17% / 0.96), hsl(var(--teinte) 60% 9% / 0.96)); }
 .a-grille .tete { display: flex; align-items: center; gap: 10px; }
 .a-grille .carte { --l-carte: 62px; }
 .a-grille .tete .bloc { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; min-width: 0; }

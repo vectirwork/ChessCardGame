@@ -302,7 +302,7 @@ le silence, `"son": "select"` pour un autre son, `"niveau"` en dB).
 | `signature` | « Gratuit · sans compte / dans le navigateur » | La signature demandée par le brief de la vidéo. `\n` choisit la coupure de ligne. |
 | `url` | `chess-powers.com` | Toujours en très gros, dans le cartouche or. |
 | `signaturePosition` | `dessus` | `dessous` place la signature sous le cartouche de l'adresse (brief C : « et dessous… »). L'adresse remonte alors sous le filet. |
-| `tailleSignature` | 58 | Corps de la signature en pixels. Pour la tenir sur une ligne sous l'adresse : 48 (voir `videos/C_accueil.json`). |
+| `tailleSignature` | 58 | Corps de la signature en pixels. Pour la tenir sur une ligne sous l'adresse : 46 (voir `videos/C_accueil.json`). |
 | `marque` | `Spellmate` | En Cinzel, au-dessus. |
 | `fond` | `"premiere-image"` | Ou `{ "rush": "C1_accueil", "t": 0.5, "cadre": {} }` pour une autre image du jeu. |
 | `flou` | 22 | Force du flou du fond. |

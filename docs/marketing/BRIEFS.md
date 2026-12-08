@@ -35,7 +35,7 @@
 8. **Format de sortie.**
    - 1080 × 1920, 30 i/s.
    - MP4 H.264 High en yuv420p, AAC 48 kHz à 192 kb/s, `+faststart`.
-   - Débit d'environ 6 à 10 Mb/s, sans dépasser 20 Mo par vidéo.
+   - Qualité constante (crf 18, 10 Mb/s au plus), sans dépasser 20 Mo par vidéo. Les plans de jeu, peu chargés, sortent entre 2 et 5 Mb/s sans perte visible.
    - Une image de couverture 1080 × 1920 (PNG) par vidéo, avec l'accroche.
 9. **Outils disponibles.** ffmpeg 6.1, sans le filtre `drawtext` : le texte et les graphismes se composent en HTML, sont rendus par Playwright (Chromium) en images transparentes, puis superposés par ffmpeg. Les polices Inter et Cinzel sont dans `node_modules/@fontsource*`.
 
@@ -114,12 +114,12 @@
 | 2,0 → 5,0 s | Deux coups contre l'Oracle (×1,5 au plus) | « Pas de compte. Pas d'appli. » puis « Tu touches, tu joues. » | Déplacements |
 | 5,0 → 8,0 s | Toucher sur une carte de la main, bulle de règle, « Lancer ce sort » | « Et tu as 3 pouvoirs. » | Sélection |
 | 8,0 → 11,0 s | L'effet complet de la carte (la Faille si possible) | Règle de la carte filmée, 8 mots au plus (Faille : « Une rangée devient un gouffre. ») | Son de la carte |
-| 11,0 → 14,0 s | Trois plans d'une seconde : Ère glaciaire, Grande Marée, Mur de glace | « Pions gelés. Des deux côtés. » / « Tous les pions avancent. » / « Case murée. Pour toujours. » | Les trois sons des cartes |
+| 11,0 → 14,0 s | Trois plans d'une seconde, dans l'ordre de la partie filmée : Mur de glace, Grande Marée, Ère glaciaire | « Case murée. Pour toujours. » / « Les pions avancent d'une case. » / « Pions gelés. Des deux côtés. » | Les trois sons des cartes |
 | 14,0 → 17,0 s | Un mat, le roi bascule | « L'Oracle a 3 niveaux. Bon courage. » | Mat |
 | 17,0 → 21,0 s | /jouer → « Défier un ami » → « Créer le lien » → lien créé | « Ou défie ton pote avec un simple lien. » | Clic |
 | 21,0 → 25,0 s | Carton final | « chess-powers.com » en très gros, et dessous « Gratuit · mobile et ordinateur » (≥ 3 s). La dernière image reprend l'accueil du plan 1. | Son de la carte |
 
-« Tous les pions avancent » est un raccourci. La Grande Marée fait avancer d'une case, si elle est libre, les pions des deux camps qui sont sur leurs 2e à 5e rangées (texte de /cartes) ; sur le plan filmé, ce sont tous les pions.
+La Grande Marée fait avancer d'une case, si elle est libre, les pions des deux camps qui sont sur leurs 2e à 5e rangées (texte de /cartes). Sur le plan filmé, 12 pions sur 16 avancent : le carton dit donc « Les pions avancent d'une case. », pas « Tous les pions ».
 
 **Légende.** Pas de compte, pas d'appli : l'accueil est déjà une partie. Tu lances quel pouvoir en premier ? Lien en bio. #echecs #chess #chesstok #jeuxvideo
 

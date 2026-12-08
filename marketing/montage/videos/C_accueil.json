@@ -47,11 +47,13 @@
    }
   },
   {
-   "id": "glace",
-   "rush": "C3b_glace_arrivee",
-   "entree": 0.3,
-   "sortie": 2.25,
-   "vitesse": 1.5
+   "id": "mur",
+   "rush": "C5_mur",
+   "entree": 2.65,
+   "sortie": 4.15,
+   "vitesse": 1.25,
+   "niveauSons": -4,
+   "sonCarte": "ice_wall"
   },
   {
    "id": "maree",
@@ -64,13 +66,11 @@
    "sonCarte": "tide"
   },
   {
-   "id": "mur",
-   "rush": "C5_mur",
-   "entree": 2.65,
-   "sortie": 4.15,
-   "vitesse": 1.25,
-   "niveauSons": -4,
-   "sonCarte": "ice_wall"
+   "id": "glace",
+   "rush": "C3b_glace_arrivee",
+   "entree": 0.3,
+   "sortie": 2.25,
+   "vitesse": 1.5
   },
   {
    "id": "mat",
@@ -90,7 +90,7 @@
   {
    "id": "lien",
    "rush": "C7b_defi_ami_formulaire",
-   "entree": 2.8,
+   "entree": 2.833,
    "sortie": 5.0,
    "touches": false
   }
@@ -135,26 +135,26 @@
    "plan": "effet",
    "debutRush": 3.45,
    "position": "haut",
-   "taille": 60
-  },
-  {
-   "texte": "Pions gelés. Des deux côtés.",
-   "plan": "glace",
-   "debutRush": 0.5,
-   "position": "haut",
-   "taille": 58
-  },
-  {
-   "texte": "Tous les pions avancent.",
-   "plan": "maree",
-   "position": "haut",
-   "taille": 62
+   "taille": 56
   },
   {
    "texte": "Case murée. Pour toujours.",
    "plan": "mur",
    "position": "haut",
    "taille": 60
+  },
+  {
+   "texte": "Les pions avancent d'une case.",
+   "plan": "maree",
+   "position": "haut",
+   "taille": 62
+  },
+  {
+   "texte": "Pions gelés. Des deux côtés.",
+   "plan": "glace",
+   "debutRush": 0.5,
+   "position": "haut",
+   "taille": 56
   },
   {
    "texte": "Le coup du berger marche encore.",

@@ -153,7 +153,7 @@ Le kit presse et la page `/presse` sont repoussés à la semaine du 4 janvier. C
 | lun. 28 déc. | Mème | « Google en passant ? Non : Google Déflagration. » | Prise en passant sous Déflagration (le moteur fait bien disparaître les deux pions, `src/shared/chess.ts`) |
 | mar. 29 déc. | Défi Déflagration | « Déflagration active. Tu prends avec quoi ? » | `/problemes/carte-deflagration` |
 | mer. 30 déc. | Lis sa main | « Il garde un Mur. Mat quand même ? » | `/problemes/carte-main-visible` |
-| sam. 2 janv. | **D · Infographie animée** | « 8 pouvoirs. Tu en choisis 3. » | Vidéo D |
+| sam. 2 janv. | **D · Infographie animée** | « Les échecs, avec 8 pouvoirs. » | Vidéo D |
 
 Les 24, 25, 31 décembre et 1er janvier sont laissés libres : ce sont des jours où l'on vit hors de l'écran, et où tu as le droit de souffler.
 

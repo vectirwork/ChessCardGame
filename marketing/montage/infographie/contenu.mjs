@@ -27,7 +27,7 @@ export const DUREES_EN = {
 export const CARTES = {
   hourglass: {
     fr: { regle: 'Les deux pendules filent 2× plus vite', mention: true },
-    en: { nom: 'Mad Hourglass', regle: 'Both clocks run 2× faster', mention: 'Human vs human, timed games only' },
+    en: { nom: 'Mad Hourglass', regle: 'Both clocks run 2× faster', mention: 'Timed games, humans only' },
   },
   truce: {
     fr: { regle: 'Aucune prise, sauf pour sortir d’un échec' },

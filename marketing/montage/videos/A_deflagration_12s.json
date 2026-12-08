@@ -12,7 +12,7 @@
       }
     },
     { "id": "carte", "rush": "A2_lancement", "entree": 5.0, "sortie": 6.2, "vitesse": 1.25 },
-    { "id": "lancer", "rush": "A2_lancement", "entree": 7.35, "sortie": 8.95, "vitesse": 1.25, "avanceTouches": 0.12, "niveauSons": -6 },
+    { "id": "lancer", "rush": "A2_lancement", "entree": 7.35, "sortie": 8.95, "vitesse": 1.25, "avanceTouches": 0.12, "niveauSons": -9 },
     { "id": "fc4", "rush": "A2_lancement", "entree": 9.5, "sortie": 10.55, "vitesse": 1.25 },
     { "id": "reponse", "rush": "A3_explosion_f3", "entree": 0.25, "sortie": 3.55, "vitesse": 1.5 },
     { "id": "prise", "rush": "A3_explosion_f3", "entree": 3.55, "sortie": 5.8 }
@@ -26,6 +26,8 @@
   ],
   "sons": [
     { "son": "capture", "plan": "ouverture", "tRush": 3.933, "niveau": 0 },
+    { "son": "capture", "plan": "ouverture", "tRush": 3.943, "hauteur": 0.7, "gain": 3 },
+    { "son": "capture", "plan": "ouverture", "tRush": 4.003, "hauteur": 0.85, "gain": 2 },
     { "son": "capture", "plan": "ouverture", "tRush": 3.933, "hauteur": 0.5, "gain": 3 },
     { "son": "capture", "plan": "ouverture", "tRush": 3.953, "hauteur": 0.35, "gain": 3 },
     { "son": "capture", "plan": "ouverture", "tRush": 3.973, "hauteur": 0.25, "gain": 3 },
@@ -33,6 +35,8 @@
     { "son": "capture", "plan": "ouverture", "tRush": 4.093, "hauteur": 0.35, "gain": 3 },
     { "son": "capture", "plan": "ouverture", "tRush": 4.133, "hauteur": 0.35, "gain": 2 },
     { "son": "capture", "plan": "prise", "tRush": 4.233, "hauteur": 0.6, "niveau": -2.5 },
+    { "son": "capture", "plan": "prise", "tRush": 4.253, "hauteur": 0.8, "gain": 2 },
+    { "son": "capture", "plan": "prise", "tRush": 4.313, "hauteur": 0.25, "gain": 3 },
     { "son": "capture", "plan": "prise", "tRush": 4.283, "hauteur": 0.4, "gain": 2 },
     { "son": "capture", "plan": "prise", "tRush": 4.383, "hauteur": 0.3 },
     { "son": "capture", "plan": "final", "t": 0.1, "hauteur": 0.4, "niveau": -2.5 },

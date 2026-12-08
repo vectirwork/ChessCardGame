@@ -64,6 +64,8 @@ Les intitulés exacts de l'appli peuvent changer. Les pages d'aide de TikTok ont
 
 Ce sont des trames : **réécris-les avec tes mots.** Un message personnel marche mieux, et certains lieux interdisent les textes générés (Hacker News le dit explicitement).
 
+Les pièces jointes sont dans `marketing/livrables/` : `[GIF Déflagration]` et `[GIF]` = `gif/deflagration.gif` (un GIF par pouvoir filmé dans `gif/`), `[infographie]` = `D_infographie_fr.png` (`D_infographie_en.png` pour Reddit). Le GIF « prise en passant sous Déflagration » n'existe pas encore : il demande une nouvelle capture.
+
 **Discord, d'abord aux modérateurs (en message privé, dès décembre)**
 > Bonjour ! Je suis le développeur, seul, de Spellmate : des échecs avec des cartes de pouvoir, gratuits et sans compte. Avant de poster quoi que ce soit : y a-t-il un salon où je peux le présenter ? Si ce n'est pas le bon endroit, aucun souci, je ne posterai rien. Merci pour le serveur.
 

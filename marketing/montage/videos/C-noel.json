@@ -144,7 +144,7 @@
    "plan": "effet",
    "debutRush": 3.45,
    "position": {
-    "y": 250
+    "y": 254
    },
    "taille": 52
   },
@@ -152,7 +152,7 @@
    "texte": "Case murée. Pour toujours.",
    "plan": "mur",
    "position": {
-    "y": 250
+    "y": 254
    },
    "taille": 52
   },
@@ -160,7 +160,7 @@
    "texte": "Les pions avancent d'une case.",
    "plan": "maree",
    "position": {
-    "y": 250
+    "y": 254
    },
    "taille": 52
   },
@@ -169,7 +169,7 @@
    "plan": "glace",
    "debutRush": 0.5,
    "position": {
-    "y": 250
+    "y": 254
    },
    "taille": 52
   },

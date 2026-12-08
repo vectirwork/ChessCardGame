@@ -1,0 +1,76 @@
+{
+  "nom": "A_deflagration",
+  "titre": "A · « Échecs : chaque prise fait exploser ta pièce. »",
+  "legende": "Sous Déflagration, chaque prise coûte la pièce qui prend. Toi, tu aurais pris avec quoi ? Gratuit, sans compte, lien en bio. #echecs #chess #chesstok #jeudesociete",
+  "plans": [
+    {
+      "id": "ouverture", "rush": "A3_explosion_f3_gros_plan", "entree": 3.8, "sortie": 4.55, "vitesse": 0.5, "sons": false,
+      "cadre": {
+        "depart": { "cx": 1120, "cy": 1415, "largeur": 800 },
+        "arrivee": { "cx": 1120, "cy": 1415, "largeur": 640 },
+        "courbe": "ralentie"
+      }
+    },
+    {
+      "id": "rembobine1", "rush": "A3_explosion_f3_gros_plan", "entree": 0.3, "sortie": 4.55, "vitesse": 15.9375, "rembobinage": true,
+      "cadre": {
+        "depart": { "cx": 1120, "cy": 1415, "largeur": 640 },
+        "arrivee": { "cx": 864, "cy": 1536, "largeur": 1728 },
+        "courbe": "lineaire"
+      }
+    },
+    { "id": "rembobine2", "rush": "A2_lancement", "entree": 4.95, "sortie": 11.1, "vitesse": 23.0625, "rembobinage": true },
+    { "id": "carte", "rush": "A2_lancement", "entree": 5.0, "sortie": 6.2, "vitesse": 1.25 },
+    { "id": "lancer", "rush": "A2_lancement", "entree": 7.35, "sortie": 8.95, "vitesse": 1.25, "avanceTouches": 0.12, "niveauSons": -6 },
+    { "id": "fc4", "rush": "A2_lancement", "entree": 9.5, "sortie": 10.55, "vitesse": 1.25 },
+    { "id": "reponse", "rush": "A3_explosion_f3", "entree": 0.25, "sortie": 3.55, "vitesse": 1.5 },
+    { "id": "prise", "rush": "A3_explosion_f3", "entree": 3.55, "sortie": 5.5 },
+    { "id": "pion", "rush": "A4_prenez_petit_412x915", "entree": 2.35, "sortie": 4.35, "cadre": { "y": 0, "largeur": 1080 } },
+    { "id": "choix", "rush": "A1_choix_cartes", "entree": 1.35, "sortie": 4.35, "vitesse": 1.5 },
+    { "id": "mains", "rush": "A1_choix_cartes", "entree": 4.7, "sortie": 6.7 }
+  ],
+  "cartons": [
+    { "texte": "Échecs : chaque prise fait *exploser* ta pièce.", "style": "accroche", "position": { "y": 268 }, "debut": 0, "fin": 2.03 },
+    { "texte": "Je lance *Déflagration*.", "plan": "carte", "debut": 0, "fin": 1.3, "position": "haut", "taille": 62 },
+    { "texte": "Toute prise devient un *sacrifice*.", "plan": "carte", "debut": 1.3, "fin": 3.06, "position": "haut", "taille": 58 },
+    { "texte": "Il prend avec sa dame…", "plan": "reponse", "debutRush": 3.37, "fin": 3.1, "position": "haut", "taille": 62 },
+    { "texte": "…adieu la dame.", "plan": "prise", "debutRush": 4.45, "position": "haut" },
+    { "texte": "Moi, je prends avec un *pion*.", "plan": "pion", "position": { "y": 536 }, "taille": 58 },
+    { "texte": "Tu choisis *3 pouvoirs*.", "plan": "choix", "style": "bandeau", "position": { "y": 880 }, "taille": 68 },
+    { "texte": "Ton adversaire les voit.", "plan": "mains", "style": "bandeau", "position": { "y": 286 }, "taille": 62 }
+  ],
+  "sons": [
+    { "son": "capture", "plan": "ouverture", "tRush": 3.933, "niveau": 0 },
+    { "son": "capture", "plan": "ouverture", "tRush": 3.933, "hauteur": 0.5, "gain": 3 },
+    { "son": "capture", "plan": "ouverture", "tRush": 3.953, "hauteur": 0.35, "gain": 3 },
+    { "son": "capture", "plan": "ouverture", "tRush": 3.973, "hauteur": 0.25, "gain": 3 },
+    { "son": "capture", "plan": "ouverture", "tRush": 4.033, "hauteur": 0.5, "gain": 3 },
+    { "son": "capture", "plan": "ouverture", "tRush": 4.093, "hauteur": 0.35, "gain": 3 },
+    { "son": "capture", "plan": "ouverture", "tRush": 4.133, "hauteur": 0.35, "gain": 2 },
+    { "son": "carte_blast", "plan": "rembobine1", "t": 0, "inverse": true, "hauteur": 2.6, "niveau": -9 },
+    { "son": "capture", "plan": "prise", "tRush": 4.233, "hauteur": 0.6, "niveau": -2.5 },
+    { "son": "capture", "plan": "prise", "tRush": 4.283, "hauteur": 0.4, "gain": 2 },
+    { "son": "capture", "plan": "prise", "tRush": 4.383, "hauteur": 0.3 },
+    { "son": "capture", "plan": "pion", "tRush": 3.067, "hauteur": 0.6, "niveau": -2.5 },
+    { "son": "capture", "plan": "pion", "tRush": 3.117, "hauteur": 0.4, "gain": 2 },
+    { "son": "capture", "plan": "pion", "tRush": 3.217, "hauteur": 0.3 },
+    { "son": "start", "plan": "mains", "t": 0, "niveau": -4.5 },
+    { "son": "capture", "plan": "final", "t": 0.1, "hauteur": 0.4, "niveau": -2.5 },
+    { "son": "capture", "plan": "final", "t": 0.3, "hauteur": 0.3, "gain": -2 },
+    { "son": "capture", "plan": "final", "t": 0.15, "hauteur": 0.25 }
+  ],
+  "final": {
+    "duree": 4.0,
+    "signature": "Gratuit · sans compte\ndans le navigateur",
+    "url": "chess-powers.com",
+    "raccord": 0.3
+  },
+  "couverture": {
+    "rush": "A3_explosion_f3_gros_plan",
+    "t": 4.033,
+    "cadre": { "cx": 1120, "cy": 1415, "largeur": 680 },
+    "texte": "Échecs : chaque prise fait *exploser* ta pièce.",
+    "position": { "y": 268 },
+    "marque": false
+  }
+}

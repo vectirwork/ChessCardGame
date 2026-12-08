@@ -1,0 +1,243 @@
+{
+ "nom": "C_accueil",
+ "titre": "C · « Ce site est une partie d'échecs. » (démo zéro clic)",
+ "legende": "Pas de compte, pas d'appli : l'accueil est déjà une partie. Tu lances quel pouvoir en premier ? Lien en bio. #echecs #chess #chesstok #jeuxvideo",
+ "plans": [
+  {
+   "id": "accueil",
+   "rush": "C1_accueil",
+   "entree": 1.5,
+   "sortie": 3.5,
+   "niveauSons": -1.5
+  },
+  {
+   "id": "oracle",
+   "rush": "C1_accueil",
+   "entree": 3.5,
+   "sortie": 7.0,
+   "vitesse": 1.4,
+   "niveauSons": -1.5
+  },
+  {
+   "id": "carte",
+   "rush": "C2_sort_accueil_gros_plan",
+   "entree": 0.05,
+   "sortie": 2.2
+  },
+  {
+   "id": "effet",
+   "rush": "C2_sort_accueil_gros_plan",
+   "entree": 2.2,
+   "sortie": 5.2,
+   "avanceTouches": 0.12,
+   "niveauSons": -3,
+   "sonCarte": "rift",
+   "cadre": {
+    "depart": {
+     "cx": 864,
+     "cy": 1536,
+     "largeur": 1728
+    },
+    "arrivee": {
+     "cx": 864,
+     "cy": 1400,
+     "largeur": 1560
+    },
+    "courbe": "douce"
+   }
+  },
+  {
+   "id": "glace",
+   "rush": "C3b_glace_arrivee",
+   "entree": 0.3,
+   "sortie": 2.25,
+   "vitesse": 1.5
+  },
+  {
+   "id": "maree",
+   "rush": "C4_maree",
+   "entree": 2.1,
+   "sortie": 5.3,
+   "vitesse": 1.3,
+   "touches": false,
+   "niveauSons": -4,
+   "sonCarte": "tide"
+  },
+  {
+   "id": "mur",
+   "rush": "C5_mur",
+   "entree": 2.65,
+   "sortie": 4.15,
+   "vitesse": 1.25,
+   "niveauSons": -4,
+   "sonCarte": "ice_wall"
+  },
+  {
+   "id": "mat",
+   "rush": "C6_mat",
+   "entree": 0.55,
+   "sortie": 2.8,
+   "niveauSons": -4
+  },
+  {
+   "id": "formulaire",
+   "rush": "C7b_defi_ami_formulaire",
+   "entree": 1.0,
+   "sortie": 2.8,
+   "vitesse": 1.5,
+   "avanceTouches": 0.12
+  },
+  {
+   "id": "lien",
+   "rush": "C7b_defi_ami_formulaire",
+   "entree": 2.8,
+   "sortie": 5.0,
+   "touches": false
+  }
+ ],
+ "cartons": [
+  {
+   "texte": "Ce site est une partie d'*échecs*.",
+   "style": "accroche",
+   "position": "haut",
+   "taille": 80,
+   "debut": 0,
+   "fin": 2.0
+  },
+  {
+   "texte": "Pas de compte. Pas d'appli.",
+   "plan": "oracle",
+   "debut": 0,
+   "fin": 1.2,
+   "position": {
+    "y": 720,
+    "ancre": "centre"
+   },
+   "taille": 62
+  },
+  {
+   "texte": "Tu touches, tu *joues*.",
+   "plan": "oracle",
+   "debut": 1.2,
+   "position": {
+    "y": 720,
+    "ancre": "centre"
+   }
+  },
+  {
+   "texte": "Et tu as *3 pouvoirs*.",
+   "plan": "carte",
+   "position": "haut",
+   "taille": 66
+  },
+  {
+   "texte": "Une rangée devient un *gouffre*.",
+   "plan": "effet",
+   "debutRush": 3.45,
+   "position": "haut",
+   "taille": 60
+  },
+  {
+   "texte": "Pions gelés. Des deux côtés.",
+   "plan": "glace",
+   "debutRush": 0.5,
+   "position": "haut",
+   "taille": 58
+  },
+  {
+   "texte": "Tous les pions avancent.",
+   "plan": "maree",
+   "position": "haut",
+   "taille": 62
+  },
+  {
+   "texte": "Case murée. Pour toujours.",
+   "plan": "mur",
+   "position": "haut",
+   "taille": 60
+  },
+  {
+   "texte": "Le coup du berger marche encore.",
+   "plan": "mat",
+   "position": {
+    "y": 956,
+    "ancre": "centre"
+   },
+   "taille": 62
+  },
+  {
+   "texte": "Ou défie ton pote avec un simple *lien*.",
+   "plan": "lien",
+   "debut": 0.05,
+   "style": "bandeau",
+   "entree": "fondu",
+   "position": {
+    "y": 284
+   },
+   "taille": 54
+  }
+ ],
+ "sons": [
+  {
+   "son": "carte_rift",
+   "plan": "effet",
+   "tRush": 3.4,
+   "niveau": -1
+  },
+  {
+   "son": "carte_rift",
+   "plan": "effet",
+   "tRush": 3.4,
+   "hauteur": 0.8,
+   "gain": 0
+  },
+  {
+   "son": "carte_ice_age",
+   "plan": "glace",
+   "tRush": 0.4,
+   "niveau": -4
+  },
+  {
+   "son": "select",
+   "plan": "lien",
+   "t": 0,
+   "niveau": -3
+  },
+  {
+   "son": "carte_rift",
+   "plan": "final",
+   "t": 0.1,
+   "niveau": -4
+  }
+ ],
+ "touches": [
+  {
+   "plan": "formulaire",
+   "tRush": 2.62,
+   "x": 540,
+   "y": 1729,
+   "label": "Créer le lien (toucher du rush à 2,8 s, avancé de 0,12 s)"
+  }
+ ],
+ "final": {
+  "duree": 4.0,
+  "signature": "Gratuit · mobile et ordinateur",
+  "signaturePosition": "dessous",
+  "tailleSignature": 46,
+  "url": "chess-powers.com",
+  "raccord": 0.3
+ },
+ "couverture": {
+  "rush": "C2_sort_accueil_gros_plan",
+  "t": 4.0,
+  "cadre": {
+   "cx": 864,
+   "cy": 1423,
+   "largeur": 1600
+  },
+  "texte": "Ce site est une partie d'*échecs*.",
+  "position": "haut",
+  "taille": 72,
+  "marque": false
+ }
+}

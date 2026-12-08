@@ -1,0 +1,127 @@
+{
+ "nom": "C_accueil_15s",
+ "titre": "C, version 15 s (plans 1, 3, 4, 6 et 8 du brief)",
+ "legende": "Pas de compte, pas d'appli : l'accueil est déjà une partie. Tu lances quel pouvoir en premier ? Lien en bio. #echecs #chess #chesstok #jeuxvideo",
+ "plans": [
+  {
+   "id": "accueil",
+   "rush": "C1_accueil",
+   "entree": 1.5,
+   "sortie": 4.5,
+   "niveauSons": -1.5
+  },
+  {
+   "id": "carte",
+   "rush": "C2_sort_accueil_gros_plan",
+   "entree": 0.05,
+   "sortie": 2.2,
+   "transition": {
+    "type": "fondu",
+    "duree": 0.2
+   }
+  },
+  {
+   "id": "effet",
+   "rush": "C2_sort_accueil_gros_plan",
+   "entree": 2.2,
+   "sortie": 5.2,
+   "avanceTouches": 0.12,
+   "niveauSons": -3,
+   "sonCarte": "rift",
+   "cadre": {
+    "depart": {
+     "cx": 864,
+     "cy": 1536,
+     "largeur": 1728
+    },
+    "arrivee": {
+     "cx": 864,
+     "cy": 1400,
+     "largeur": 1560
+    },
+    "courbe": "douce"
+   }
+  },
+  {
+   "id": "mat",
+   "rush": "C6_mat",
+   "entree": 0.55,
+   "sortie": 2.8,
+   "niveauSons": -4
+  }
+ ],
+ "cartons": [
+  {
+   "texte": "Ce site est une partie d'*échecs*.",
+   "style": "accroche",
+   "position": "haut",
+   "taille": 80,
+   "debut": 0,
+   "fin": 2.3
+  },
+  {
+   "texte": "Et tu as *3 pouvoirs*.",
+   "plan": "carte",
+   "position": "haut",
+   "taille": 66
+  },
+  {
+   "texte": "Une rangée devient un *gouffre*.",
+   "plan": "effet",
+   "debutRush": 3.45,
+   "position": "haut",
+   "taille": 60
+  },
+  {
+   "texte": "Le coup du berger marche encore.",
+   "plan": "mat",
+   "position": {
+    "y": 956,
+    "ancre": "centre"
+   },
+   "taille": 62
+  }
+ ],
+ "sons": [
+  {
+   "son": "carte_rift",
+   "plan": "effet",
+   "tRush": 3.4,
+   "niveau": -1
+  },
+  {
+   "son": "carte_rift",
+   "plan": "effet",
+   "tRush": 3.4,
+   "hauteur": 0.8,
+   "gain": 0
+  },
+  {
+   "son": "carte_rift",
+   "plan": "final",
+   "t": 0.1,
+   "niveau": -4
+  }
+ ],
+ "final": {
+  "duree": 4.0,
+  "signature": "Gratuit · mobile et ordinateur",
+  "signaturePosition": "dessous",
+  "tailleSignature": 46,
+  "url": "chess-powers.com",
+  "raccord": 0.3
+ },
+ "couverture": {
+  "rush": "C2_sort_accueil_gros_plan",
+  "t": 4.0,
+  "cadre": {
+   "cx": 864,
+   "cy": 1423,
+   "largeur": 1600
+  },
+  "texte": "Ce site est une partie d'*échecs*.",
+  "position": "haut",
+  "taille": 72,
+  "marque": false
+ }
+}

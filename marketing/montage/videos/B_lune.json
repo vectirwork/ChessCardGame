@@ -1,0 +1,328 @@
+{
+  "nom": "B_lune",
+  "titre": "B · « Qui peut prendre DOIT prendre. » (problème « La Lune retournée »)",
+  "legende": "Tu avais trouvé avant la fin du compte à rebours ? Réponds en commentaire, sans spoiler. Problèmes gratuits, lien en bio. #echecs #chesspuzzle #chess #chesstok",
+  "plans": [
+    {
+      "id": "position",
+      "rush": "B1_position_412x915",
+      "entree": 0,
+      "sortie": 4,
+      "gel": {
+        "fin": 1.0
+      },
+      "cadre": {
+        "x": 28,
+        "y": 0,
+        "largeur": 1024
+      },
+      "vignette": {
+        "source": {
+          "x": 47,
+          "y": 273,
+          "largeur": 986,
+          "hauteur": 1120
+        },
+        "x": 190,
+        "y": 458,
+        "largeur": 700,
+        "rayon": 28,
+        "flou": 26,
+        "voile": 0.45
+      }
+    },
+    {
+      "id": "refus",
+      "rush": "B2_refus_txa7_412x915",
+      "entree": 0.5,
+      "sortie": 2.35,
+      "cadre": {
+        "x": 28,
+        "y": 0,
+        "largeur": 1024
+      },
+      "transition": {
+        "type": "fondu",
+        "duree": 0.25
+      },
+      "niveauSons": -3
+    },
+    {
+      "id": "refus_glisse",
+      "rush": "B2_refus_txa7_412x915",
+      "entree": 2.35,
+      "sortie": 2.85,
+      "cadre": {
+        "depart": {
+          "x": 28,
+          "y": 0,
+          "largeur": 1024
+        },
+        "arrivee": {
+          "x": 99,
+          "y": 826,
+          "largeur": 880
+        },
+        "courbe": "douce"
+      }
+    },
+    {
+      "id": "refus_message",
+      "rush": "B2_refus_txa7_412x915",
+      "entree": 2.85,
+      "sortie": 3.85,
+      "cadre": {
+        "x": 99,
+        "y": 826,
+        "largeur": 880
+      }
+    },
+    {
+      "id": "fxd5",
+      "rush": "B3_solution_412x915",
+      "entree": 0.6,
+      "sortie": 1.7,
+      "gel": {
+        "fin": 0.6
+      },
+      "cadre": {
+        "x": 28,
+        "y": 0,
+        "largeur": 1024
+      }
+    },
+    {
+      "id": "txd5_glisse",
+      "rush": "B3_solution_412x915",
+      "entree": 1.7,
+      "sortie": 1.95,
+      "vitesse": 0.5,
+      "cadre": {
+        "x": 28,
+        "y": 0,
+        "largeur": 1024
+      }
+    },
+    {
+      "id": "txd5",
+      "rush": "B3_solution_412x915",
+      "entree": 1.95,
+      "sortie": 2.6,
+      "gel": {
+        "fin": 0.95
+      },
+      "cadre": {
+        "x": 28,
+        "y": 0,
+        "largeur": 1024
+      }
+    },
+    {
+      "id": "te8",
+      "rush": "B3_solution_412x915",
+      "entree": 2.6,
+      "sortie": 4.35,
+      "cadre": {
+        "x": 28,
+        "y": 0,
+        "largeur": 1024
+      },
+      "niveauSons": -2
+    },
+    {
+      "id": "roi",
+      "rush": "B3_solution_412x915",
+      "entree": 4.35,
+      "sortie": 5.85,
+      "cadre": {
+        "x": 28,
+        "y": 0,
+        "largeur": 1024
+      },
+      "vignette": {
+        "source": {
+          "x": 536,
+          "y": 273,
+          "largeur": 496,
+          "hauteur": 496
+        },
+        "x": 145,
+        "y": 270,
+        "largeur": 790,
+        "rayon": 28,
+        "flou": 26,
+        "voile": 0.45
+      }
+    }
+  ],
+  "cartons": [
+    {
+      "texte": "Qui peut prendre *DOIT* prendre.",
+      "style": "accroche",
+      "taille": 84,
+      "position": {
+        "y": 262
+      },
+      "debut": 0,
+      "fin": 1.5
+    },
+    {
+      "texte": "*Mat en 2.* Trouve.",
+      "taille": 80,
+      "position": {
+        "y": 356,
+        "ancre": "centre"
+      },
+      "debut": 1.5,
+      "fin": 3.0
+    },
+    {
+      "texte": "Indice : toi aussi,\ntu dois prendre.",
+      "taille": 52,
+      "largeur": 600,
+      "position": {
+        "x": 650,
+        "y": 356,
+        "ancre": "centre"
+      },
+      "debut": 3.0,
+      "fin": 5.0
+    },
+    {
+      "texte": "Txa7 ? *Raté.*",
+      "plan": "refus",
+      "debutRush": 1.33,
+      "position": {
+        "y": 623,
+        "ancre": "centre"
+      }
+    },
+    {
+      "texte": "*Fxd5* !",
+      "plan": "fxd5",
+      "debutRush": 1.3,
+      "position": {
+        "y": 623,
+        "ancre": "centre"
+      }
+    },
+    {
+      "texte": "Sa propre Lune l'oblige à prendre…",
+      "plan": "txd5",
+      "taille": 60,
+      "position": {
+        "y": 931,
+        "ancre": "centre"
+      }
+    },
+    {
+      "texte": "…*Te8*, mat.",
+      "plan": "te8",
+      "debutRush": 3.33,
+      "position": {
+        "y": 931,
+        "ancre": "centre"
+      }
+    },
+    {
+      "texte": "Son propre sort\nl'a perdu.",
+      "plan": "roi",
+      "taille": 64,
+      "position": {
+        "y": 1158,
+        "ancre": "centre"
+      }
+    }
+  ],
+  "comptes": [
+    {
+      "debut": 3.0,
+      "de": 3,
+      "a": 1,
+      "pas": 0.6667,
+      "x": 225,
+      "y": 356,
+      "taille": 190,
+      "niveau": 0
+    }
+  ],
+  "sons": [
+    {
+      "son": "carte_blood_moon",
+      "t": 0,
+      "niveau": 0
+    },
+    {
+      "son": "carte_blood_moon",
+      "t": 0,
+      "hauteur": 0.5,
+      "gain": 2
+    },
+    {
+      "son": "low",
+      "t": 3.0,
+      "hauteur": 0.5,
+      "gain": 4
+    },
+    {
+      "son": "low",
+      "t": 3.6667,
+      "hauteur": 0.5,
+      "gain": 4
+    },
+    {
+      "son": "low",
+      "t": 4.3334,
+      "hauteur": 0.5,
+      "gain": 4
+    },
+    {
+      "son": "end",
+      "plan": "roi",
+      "t": 0.1,
+      "hauteur": 0.5,
+      "niveau": -7
+    },
+    {
+      "son": "select",
+      "plan": "final",
+      "t": 0.42,
+      "niveau": -11
+    }
+  ],
+  "final": {
+    "duree": 3.85,
+    "signature": "Un nouveau problème\nchaque jour. Gratuit.",
+    "url": "chess-powers.com",
+    "raccord": 0.3
+  },
+  "couverture": {
+    "rush": "B1_position_412x915",
+    "t": 1,
+    "cadre": {
+      "x": 28,
+      "y": 0,
+      "largeur": 1024
+    },
+    "vignette": {
+      "source": {
+        "x": 47,
+        "y": 273,
+        "largeur": 986,
+        "hauteur": 1120
+      },
+      "x": 190,
+      "y": 458,
+      "largeur": 700,
+      "rayon": 28,
+      "flou": 26,
+      "voile": 0.45
+    },
+    "texte": "Qui peut prendre *DOIT* prendre.",
+    "taille": 84,
+    "position": {
+      "y": 262
+    },
+    "marque": false
+  }
+}

@@ -1,0 +1,129 @@
+/* Infographie D : styles communs aux quatre variantes (fr, en, story, animee). */
+@font-face { font-family: 'Inter'; font-weight: 100 900; font-style: normal;
+  src: url('../../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 100 900; font-style: normal; unicode-range: U+0100-02FF, U+2070-209F, U+20A0-20CF;
+  src: url('../../../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Cinzel'; font-weight: 700; src: url('../../../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Cinzel'; font-weight: 800; src: url('../../../node_modules/@fontsource/cinzel/files/cinzel-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Cinzel'; font-weight: 900; src: url('../../../node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2') format('woff2'); }
+
+:root { --nuit: #070821; --encre: #04050f; --or: #f3c969; --or-clair: #fff1c4; --texte: #f1eff8; --doux: rgba(241, 239, 248, 0.92);
+  --climat: #f3c969; --terrain: #c4a2ff; --evenement: #7fe7ff; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: transparent; }
+body { font-family: 'Inter', sans-serif; color: var(--texte); -webkit-font-smoothing: antialiased; }
+#scene { position: relative; overflow: hidden; width: var(--l); height: var(--h);
+  background: radial-gradient(120% 60% at 50% 0%, #1b1550 0%, #0c0b2c 45%, var(--nuit) 100%); }
+.zone { position: absolute; left: 0; width: 100%; }
+.ombre { text-shadow: 0 3px 0 rgba(0, 0, 0, 0.9), 0 0 18px rgba(0, 0, 0, 0.95), 0 0 4px #000; }
+
+/* Zone 1 : titre, sur une vraie capture (D3_faille) assombrie */
+.z-titre { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; overflow: hidden; }
+.z-titre .fond { position: absolute; inset: 0; background: url('../../rushes/D3_faille.png') 0 var(--decalage-fond, -548px) / 1080px auto no-repeat; }
+.z-titre .fond::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7, 8, 33, 0.34), rgba(7, 8, 33, 0.3) 62%, var(--nuit) 100%); }
+.titre { position: relative; font-family: 'Cinzel', serif; font-weight: 900; font-size: var(--t-titre, 56px); line-height: 1.05; color: var(--or-clair);
+  text-align: center; white-space: nowrap; letter-spacing: 0.01em; }
+.sous-titre { position: relative; font-size: 30px; font-weight: 700; color: var(--texte); }
+.sous-titre .marque { font-family: 'Cinzel', serif; font-weight: 800; color: var(--or); letter-spacing: 0.04em; }
+
+/* Zone 2 : les trois étapes, de même largeur */
+.z-etapes { display: flex; align-items: center; justify-content: space-between; padding: 0 16px; gap: 10px; }
+.etape { flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 12px; height: calc(100% - 14px); padding: 0 14px; border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05); border: 2px solid rgba(243, 201, 105, 0.28); }
+.repere { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.etape .num { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--or); color: var(--encre); font-weight: 900; font-size: 29px;
+  display: flex; align-items: center; justify-content: center; }
+.etape svg { flex: none; width: 54px; height: 54px; }
+.etape p { font-size: 28px; line-height: 1.12; font-weight: 800; text-wrap: balance; }
+
+/* Légende des familles (entre les étapes et la grille) */
+.z-legende { display: flex; align-items: center; justify-content: center; }
+.legende { display: flex; align-items: center; justify-content: center; gap: 22px; white-space: nowrap; }
+.legende .item { display: flex; align-items: center; gap: 8px; }
+.quand { font-size: 28px; font-weight: 700; line-height: 1; color: var(--texte); letter-spacing: -0.015em; }
+
+/* Zone 3 : la grille des 8 pouvoirs */
+.z-grille { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, 1fr); gap: 8px; padding: 2px 16px; }
+.pouvoir { position: relative; display: flex; gap: 12px; align-items: center; padding: 0 14px 0 10px; border-radius: 16px; min-width: 0;
+  background: linear-gradient(100deg, hsl(var(--teinte) 70% 22% / 0.55), hsl(var(--teinte) 60% 12% / 0.35));
+  border: 2px solid hsl(var(--teinte) 100% 62% / 0.7); }
+.carte { position: relative; flex: none; width: var(--l-carte, 94px); aspect-ratio: 1024 / 1472; z-index: 0; }
+/* La capture (1312 × 1763) a une marge d'ombre : la carte elle-même occupe (144, 142) à (1168, 1614). */
+.carte img { position: absolute; width: calc(100% * 1312 / 1024); left: calc(-100% * 144 / 1024); top: calc(-100% * 142 / 1472); max-width: none; }
+/* Les textes partent du haut de la case : les noms s'alignent d'une colonne à l'autre. */
+.fiche { position: relative; z-index: 1; flex: 1 1 0; min-width: 0; align-self: stretch; display: flex; flex-direction: column; gap: 1px; padding-top: var(--haut-fiche, 13px); }
+.entete { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.nom { font-size: 31px; font-weight: 900; line-height: 1.15; color: #fff; white-space: nowrap; letter-spacing: -0.025em; }
+.famille { flex: none; font-size: 28px; font-weight: 800; line-height: 1; padding: 3px 7px 5px; border-radius: 999px; color: var(--encre); letter-spacing: -0.01em; }
+.famille.evenement { letter-spacing: -0.03em; }
+.famille.climat { background: var(--climat); } .famille.terrain { background: var(--terrain); } .famille.evenement { background: var(--evenement); }
+.regle { font-size: 28px; font-weight: 800; line-height: 1.1; color: #fff; letter-spacing: -0.015em; text-wrap: balance; }
+.mention { font-size: 28px; font-weight: 700; line-height: 1.1; color: var(--doux); letter-spacing: -0.02em; }
+.duree { font-size: 28px; font-weight: 800; line-height: 1.12; color: hsl(var(--teinte) 100% 78%); letter-spacing: -0.015em; }
+.story { --haut-fiche: 9px; --t-titre: 52px; }
+.story .regle, .story .mention, .story .duree { line-height: 1.07; }
+
+/* Zone 4 : bandeau */
+.z-bandeau { display: flex; align-items: center; justify-content: center; background: var(--or); color: var(--encre);
+  font-size: var(--t-bandeau, 46px); font-weight: 900; letter-spacing: -0.01em; white-space: nowrap; }
+.z-bandeau b { font-weight: 900; background: var(--encre); color: var(--or); padding: 0 12px; border-radius: 8px; margin: 0 4px; }
+
+/* Zone 5 : pied */
+.z-pied { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-bottom: 12px; }
+.atouts { font-size: 29px; font-weight: 700; color: var(--texte); white-space: nowrap; }
+.ligne-url { display: flex; align-items: center; gap: 22px; }
+.url { font-size: var(--t-url, 64px); font-weight: 900; line-height: 1.05; color: var(--or-clair); letter-spacing: -0.02em; white-space: nowrap; }
+.note { font-size: 28px; font-weight: 800; color: var(--encre); background: var(--evenement); padding: 5px 14px 7px; border-radius: 999px; white-space: nowrap; }
+
+/* Décor de la story : vraies captures, hors de la zone utile (rien d'important) */
+.decor { position: absolute; left: 0; width: 100%; background-repeat: no-repeat; background-size: 1080px auto; }
+.decor::after { content: ''; position: absolute; inset: 0; }
+.decor.haut { top: 0; height: 392px; background-image: url('../../rushes/D3_faille.png'); background-position: 0 -520px; }
+.story .z-titre .fond { display: none; }
+.decor.haut::after { background: linear-gradient(180deg, rgba(7, 8, 33, 0.3) 0%, rgba(7, 8, 33, 0.4) 55%, rgba(7, 8, 33, 0.7) 80%, #0c0b2c 100%); }
+.decor.bas { top: 1500px; height: 420px; background-image: url('../../rushes/D3_mur_de_glace.png'); background-position: 0 -600px; }
+.decor.bas::after { background: linear-gradient(180deg, var(--nuit) 0%, rgba(7, 8, 33, 0.45) 30%, rgba(7, 8, 33, 0.45) 100%); }
+
+/* ---------- Variante animée (1080 × 1920, zone sûre x 120–960, y 250–1250) ---------- */
+.animee #scene { background: var(--nuit); }
+.plan { position: absolute; inset: 0; will-change: opacity, transform; }
+.fond-jeu { position: absolute; left: 0; top: var(--y-fond, 330px); width: 1080px; height: 1920px; transform-origin: 50% 37%;
+  background: url('../../rushes/D3_faille.png') 0 0 / 1080px 1920px no-repeat; }
+.voile { position: absolute; inset: 0; background: var(--nuit); }
+.degrade-haut { position: absolute; left: 0; top: 0; width: 100%; height: 700px; background: linear-gradient(180deg, var(--nuit) 0%, var(--nuit) 86%, rgba(7, 8, 33, 0) 100%); }
+.a-titre { position: absolute; left: 120px; width: 840px; top: 290px; text-align: center; }
+.a-titre .titre { white-space: nowrap; font-size: 110px; line-height: 1.08; }
+.a-titre .sous-titre { margin-top: 18px; font-size: 38px; }
+.a-etapes { position: absolute; left: 120px; width: 840px; top: 300px; display: flex; flex-direction: column; gap: 34px; }
+.a-etapes .etape { flex: none; height: 250px; padding: 0 30px; gap: 26px; background: rgba(12, 11, 44, 0.86); border-width: 3px; }
+.a-etapes .repere { flex-direction: row; gap: 26px; }
+.a-etapes .etape .num { width: 76px; height: 76px; font-size: 50px; }
+.a-etapes .etape svg { width: 120px; height: 120px; display: block; }
+.a-etapes .etape p { font-size: 50px; line-height: 1.08; font-weight: 900; }
+/* Grille : la légende, puis 4 rangées dont la hauteur suit le nombre de lignes de texte. */
+.a-grille { position: absolute; left: 120px; width: 840px; top: 250px; height: 1000px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: min-content repeat(4, auto); gap: 6px; }
+.a-grille .legende { grid-column: 1 / -1; height: 40px; padding-bottom: 2px; }
+.a-grille .legende .quand { text-shadow: 0 2px 0 rgba(0, 0, 0, 0.9), 0 0 12px #000; }
+.a-grille .pouvoir { flex-direction: column; align-items: stretch; justify-content: center; gap: 3px; padding: 8px 14px 8px 15px; background: linear-gradient(100deg, hsl(var(--teinte) 70% 17% / 0.96), hsl(var(--teinte) 60% 9% / 0.96)); }
+.a-grille .tete { display: flex; align-items: center; gap: 10px; }
+.a-grille .carte { --l-carte: 62px; }
+.a-grille .tete .bloc { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; min-width: 0; }
+.a-grille .nom { font-size: 34px; }
+.a-grille .fiche { flex: none; gap: 0; padding-top: 0; align-self: auto; }
+.a-grille .regle, .a-grille .mention, .a-grille .duree { line-height: 1.06; }
+.a-bandeau { position: absolute; left: 120px; width: 840px; top: 600px; padding: 40px 10px 46px; border-radius: 26px; background: var(--or); color: var(--encre);
+  font-size: 70px; font-weight: 900; line-height: 1.2; text-align: center; letter-spacing: -0.025em; white-space: nowrap; box-shadow: 0 16px 60px rgba(0, 0, 0, 0.7); }
+.a-bandeau b { background: var(--encre); color: var(--or); padding: 0 16px; border-radius: 12px; }
+/* Carton final : même dessin que celui du gabarit vidéo (marketing/montage/lib/calques.mjs). */
+.voile-final { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, rgba(24, 14, 62, 0.82), rgba(6, 4, 20, 0.94)); }
+.a-final { position: absolute; inset: 0; transform-origin: 50% 42%; text-align: center; }
+.a-final > * { position: absolute; transform: translateY(-50%); }
+.a-final .marque { left: 130px; width: 820px; top: 560px; font-family: 'Cinzel', serif; font-weight: 700; font-size: 104px; color: #ffd257; letter-spacing: 0.06em;
+  -webkit-text-stroke: 10px #0b0820; paint-order: stroke fill; filter: drop-shadow(0 6px 0 rgba(4, 2, 16, 0.7)) drop-shadow(0 0 20px rgba(4, 2, 16, 0.7)); }
+.a-final .filet { left: 390px; width: 300px; top: 648px; height: 5px; border-radius: 3px; background: linear-gradient(90deg, transparent, #ffd257, transparent); }
+.a-final .signature { left: 130px; width: 820px; top: 770px; font-weight: 800; font-size: 58px; line-height: 1.18; color: #fff; text-wrap: balance;
+  filter: drop-shadow(0 4px 0 rgba(4, 2, 16, 0.6)); }
+.a-final .cartouche { left: 120px; width: 840px; top: 1010px; height: 176px; border-radius: 44px; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(180deg, #ffe48a, #ffd257 45%, #e0a93a); border: 4px solid #fff3c4;
+  box-shadow: 0 0 0 6px rgba(11, 8, 32, 0.9), 0 18px 50px rgba(0, 0, 0, 0.65), 0 0 70px rgba(255, 210, 87, 0.35); }
+.a-final .url { font-size: 150px; font-weight: 900; letter-spacing: -0.02em; color: #0b0820; white-space: nowrap; line-height: 1; }

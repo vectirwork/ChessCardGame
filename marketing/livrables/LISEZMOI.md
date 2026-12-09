@@ -14,8 +14,8 @@ Le son n'a encore été écouté par personne : il a seulement été mesuré. Li
 | `A_deflagration.mp4` | 19,03 s | 9,77 Mo | TikTok mer. 16 déc. ; pub TikTok du 11 au 15 janv. |
 | `A_deflagration_12s.mp4` | 12,63 s | 6,40 Mo | Pas de date prévue (version courte) |
 | `A-pote.mp4` | 19,03 s | 9,75 Mo | TikTok sam. 19 déc. ; pub TikTok du 11 au 15 janv. |
-| `B_lune.mp4` | 18,80 s | 4,66 Mo | TikTok ven. 18 déc. ; Discord ensuite |
-| `B_lune_12s.mp4` | 12,33 s | 3,22 Mo | Pas de date prévue (version courte) |
+| `B_lune.mp4` | 19,33 s | 4,49 Mo | TikTok ven. 18 déc. ; Discord ensuite |
+| `B_lune_12s.mp4` | 12,73 s | 2,87 Mo | Pas de date prévue (version courte) |
 | `C_accueil.mp4` | 23,97 s | 14,61 Mo | TikTok dim. 20 déc. |
 | `C_accueil_15s.mp4` | 14,17 s | 8,33 Mo | Pas de date prévue (version courte) |
 | `C-noel.mp4` | 24,37 s | 15,02 Mo | TikTok mar. 22 déc. seulement |
@@ -30,7 +30,7 @@ Les versions courtes reprennent la couverture de leur version longue.
 
 Règle de la stratégie : publier d'abord sur TikTok, puis **le lendemain** sur Reels et Shorts, sans filigrane.
 
-Taille totale du dossier : environ 108 Mo.
+Taille totale du dossier : environ 107 Mo.
 
 ## Format mesuré
 
@@ -41,7 +41,7 @@ Mesures du 8 décembre (ffprobe, ebur128, blackdetect), après les dernières co
   est surtout du silence.
 - `+faststart` (lecture avant la fin du téléchargement) : conforme.
 - Moins de 20 Mo par vidéo : conforme (15,02 Mo au plus).
-- Débit vidéo de 1,9 à 4,9 Mb/s, en qualité constante (crf 18, 10 Mb/s au plus) : conforme à la règle 8 du brief.
+- Débit vidéo de 1,7 à 4,9 Mb/s, en qualité constante (crf 18, 10 Mb/s au plus) : conforme à la règle 8 du brief.
 - Aucune image noire (blackdetect) dans les 9 vidéos.
 - Couvertures en PNG 1080 × 1920 ; infographies en 1080 × 1350 (fr, en) et 1080 × 1920 (story) : conforme.
 
@@ -50,8 +50,8 @@ Mesures du 8 décembre (ffprobe, ebur128, blackdetect), après les dernières co
 | A_deflagration | 4,03 Mb/s | -15,4 LUFS | -1,7 dBTP |
 | A_deflagration_12s | 3,97 Mb/s | -14,8 LUFS | -1,8 dBTP |
 | A-pote | 4,02 Mb/s | -15,4 LUFS | -1,7 dBTP |
-| B_lune | 1,91 Mb/s | -14,1 LUFS | -2,1 dBTP |
-| B_lune_12s | 2,03 Mb/s | -14,1 LUFS | -2,1 dBTP |
+| B_lune | 1,78 Mb/s | -14,1 LUFS | -2,0 dBTP |
+| B_lune_12s | 1,74 Mb/s | -14,1 LUFS | -2,1 dBTP |
 | C_accueil | 4,80 Mb/s | -14,1 LUFS | -3,1 dBTP |
 | C_accueil_15s | 4,63 Mb/s | -14,1 LUFS | -3,1 dBTP |
 | C-noel | 4,85 Mb/s | -14,1 LUFS | -3,0 dBTP |
@@ -101,7 +101,7 @@ Tu perds toujours contre ton pote aux échecs ? Ajoute des pouvoirs. Gratuit, sa
 
 ### B · « Qui peut prendre DOIT prendre. »
 
-- **Fichiers** : `B_lune.mp4` (18,80 s, 4,66 Mo) et `B_lune_couverture.png`.
+- **Fichiers** : `B_lune.mp4` (19,33 s, 4,49 Mo) et `B_lune_couverture.png`.
 - **Usage** : TikTok le vendredi 18 décembre, Reels et Shorts le 19, puis Discord.
   Ce n'est **pas** une vidéo pour la pub : elle parle aux joueurs, en notation.
 - **Contenu** : le problème « La Lune retournée ». Compte à rebours, essai raté Txa7, solution Fxd5 puis Te8 mat.
@@ -116,7 +116,7 @@ Le carton final dit « Un nouveau problème chaque jour. » : c'est exact. Le si
 
 ### B · version 12 s
 
-- **Fichiers** : `B_lune_12s.mp4` (12,33 s, 3,22 Mo) et `B_lune_12s_couverture.png`.
+- **Fichiers** : `B_lune_12s.mp4` (12,73 s, 2,87 Mo) et `B_lune_12s_couverture.png`.
 - **Usage** : pas de date dans la stratégie. Version courte de réserve.
 - **Contenu** : la position, le compte à rebours, la solution et le carton final, sans l'essai raté.
 - **Légende TikTok** : la même que B.
@@ -261,16 +261,12 @@ S'ils manquent, on les recapture avec `marketing/outils/capture-rushes.mjs` (voi
    capture, page plus défilée, réglerait les deux.
 5. **C : bas de l'image.** La main de cartes, le toucher sur la Faille et le bouton « Créer le lien » sont dans la bande
    que la légende TikTok peut cacher. À regarder dans l'aperçu de TikTok avant de publier.
-6. **Durées.** C fait 24 s (brief : environ 25 s), sa version courte 14,2 s (brief : 15 s), B 18,8 s (environ 18 s).
+6. **Durées.** C fait 24 s (brief : environ 25 s), sa version courte 14,2 s (brief : 15 s), B 19,3 s (environ 18 s).
 
 ### Petits défauts connus, laissés en l'état
 
 - **C : cartons du haut.** Les quatre cartons des pouvoirs (corps 52, sur une ligne) effleurent le sommet des pièces
   noires de la 8e rangée. Ces pièces ne bougent pas.
-- **B : cartons tout juste à 1 s.** « Fxd5 ! » reste 0,97 s, « …Te8, mat. » et les deux cartons de coups de B 12 s
-  1,00 s : la première image de chaque carton est transparente.
-- **B : coupe brusque à 8,13 s** (plan serré sur le message vers le plein échiquier), et fondu de 4,77 à 5,0 s
-  (12 s : 2,95 à 3,2 s) où deux échiquiers de tailles différentes se superposent pendant 6 images.
 - **A : image un peu douce** sur l'ouverture et le rembobinage (zoom ×1,69 sur les pixels du rush).
 
 ### Pas encore vérifié

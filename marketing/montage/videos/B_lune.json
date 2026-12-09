@@ -42,8 +42,7 @@
         "largeur": 1024
       },
       "transition": {
-        "type": "fondu",
-        "duree": 0.25
+        "type": "coupe"
       },
       "niveauSons": -3
     },
@@ -80,10 +79,10 @@
     {
       "id": "fxd5",
       "rush": "B3_solution_412x915",
-      "entree": 0.6,
+      "entree": 0.4,
       "sortie": 1.7,
       "gel": {
-        "fin": 0.6
+        "fin": 0.75
       },
       "cadre": {
         "x": 28,
@@ -218,7 +217,7 @@
     {
       "texte": "…*Te8*, mat.",
       "plan": "te8",
-      "debutRush": 3.33,
+      "debutRush": 3.22,
       "position": {
         "y": 931,
         "ancre": "centre"

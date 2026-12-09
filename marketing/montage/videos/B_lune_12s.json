@@ -34,7 +34,7 @@
       "entree": 0.45,
       "sortie": 1.7,
       "gel": {
-        "fin": 0.6
+        "fin": 0.75
       },
       "cadre": {
         "x": 28,
@@ -42,8 +42,7 @@
         "largeur": 1024
       },
       "transition": {
-        "type": "fondu",
-        "duree": 0.25
+        "type": "coupe"
       }
     },
     {
@@ -129,7 +128,7 @@
     {
       "texte": "…*Te8*, mat.",
       "plan": "te8",
-      "debutRush": 3.33,
+      "debutRush": 3.22,
       "position": {
         "y": 931,
         "ancre": "centre"

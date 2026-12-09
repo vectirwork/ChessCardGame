@@ -142,6 +142,9 @@ function LessonView({ lesson }: { lesson: Lesson }) {
   const [hint, setHint] = useState(false);
   const [flash, setFlash] = useState<'ok' | 'bad' | null>(null);
   const [busy, setBusy] = useState(false);
+  // « Continuer » prend le focus à son apparition (Entrée enchaîne), comme un autoFocus, mais sans faire défiler la
+  // page : sur un petit téléphone, l'autoFocus descendait jusqu'au bouton et sortait l'échiquier de l'écran.
+  const focusOnMount = useCallback((el: HTMLButtonElement | null) => el?.focus({ preventScroll: true }), []);
   const timers = useRef<number[]>([]);
   const later = (fn: () => void, ms: number) => timers.current.push(window.setTimeout(fn, ms));
   const clearTimers = () => {
@@ -412,7 +415,7 @@ function LessonView({ lesson }: { lesson: Lesson }) {
               <button type="button" className="btn btn-sm btn-ghost" onClick={reset}>Recommencer l’étape</button>
             )}
             {run.status === 'success' && !isLast && (
-              <button type="button" className="btn btn-primary btn-sm" onClick={goNext} autoFocus>Continuer</button>
+              <button type="button" className="btn btn-primary btn-sm" onClick={goNext} ref={focusOnMount}>Continuer</button>
             )}
             {run.status === 'success' && isLast && step.goal.kind === 'info' && !progress[lesson.id]?.done && (
               <button type="button" className="btn btn-primary btn-sm" onClick={markDone}>Terminer la leçon</button>

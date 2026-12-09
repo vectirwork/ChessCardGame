@@ -197,6 +197,12 @@ function PuzzleView({ puzzle }: { puzzle: Puzzle }) {
     timers.current = [];
   };
   useEffect(() => clearTimers, []);
+  // Problème résolu : « Problème suivant » prend le focus (Entrée enchaîne), sans faire défiler la page. Un autoFocus
+  // ferait défiler jusqu'au bouton : sur un petit téléphone, le mat et sa récompense sortiraient de l'écran.
+  const nextRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (run.status === 'solved') nextRef.current?.focus({ preventScroll: true });
+  }, [run.status]);
 
   const blink = (k: 'ok' | 'bad') => {
     setFlash(k);
@@ -371,7 +377,7 @@ function PuzzleView({ puzzle }: { puzzle: Puzzle }) {
               <button type="button" className="btn btn-sm btn-ghost" onClick={restart} disabled={busy && run.status === 'shown'}>Recommencer</button>
             )}
             {run.status !== 'play' && (
-              <button type="button" className="btn btn-primary btn-sm" onClick={() => navigate(`/problemes/${next.id}`)} autoFocus={run.status === 'solved'}>
+              <button type="button" className="btn btn-primary btn-sm" onClick={() => navigate(`/problemes/${next.id}`)} ref={nextRef}>
                 Problème suivant
               </button>
             )}
